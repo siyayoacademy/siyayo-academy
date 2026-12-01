@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "use",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I use this tool.",
+              "es": "Yo uso esta herramienta.",
+              "pt": "Eu uso esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "uso",
+              "pt": "uso"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You use this tool.",
+              "es": "Tú usas esta herramienta.",
+              "pt": "Você usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usas",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He uses this tool.",
+              "es": "Él usa esta herramienta.",
+              "pt": "Ele usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "uses",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She uses this tool.",
+              "es": "Ella usa esta herramienta.",
+              "pt": "Ela usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "uses",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It uses this tool.",
+              "es": "Eso usa esta herramienta.",
+              "pt": "Isso usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "uses",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We use this tool.",
+              "es": "Nosotros usamos esta herramienta.",
+              "pt": "Nós usamos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You use this tool.",
+              "es": "Ustedes usan esta herramienta.",
+              "pt": "Vocês usam esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They use this tool.",
+              "es": "Ellos usan esta herramienta.",
+              "pt": "Eles usam esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not use this tool.",
+              "es": "Yo no uso esta herramienta.",
+              "pt": "Eu não uso esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "uso",
+              "pt": "uso"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not use this tool.",
+              "es": "Tú no usas esta herramienta.",
+              "pt": "Você não usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usas",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not use this tool.",
+              "es": "Él no usa esta herramienta.",
+              "pt": "Ele não usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not use this tool.",
+              "es": "Ella no usa esta herramienta.",
+              "pt": "Ela não usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not use this tool.",
+              "es": "Eso no usa esta herramienta.",
+              "pt": "Isso não usa esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not use this tool.",
+              "es": "Nosotros no usamos esta herramienta.",
+              "pt": "Nós não usamos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not use this tool.",
+              "es": "Ustedes no usan esta herramienta.",
+              "pt": "Vocês não usam esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not use this tool.",
+              "es": "Ellos no usan esta herramienta.",
+              "pt": "Eles não usam esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I use this tool?",
+              "es": "¿Yo uso esta herramienta?",
+              "pt": "Eu uso esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "uso",
+              "pt": "uso"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you use this tool?",
+              "es": "¿Tú usas esta herramienta?",
+              "pt": "Você usa esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usas",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he use this tool?",
+              "es": "¿Él usa esta herramienta?",
+              "pt": "Ele usa esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she use this tool?",
+              "es": "¿Ella usa esta herramienta?",
+              "pt": "Ela usa esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it use this tool?",
+              "es": "¿Eso usa esta herramienta?",
+              "pt": "Isso usa esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usa",
+              "pt": "usa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we use this tool?",
+              "es": "¿Nosotros usamos esta herramienta?",
+              "pt": "Nós usamos esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you use this tool?",
+              "es": "¿Ustedes usan esta herramienta?",
+              "pt": "Vocês usam esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they use this tool?",
+              "es": "¿Ellos usan esta herramienta?",
+              "pt": "Eles usam esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usan",
+              "pt": "usam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I used this tool.",
+              "es": "Yo usé esta herramienta.",
+              "pt": "Eu usei esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usé",
+              "pt": "usei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You used this tool.",
+              "es": "Tú usaste esta herramienta.",
+              "pt": "Você usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usaste",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He used this tool.",
+              "es": "Él usó esta herramienta.",
+              "pt": "Ele usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She used this tool.",
+              "es": "Ella usó esta herramienta.",
+              "pt": "Ela usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It used this tool.",
+              "es": "Eso usó esta herramienta.",
+              "pt": "Isso usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We used this tool.",
+              "es": "Nosotros usamos esta herramienta.",
+              "pt": "Nós usamos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You used this tool.",
+              "es": "Ustedes usaron esta herramienta.",
+              "pt": "Vocês usaram esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They used this tool.",
+              "es": "Ellos usaron esta herramienta.",
+              "pt": "Eles usaram esta ferramenta."
+            },
+            "targetWords": {
+              "en": "used",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not use this tool.",
+              "es": "Yo no usé esta herramienta.",
+              "pt": "Eu não usei esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usé",
+              "pt": "usei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not use this tool.",
+              "es": "Tú no usaste esta herramienta.",
+              "pt": "Você não usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaste",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not use this tool.",
+              "es": "Él no usó esta herramienta.",
+              "pt": "Ele não usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not use this tool.",
+              "es": "Ella no usó esta herramienta.",
+              "pt": "Ela não usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not use this tool.",
+              "es": "Eso no usó esta herramienta.",
+              "pt": "Isso não usou esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not use this tool.",
+              "es": "Nosotros no usamos esta herramienta.",
+              "pt": "Nós não usamos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not use this tool.",
+              "es": "Ustedes no usaron esta herramienta.",
+              "pt": "Vocês não usaram esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not use this tool.",
+              "es": "Ellos no usaron esta herramienta.",
+              "pt": "Eles não usaram esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I use this tool?",
+              "es": "¿Yo usé esta herramienta?",
+              "pt": "Eu usei esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usé",
+              "pt": "usei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you use this tool?",
+              "es": "¿Tú usaste esta herramienta?",
+              "pt": "Você usou esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaste",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he use this tool?",
+              "es": "¿Él usó esta herramienta?",
+              "pt": "Ele usou esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she use this tool?",
+              "es": "¿Ella usó esta herramienta?",
+              "pt": "Ela usou esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it use this tool?",
+              "es": "¿Eso usó esta herramienta?",
+              "pt": "Isso usou esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usó",
+              "pt": "usou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we use this tool?",
+              "es": "¿Nosotros usamos esta herramienta?",
+              "pt": "Nós usamos esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usamos",
+              "pt": "usamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you use this tool?",
+              "es": "¿Ustedes usaron esta herramienta?",
+              "pt": "Vocês usaram esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they use this tool?",
+              "es": "¿Ellos usaron esta herramienta?",
+              "pt": "Eles usaram esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaron",
+              "pt": "usaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will use this tool.",
+              "es": "Yo usaré esta herramienta.",
+              "pt": "Eu usarei esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaré",
+              "pt": "usarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will use this tool.",
+              "es": "Tú usarás esta herramienta.",
+              "pt": "Você usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarás",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will use this tool.",
+              "es": "Él usará esta herramienta.",
+              "pt": "Ele usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will use this tool.",
+              "es": "Ella usará esta herramienta.",
+              "pt": "Ela usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will use this tool.",
+              "es": "Eso usará esta herramienta.",
+              "pt": "Isso usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will use this tool.",
+              "es": "Nosotros usaremos esta herramienta.",
+              "pt": "Nós usaremos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaremos",
+              "pt": "usaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will use this tool.",
+              "es": "Ustedes usarán esta herramienta.",
+              "pt": "Vocês usarão esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will use this tool.",
+              "es": "Ellos usarán esta herramienta.",
+              "pt": "Eles usarão esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not use this tool.",
+              "es": "Yo no usaré esta herramienta.",
+              "pt": "Eu não usarei esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaré",
+              "pt": "usarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not use this tool.",
+              "es": "Tú no usarás esta herramienta.",
+              "pt": "Você não usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarás",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not use this tool.",
+              "es": "Él no usará esta herramienta.",
+              "pt": "Ele não usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not use this tool.",
+              "es": "Ella no usará esta herramienta.",
+              "pt": "Ela não usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not use this tool.",
+              "es": "Eso no usará esta herramienta.",
+              "pt": "Isso não usará esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not use this tool.",
+              "es": "Nosotros no usaremos esta herramienta.",
+              "pt": "Nós não usaremos esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaremos",
+              "pt": "usaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not use this tool.",
+              "es": "Ustedes no usarán esta herramienta.",
+              "pt": "Vocês não usarão esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not use this tool.",
+              "es": "Ellos no usarán esta herramienta.",
+              "pt": "Eles não usarão esta ferramenta."
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I use this tool?",
+              "es": "¿Yo usaré esta herramienta?",
+              "pt": "Eu usarei esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaré",
+              "pt": "usarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you use this tool?",
+              "es": "¿Tú usarás esta herramienta?",
+              "pt": "Você usará esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarás",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he use this tool?",
+              "es": "¿Él usará esta herramienta?",
+              "pt": "Ele usará esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she use this tool?",
+              "es": "¿Ella usará esta herramienta?",
+              "pt": "Ela usará esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it use this tool?",
+              "es": "¿Eso usará esta herramienta?",
+              "pt": "Isso usará esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usará",
+              "pt": "usará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we use this tool?",
+              "es": "¿Nosotros usaremos esta herramienta?",
+              "pt": "Nós usaremos esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usaremos",
+              "pt": "usaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you use this tool?",
+              "es": "¿Ustedes usarán esta herramienta?",
+              "pt": "Vocês usarão esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they use this tool?",
+              "es": "¿Ellos usarán esta herramienta?",
+              "pt": "Eles usarão esta ferramenta?"
+            },
+            "targetWords": {
+              "en": "use",
+              "es": "usarán",
+              "pt": "usarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "sit",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I sit on the bench.",
+            "es": "Yo me siento en el banco.",
+            "pt": "Eu sento no banco."
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "siento",
+            "pt": "sento"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not sit on the bench.",
+            "es": "Yo no me siento en el banco.",
+            "pt": "Eu não sento no banco."
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "siento",
+            "pt": "sento"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I sit on the bench?",
+            "es": "¿Yo me siento en el banco?",
+            "pt": "Eu sento no banco?"
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "siento",
+            "pt": "sento"
+          }
+        }
+      }
+    },
+    {
+      "verb": "sit",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I sat on the bench.",
+            "es": "Yo me senté en el banco.",
+            "pt": "Eu sentei no banco."
+          },
+          "targetWords": {
+            "en": "sat",
+            "es": "senté",
+            "pt": "sentei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not sit on the bench.",
+            "es": "Yo no me senté en el banco.",
+            "pt": "Eu não sentei no banco."
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "senté",
+            "pt": "sentei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I sit on the bench?",
+            "es": "¿Yo me senté en el banco?",
+            "pt": "Eu sentei no banco?"
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "senté",
+            "pt": "sentei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "sit",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will sit on the bench.",
+            "es": "Yo me sentaré en el banco.",
+            "pt": "Eu sentarei no banco."
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "sentaré",
+            "pt": "sentarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not sit on the bench.",
+            "es": "Yo no me sentaré en el banco.",
+            "pt": "Eu não sentarei no banco."
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "sentaré",
+            "pt": "sentarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I sit on the bench?",
+            "es": "¿Yo me sentaré en el banco?",
+            "pt": "Eu sentarei no banco?"
+          },
+          "targetWords": {
+            "en": "sit",
+            "es": "sentaré",
+            "pt": "sentarei"
+          }
+        }
+      }
+    }
+  ]
+}

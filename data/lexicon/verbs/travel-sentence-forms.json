@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "travel",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I travel by train.",
+            "es": "Yo viajo en tren.",
+            "pt": "Eu viajo de trem."
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajo",
+            "pt": "viajo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not travel by train.",
+            "es": "Yo no viajo en tren.",
+            "pt": "Eu não viajo de trem."
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajo",
+            "pt": "viajo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I travel by train?",
+            "es": "¿Yo viajo en tren?",
+            "pt": "Eu viajo de trem?"
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajo",
+            "pt": "viajo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "travel",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I traveled by train.",
+            "es": "Yo viajé en tren.",
+            "pt": "Eu viajei de trem."
+          },
+          "targetWords": {
+            "en": "traveled",
+            "es": "viajé",
+            "pt": "viajei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not travel by train.",
+            "es": "Yo no viajé en tren.",
+            "pt": "Eu não viajei de trem."
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajé",
+            "pt": "viajei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I travel by train?",
+            "es": "¿Yo viajé en tren?",
+            "pt": "Eu viajei de trem?"
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajé",
+            "pt": "viajei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "travel",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will travel by train.",
+            "es": "Yo viajaré en tren.",
+            "pt": "Eu viajarei de trem."
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajaré",
+            "pt": "viajarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not travel by train.",
+            "es": "Yo no viajaré en tren.",
+            "pt": "Eu não viajarei de trem."
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajaré",
+            "pt": "viajarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I travel by train?",
+            "es": "¿Yo viajaré en tren?",
+            "pt": "Eu viajarei de trem?"
+          },
+          "targetWords": {
+            "en": "travel",
+            "es": "viajaré",
+            "pt": "viajarei"
+          }
+        }
+      }
+    }
+  ]
+}

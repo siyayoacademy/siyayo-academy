@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "win",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I win the game.",
+            "es": "Yo gano el juego.",
+            "pt": "Eu ganho o jogo."
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "gano",
+            "pt": "ganho"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not win the game.",
+            "es": "Yo no gano el juego.",
+            "pt": "Eu não ganho o jogo."
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "gano",
+            "pt": "ganho"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I win the game?",
+            "es": "¿Yo gano el juego?",
+            "pt": "Eu ganho o jogo?"
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "gano",
+            "pt": "ganho"
+          }
+        }
+      }
+    },
+    {
+      "verb": "win",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I won the game.",
+            "es": "Yo gané el juego.",
+            "pt": "Eu ganhei o jogo."
+          },
+          "targetWords": {
+            "en": "won",
+            "es": "gané",
+            "pt": "ganhei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not win the game.",
+            "es": "Yo no gané el juego.",
+            "pt": "Eu não ganhei o jogo."
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "gané",
+            "pt": "ganhei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I win the game?",
+            "es": "¿Yo gané el juego?",
+            "pt": "Eu ganhei o jogo?"
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "gané",
+            "pt": "ganhei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "win",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will win the game.",
+            "es": "Yo ganaré el juego.",
+            "pt": "Eu ganharei o jogo."
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "ganaré",
+            "pt": "ganharei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not win the game.",
+            "es": "Yo no ganaré el juego.",
+            "pt": "Eu não ganharei o jogo."
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "ganaré",
+            "pt": "ganharei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I win the game?",
+            "es": "¿Yo ganaré el juego?",
+            "pt": "Eu ganharei o jogo?"
+          },
+          "targetWords": {
+            "en": "win",
+            "es": "ganaré",
+            "pt": "ganharei"
+          }
+        }
+      }
+    }
+  ]
+}

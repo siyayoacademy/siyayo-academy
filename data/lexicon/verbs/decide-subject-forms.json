@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "decide",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I decide to help.",
+              "es": "Yo decido ayudar.",
+              "pt": "Eu decido ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decido",
+              "pt": "decido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You decide to help.",
+              "es": "Tú decides ayudar.",
+              "pt": "Você decide ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decides",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He decides to help.",
+              "es": "Él decide ayudar.",
+              "pt": "Ele decide ajudar."
+            },
+            "targetWords": {
+              "en": "decides",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She decides to help.",
+              "es": "Ella decide ayudar.",
+              "pt": "Ela decide ajudar."
+            },
+            "targetWords": {
+              "en": "decides",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It decides to help.",
+              "es": "Eso decide ayudar.",
+              "pt": "Isso decide ajudar."
+            },
+            "targetWords": {
+              "en": "decides",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We decide to help.",
+              "es": "Nosotros decidimos ayudar.",
+              "pt": "Nós decidimos ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You decide to help.",
+              "es": "Ustedes deciden ayudar.",
+              "pt": "Vocês decidem ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They decide to help.",
+              "es": "Ellos deciden ayudar.",
+              "pt": "Eles decidem ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not decide to help.",
+              "es": "Yo no decido ayudar.",
+              "pt": "Eu não decido ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decido",
+              "pt": "decido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not decide to help.",
+              "es": "Tú no decides ayudar.",
+              "pt": "Você não decide ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decides",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not decide to help.",
+              "es": "Él no decide ayudar.",
+              "pt": "Ele não decide ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not decide to help.",
+              "es": "Ella no decide ayudar.",
+              "pt": "Ela não decide ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not decide to help.",
+              "es": "Eso no decide ayudar.",
+              "pt": "Isso não decide ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not decide to help.",
+              "es": "Nosotros no decidimos ayudar.",
+              "pt": "Nós não decidimos ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not decide to help.",
+              "es": "Ustedes no deciden ayudar.",
+              "pt": "Vocês não decidem ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not decide to help.",
+              "es": "Ellos no deciden ayudar.",
+              "pt": "Eles não decidem ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I decide to help?",
+              "es": "¿Yo decido ayudar?",
+              "pt": "Eu decido ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decido",
+              "pt": "decido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you decide to help?",
+              "es": "¿Tú decides ayudar?",
+              "pt": "Você decide ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decides",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he decide to help?",
+              "es": "¿Él decide ayudar?",
+              "pt": "Ele decide ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she decide to help?",
+              "es": "¿Ella decide ayudar?",
+              "pt": "Ela decide ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it decide to help?",
+              "es": "¿Eso decide ayudar?",
+              "pt": "Isso decide ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decide",
+              "pt": "decide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we decide to help?",
+              "es": "¿Nosotros decidimos ayudar?",
+              "pt": "Nós decidimos ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you decide to help?",
+              "es": "¿Ustedes deciden ayudar?",
+              "pt": "Vocês decidem ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they decide to help?",
+              "es": "¿Ellos deciden ayudar?",
+              "pt": "Eles decidem ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "deciden",
+              "pt": "decidem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I decided to help.",
+              "es": "Yo decidí ayudar.",
+              "pt": "Eu decidi ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidí",
+              "pt": "decidi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You decided to help.",
+              "es": "Tú decidiste ayudar.",
+              "pt": "Você decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidiste",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He decided to help.",
+              "es": "Él decidió ayudar.",
+              "pt": "Ele decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She decided to help.",
+              "es": "Ella decidió ayudar.",
+              "pt": "Ela decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It decided to help.",
+              "es": "Eso decidió ayudar.",
+              "pt": "Isso decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We decided to help.",
+              "es": "Nosotros decidimos ayudar.",
+              "pt": "Nós decidimos ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You decided to help.",
+              "es": "Ustedes decidieron ayudar.",
+              "pt": "Vocês decidiram ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They decided to help.",
+              "es": "Ellos decidieron ayudar.",
+              "pt": "Eles decidiram ajudar."
+            },
+            "targetWords": {
+              "en": "decided",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not decide to help.",
+              "es": "Yo no decidí ayudar.",
+              "pt": "Eu não decidi ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidí",
+              "pt": "decidi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not decide to help.",
+              "es": "Tú no decidiste ayudar.",
+              "pt": "Você não decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiste",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not decide to help.",
+              "es": "Él no decidió ayudar.",
+              "pt": "Ele não decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not decide to help.",
+              "es": "Ella no decidió ayudar.",
+              "pt": "Ela não decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not decide to help.",
+              "es": "Eso no decidió ayudar.",
+              "pt": "Isso não decidiu ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not decide to help.",
+              "es": "Nosotros no decidimos ayudar.",
+              "pt": "Nós não decidimos ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not decide to help.",
+              "es": "Ustedes no decidieron ayudar.",
+              "pt": "Vocês não decidiram ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not decide to help.",
+              "es": "Ellos no decidieron ayudar.",
+              "pt": "Eles não decidiram ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I decide to help?",
+              "es": "¿Yo decidí ayudar?",
+              "pt": "Eu decidi ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidí",
+              "pt": "decidi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you decide to help?",
+              "es": "¿Tú decidiste ayudar?",
+              "pt": "Você decidiu ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiste",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he decide to help?",
+              "es": "¿Él decidió ayudar?",
+              "pt": "Ele decidiu ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she decide to help?",
+              "es": "¿Ella decidió ayudar?",
+              "pt": "Ela decidiu ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it decide to help?",
+              "es": "¿Eso decidió ayudar?",
+              "pt": "Isso decidiu ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidió",
+              "pt": "decidiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we decide to help?",
+              "es": "¿Nosotros decidimos ayudar?",
+              "pt": "Nós decidimos ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidimos",
+              "pt": "decidimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you decide to help?",
+              "es": "¿Ustedes decidieron ayudar?",
+              "pt": "Vocês decidiram ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they decide to help?",
+              "es": "¿Ellos decidieron ayudar?",
+              "pt": "Eles decidiram ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidieron",
+              "pt": "decidiram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will decide to help.",
+              "es": "Yo decidiré ayudar.",
+              "pt": "Eu decidirei ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiré",
+              "pt": "decidirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will decide to help.",
+              "es": "Tú decidirás ayudar.",
+              "pt": "Você decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirás",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will decide to help.",
+              "es": "Él decidirá ayudar.",
+              "pt": "Ele decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will decide to help.",
+              "es": "Ella decidirá ayudar.",
+              "pt": "Ela decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will decide to help.",
+              "es": "Eso decidirá ayudar.",
+              "pt": "Isso decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will decide to help.",
+              "es": "Nosotros decidiremos ayudar.",
+              "pt": "Nós decidiremos ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiremos",
+              "pt": "decidiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will decide to help.",
+              "es": "Ustedes decidirán ayudar.",
+              "pt": "Vocês decidirão ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will decide to help.",
+              "es": "Ellos decidirán ayudar.",
+              "pt": "Eles decidirão ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not decide to help.",
+              "es": "Yo no decidiré ayudar.",
+              "pt": "Eu não decidirei ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiré",
+              "pt": "decidirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not decide to help.",
+              "es": "Tú no decidirás ayudar.",
+              "pt": "Você não decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirás",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not decide to help.",
+              "es": "Él no decidirá ayudar.",
+              "pt": "Ele não decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not decide to help.",
+              "es": "Ella no decidirá ayudar.",
+              "pt": "Ela não decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not decide to help.",
+              "es": "Eso no decidirá ayudar.",
+              "pt": "Isso não decidirá ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not decide to help.",
+              "es": "Nosotros no decidiremos ayudar.",
+              "pt": "Nós não decidiremos ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiremos",
+              "pt": "decidiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not decide to help.",
+              "es": "Ustedes no decidirán ayudar.",
+              "pt": "Vocês não decidirão ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not decide to help.",
+              "es": "Ellos no decidirán ayudar.",
+              "pt": "Eles não decidirão ajudar."
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I decide to help?",
+              "es": "¿Yo decidiré ayudar?",
+              "pt": "Eu decidirei ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiré",
+              "pt": "decidirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you decide to help?",
+              "es": "¿Tú decidirás ayudar?",
+              "pt": "Você decidirá ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirás",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he decide to help?",
+              "es": "¿Él decidirá ayudar?",
+              "pt": "Ele decidirá ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she decide to help?",
+              "es": "¿Ella decidirá ayudar?",
+              "pt": "Ela decidirá ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it decide to help?",
+              "es": "¿Eso decidirá ayudar?",
+              "pt": "Isso decidirá ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirá",
+              "pt": "decidirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we decide to help?",
+              "es": "¿Nosotros decidiremos ayudar?",
+              "pt": "Nós decidiremos ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidiremos",
+              "pt": "decidiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you decide to help?",
+              "es": "¿Ustedes decidirán ayudar?",
+              "pt": "Vocês decidirão ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they decide to help?",
+              "es": "¿Ellos decidirán ayudar?",
+              "pt": "Eles decidirão ajudar?"
+            },
+            "targetWords": {
+              "en": "decide",
+              "es": "decidirán",
+              "pt": "decidirão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

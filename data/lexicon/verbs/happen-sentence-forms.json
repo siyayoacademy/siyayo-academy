@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "happen",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It happens in the story.",
+            "es": "Eso sucede en la historia.",
+            "pt": "Isso acontece na história."
+          },
+          "targetWords": {
+            "en": "happens",
+            "es": "sucede",
+            "pt": "acontece"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It does not happen in the story.",
+            "es": "Eso no sucede en la historia.",
+            "pt": "Isso não acontece na história."
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucede",
+            "pt": "acontece"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Does it happen in the story?",
+            "es": "¿Eso sucede en la historia?",
+            "pt": "Isso acontece na história?"
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucede",
+            "pt": "acontece"
+          }
+        }
+      }
+    },
+    {
+      "verb": "happen",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It happened in the story.",
+            "es": "Eso sucedió en la historia.",
+            "pt": "Isso aconteceu na história."
+          },
+          "targetWords": {
+            "en": "happened",
+            "es": "sucedió",
+            "pt": "aconteceu"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It did not happen in the story.",
+            "es": "Eso no sucedió en la historia.",
+            "pt": "Isso não aconteceu na história."
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucedió",
+            "pt": "aconteceu"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did it happen in the story?",
+            "es": "¿Eso sucedió en la historia?",
+            "pt": "Isso aconteceu na história?"
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucedió",
+            "pt": "aconteceu"
+          }
+        }
+      }
+    },
+    {
+      "verb": "happen",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It will happen in the story.",
+            "es": "Eso sucederá en la historia.",
+            "pt": "Isso acontecerá na história."
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucederá",
+            "pt": "acontecerá"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It will not happen in the story.",
+            "es": "Eso no sucederá en la historia.",
+            "pt": "Isso não acontecerá na história."
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucederá",
+            "pt": "acontecerá"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will it happen in the story?",
+            "es": "¿Eso sucederá en la historia?",
+            "pt": "Isso acontecerá na história?"
+          },
+          "targetWords": {
+            "en": "happen",
+            "es": "sucederá",
+            "pt": "acontecerá"
+          }
+        }
+      }
+    }
+  ]
+}

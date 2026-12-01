@@ -16,9 +16,9 @@
       "maxItems": 3,
       "items": { "$ref": "#/$defs/tenseItem" },
       "allOf": [
-        { "contains": { "properties": { "tense": { "const": "present" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 },
-        { "contains": { "properties": { "tense": { "const": "past" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 },
-        { "contains": { "properties": { "tense": { "const": "future" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 }
+        { "contains": { "type": "object", "properties": { "tense": { "const": "present" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "type": "object", "properties": { "tense": { "const": "past" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "type": "object", "properties": { "tense": { "const": "future" } }, "required": ["tense"] }, "minContains": 1, "maxContains": 1 }
       ]
     }
   },

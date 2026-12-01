@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "use",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I use this tool.",
+            "es": "Yo uso esta herramienta.",
+            "pt": "Eu uso esta ferramenta."
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "uso",
+            "pt": "uso"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not use this tool.",
+            "es": "Yo no uso esta herramienta.",
+            "pt": "Eu não uso esta ferramenta."
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "uso",
+            "pt": "uso"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I use this tool?",
+            "es": "¿Yo uso esta herramienta?",
+            "pt": "Eu uso esta ferramenta?"
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "uso",
+            "pt": "uso"
+          }
+        }
+      }
+    },
+    {
+      "verb": "use",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I used this tool.",
+            "es": "Yo usé esta herramienta.",
+            "pt": "Eu usei esta ferramenta."
+          },
+          "targetWords": {
+            "en": "used",
+            "es": "usé",
+            "pt": "usei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not use this tool.",
+            "es": "Yo no usé esta herramienta.",
+            "pt": "Eu não usei esta ferramenta."
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "usé",
+            "pt": "usei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I use this tool?",
+            "es": "¿Yo usé esta herramienta?",
+            "pt": "Eu usei esta ferramenta?"
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "usé",
+            "pt": "usei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "use",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will use this tool.",
+            "es": "Yo usaré esta herramienta.",
+            "pt": "Eu usarei esta ferramenta."
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "usaré",
+            "pt": "usarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not use this tool.",
+            "es": "Yo no usaré esta herramienta.",
+            "pt": "Eu não usarei esta ferramenta."
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "usaré",
+            "pt": "usarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I use this tool?",
+            "es": "¿Yo usaré esta herramienta?",
+            "pt": "Eu usarei esta ferramenta?"
+          },
+          "targetWords": {
+            "en": "use",
+            "es": "usaré",
+            "pt": "usarei"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "wash",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I wash the dishes.",
+            "es": "Yo lavo los platos.",
+            "pt": "Eu lavo a louça."
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavo",
+            "pt": "lavo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not wash the dishes.",
+            "es": "Yo no lavo los platos.",
+            "pt": "Eu não lavo a louça."
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavo",
+            "pt": "lavo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I wash the dishes?",
+            "es": "¿Yo lavo los platos?",
+            "pt": "Eu lavo a louça?"
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavo",
+            "pt": "lavo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "wash",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I washed the dishes.",
+            "es": "Yo lavé los platos.",
+            "pt": "Eu lavei a louça."
+          },
+          "targetWords": {
+            "en": "washed",
+            "es": "lavé",
+            "pt": "lavei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not wash the dishes.",
+            "es": "Yo no lavé los platos.",
+            "pt": "Eu não lavei a louça."
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavé",
+            "pt": "lavei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I wash the dishes?",
+            "es": "¿Yo lavé los platos?",
+            "pt": "Eu lavei a louça?"
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavé",
+            "pt": "lavei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "wash",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will wash the dishes.",
+            "es": "Yo lavaré los platos.",
+            "pt": "Eu lavarei a louça."
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavaré",
+            "pt": "lavarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not wash the dishes.",
+            "es": "Yo no lavaré los platos.",
+            "pt": "Eu não lavarei a louça."
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavaré",
+            "pt": "lavarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I wash the dishes?",
+            "es": "¿Yo lavaré los platos?",
+            "pt": "Eu lavarei a louça?"
+          },
+          "targetWords": {
+            "en": "wash",
+            "es": "lavaré",
+            "pt": "lavarei"
+          }
+        }
+      }
+    }
+  ]
+}

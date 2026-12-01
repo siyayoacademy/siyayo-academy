@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "answer",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I answer the question.",
+              "es": "Yo respondo a la pregunta.",
+              "pt": "Eu respondo à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondo",
+              "pt": "respondo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You answer the question.",
+              "es": "Tú respondes a la pregunta.",
+              "pt": "Você responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondes",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He answers the question.",
+              "es": "Él responde a la pregunta.",
+              "pt": "Ele responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answers",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She answers the question.",
+              "es": "Ella responde a la pregunta.",
+              "pt": "Ela responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answers",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It answers the question.",
+              "es": "Eso responde a la pregunta.",
+              "pt": "Isso responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answers",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We answer the question.",
+              "es": "Nosotros respondemos a la pregunta.",
+              "pt": "Nós respondemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondemos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You answer the question.",
+              "es": "Ustedes responden a la pregunta.",
+              "pt": "Vocês respondem à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They answer the question.",
+              "es": "Ellos responden a la pregunta.",
+              "pt": "Eles respondem à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not answer the question.",
+              "es": "Yo no respondo a la pregunta.",
+              "pt": "Eu não respondo à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondo",
+              "pt": "respondo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not answer the question.",
+              "es": "Tú no respondes a la pregunta.",
+              "pt": "Você não responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondes",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not answer the question.",
+              "es": "Él no responde a la pregunta.",
+              "pt": "Ele não responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not answer the question.",
+              "es": "Ella no responde a la pregunta.",
+              "pt": "Ela não responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not answer the question.",
+              "es": "Eso no responde a la pregunta.",
+              "pt": "Isso não responde à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not answer the question.",
+              "es": "Nosotros no respondemos a la pregunta.",
+              "pt": "Nós não respondemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondemos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not answer the question.",
+              "es": "Ustedes no responden a la pregunta.",
+              "pt": "Vocês não respondem à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not answer the question.",
+              "es": "Ellos no responden a la pregunta.",
+              "pt": "Eles não respondem à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I answer the question?",
+              "es": "¿Yo respondo a la pregunta?",
+              "pt": "Eu respondo à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondo",
+              "pt": "respondo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you answer the question?",
+              "es": "¿Tú respondes a la pregunta?",
+              "pt": "Você responde à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondes",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he answer the question?",
+              "es": "¿Él responde a la pregunta?",
+              "pt": "Ele responde à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she answer the question?",
+              "es": "¿Ella responde a la pregunta?",
+              "pt": "Ela responde à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it answer the question?",
+              "es": "¿Eso responde a la pregunta?",
+              "pt": "Isso responde à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responde",
+              "pt": "responde"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we answer the question?",
+              "es": "¿Nosotros respondemos a la pregunta?",
+              "pt": "Nós respondemos à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondemos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you answer the question?",
+              "es": "¿Ustedes responden a la pregunta?",
+              "pt": "Vocês respondem à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they answer the question?",
+              "es": "¿Ellos responden a la pregunta?",
+              "pt": "Eles respondem à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responden",
+              "pt": "respondem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I answered the question.",
+              "es": "Yo respondí a la pregunta.",
+              "pt": "Eu respondi à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondí",
+              "pt": "respondi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You answered the question.",
+              "es": "Tú respondiste a la pregunta.",
+              "pt": "Você respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondiste",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He answered the question.",
+              "es": "Él respondió a la pregunta.",
+              "pt": "Ele respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She answered the question.",
+              "es": "Ella respondió a la pregunta.",
+              "pt": "Ela respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It answered the question.",
+              "es": "Eso respondió a la pregunta.",
+              "pt": "Isso respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We answered the question.",
+              "es": "Nosotros respondimos a la pregunta.",
+              "pt": "Nós respondemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondimos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You answered the question.",
+              "es": "Ustedes respondieron a la pregunta.",
+              "pt": "Vocês responderam à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They answered the question.",
+              "es": "Ellos respondieron a la pregunta.",
+              "pt": "Eles responderam à pergunta."
+            },
+            "targetWords": {
+              "en": "answered",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not answer the question.",
+              "es": "Yo no respondí a la pregunta.",
+              "pt": "Eu não respondi à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondí",
+              "pt": "respondi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not answer the question.",
+              "es": "Tú no respondiste a la pregunta.",
+              "pt": "Você não respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondiste",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not answer the question.",
+              "es": "Él no respondió a la pregunta.",
+              "pt": "Ele não respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not answer the question.",
+              "es": "Ella no respondió a la pregunta.",
+              "pt": "Ela não respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not answer the question.",
+              "es": "Eso no respondió a la pregunta.",
+              "pt": "Isso não respondeu à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not answer the question.",
+              "es": "Nosotros no respondimos a la pregunta.",
+              "pt": "Nós não respondemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondimos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not answer the question.",
+              "es": "Ustedes no respondieron a la pregunta.",
+              "pt": "Vocês não responderam à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not answer the question.",
+              "es": "Ellos no respondieron a la pregunta.",
+              "pt": "Eles não responderam à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I answer the question?",
+              "es": "¿Yo respondí a la pregunta?",
+              "pt": "Eu respondi à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondí",
+              "pt": "respondi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you answer the question?",
+              "es": "¿Tú respondiste a la pregunta?",
+              "pt": "Você respondeu à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondiste",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he answer the question?",
+              "es": "¿Él respondió a la pregunta?",
+              "pt": "Ele respondeu à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she answer the question?",
+              "es": "¿Ella respondió a la pregunta?",
+              "pt": "Ela respondeu à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it answer the question?",
+              "es": "¿Eso respondió a la pregunta?",
+              "pt": "Isso respondeu à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondió",
+              "pt": "respondeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we answer the question?",
+              "es": "¿Nosotros respondimos a la pregunta?",
+              "pt": "Nós respondemos à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondimos",
+              "pt": "respondemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you answer the question?",
+              "es": "¿Ustedes respondieron a la pregunta?",
+              "pt": "Vocês responderam à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they answer the question?",
+              "es": "¿Ellos respondieron a la pregunta?",
+              "pt": "Eles responderam à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "respondieron",
+              "pt": "responderam"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will answer the question.",
+              "es": "Yo responderé a la pregunta.",
+              "pt": "Eu responderei à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderé",
+              "pt": "responderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will answer the question.",
+              "es": "Tú responderás a la pregunta.",
+              "pt": "Você responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderás",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will answer the question.",
+              "es": "Él responderá a la pregunta.",
+              "pt": "Ele responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will answer the question.",
+              "es": "Ella responderá a la pregunta.",
+              "pt": "Ela responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will answer the question.",
+              "es": "Eso responderá a la pregunta.",
+              "pt": "Isso responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will answer the question.",
+              "es": "Nosotros responderemos a la pregunta.",
+              "pt": "Nós responderemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderemos",
+              "pt": "responderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will answer the question.",
+              "es": "Ustedes responderán a la pregunta.",
+              "pt": "Vocês responderão à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will answer the question.",
+              "es": "Ellos responderán a la pregunta.",
+              "pt": "Eles responderão à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not answer the question.",
+              "es": "Yo no responderé a la pregunta.",
+              "pt": "Eu não responderei à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderé",
+              "pt": "responderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not answer the question.",
+              "es": "Tú no responderás a la pregunta.",
+              "pt": "Você não responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderás",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not answer the question.",
+              "es": "Él no responderá a la pregunta.",
+              "pt": "Ele não responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not answer the question.",
+              "es": "Ella no responderá a la pregunta.",
+              "pt": "Ela não responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not answer the question.",
+              "es": "Eso no responderá a la pregunta.",
+              "pt": "Isso não responderá à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not answer the question.",
+              "es": "Nosotros no responderemos a la pregunta.",
+              "pt": "Nós não responderemos à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderemos",
+              "pt": "responderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not answer the question.",
+              "es": "Ustedes no responderán a la pregunta.",
+              "pt": "Vocês não responderão à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not answer the question.",
+              "es": "Ellos no responderán a la pregunta.",
+              "pt": "Eles não responderão à pergunta."
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I answer the question?",
+              "es": "¿Yo responderé a la pregunta?",
+              "pt": "Eu responderei à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderé",
+              "pt": "responderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you answer the question?",
+              "es": "¿Tú responderás a la pregunta?",
+              "pt": "Você responderá à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderás",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he answer the question?",
+              "es": "¿Él responderá a la pregunta?",
+              "pt": "Ele responderá à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she answer the question?",
+              "es": "¿Ella responderá a la pregunta?",
+              "pt": "Ela responderá à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it answer the question?",
+              "es": "¿Eso responderá a la pregunta?",
+              "pt": "Isso responderá à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderá",
+              "pt": "responderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we answer the question?",
+              "es": "¿Nosotros responderemos a la pregunta?",
+              "pt": "Nós responderemos à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderemos",
+              "pt": "responderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you answer the question?",
+              "es": "¿Ustedes responderán a la pregunta?",
+              "pt": "Vocês responderão à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they answer the question?",
+              "es": "¿Ellos responderán a la pregunta?",
+              "pt": "Eles responderão à pergunta?"
+            },
+            "targetWords": {
+              "en": "answer",
+              "es": "responderán",
+              "pt": "responderão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

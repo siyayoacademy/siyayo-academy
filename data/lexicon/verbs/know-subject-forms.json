@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "know",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I know the answer.",
+              "es": "Yo sé la respuesta.",
+              "pt": "Eu sei a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sé",
+              "pt": "sei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You know the answer.",
+              "es": "Tú sabes la respuesta.",
+              "pt": "Você sabe a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabes",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He knows the answer.",
+              "es": "Él sabe la respuesta.",
+              "pt": "Ele sabe a resposta."
+            },
+            "targetWords": {
+              "en": "knows",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She knows the answer.",
+              "es": "Ella sabe la respuesta.",
+              "pt": "Ela sabe a resposta."
+            },
+            "targetWords": {
+              "en": "knows",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It knows the answer.",
+              "es": "Eso sabe la respuesta.",
+              "pt": "Isso sabe a resposta."
+            },
+            "targetWords": {
+              "en": "knows",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We know the answer.",
+              "es": "Nosotros sabemos la respuesta.",
+              "pt": "Nós sabemos a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabemos",
+              "pt": "sabemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You know the answer.",
+              "es": "Ustedes saben la respuesta.",
+              "pt": "Vocês sabem a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They know the answer.",
+              "es": "Ellos saben la respuesta.",
+              "pt": "Eles sabem a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not know the answer.",
+              "es": "Yo no sé la respuesta.",
+              "pt": "Eu não sei a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sé",
+              "pt": "sei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not know the answer.",
+              "es": "Tú no sabes la respuesta.",
+              "pt": "Você não sabe a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabes",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not know the answer.",
+              "es": "Él no sabe la respuesta.",
+              "pt": "Ele não sabe a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not know the answer.",
+              "es": "Ella no sabe la respuesta.",
+              "pt": "Ela não sabe a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not know the answer.",
+              "es": "Eso no sabe la respuesta.",
+              "pt": "Isso não sabe a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not know the answer.",
+              "es": "Nosotros no sabemos la respuesta.",
+              "pt": "Nós não sabemos a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabemos",
+              "pt": "sabemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not know the answer.",
+              "es": "Ustedes no saben la respuesta.",
+              "pt": "Vocês não sabem a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not know the answer.",
+              "es": "Ellos no saben la respuesta.",
+              "pt": "Eles não sabem a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I know the answer?",
+              "es": "¿Yo sé la respuesta?",
+              "pt": "Eu sei a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sé",
+              "pt": "sei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you know the answer?",
+              "es": "¿Tú sabes la respuesta?",
+              "pt": "Você sabe a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabes",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he know the answer?",
+              "es": "¿Él sabe la respuesta?",
+              "pt": "Ele sabe a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she know the answer?",
+              "es": "¿Ella sabe la respuesta?",
+              "pt": "Ela sabe a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it know the answer?",
+              "es": "¿Eso sabe la respuesta?",
+              "pt": "Isso sabe a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabe",
+              "pt": "sabe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we know the answer?",
+              "es": "¿Nosotros sabemos la respuesta?",
+              "pt": "Nós sabemos a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabemos",
+              "pt": "sabemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you know the answer?",
+              "es": "¿Ustedes saben la respuesta?",
+              "pt": "Vocês sabem a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they know the answer?",
+              "es": "¿Ellos saben la respuesta?",
+              "pt": "Eles sabem a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "saben",
+              "pt": "sabem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I knew the answer.",
+              "es": "Yo supe la respuesta.",
+              "pt": "Eu soube a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supe",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You knew the answer.",
+              "es": "Tú supiste la respuesta.",
+              "pt": "Você soube a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supiste",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He knew the answer.",
+              "es": "Él supo la respuesta.",
+              "pt": "Ele soube a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She knew the answer.",
+              "es": "Ella supo la respuesta.",
+              "pt": "Ela soube a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It knew the answer.",
+              "es": "Eso supo la respuesta.",
+              "pt": "Isso soube a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We knew the answer.",
+              "es": "Nosotros supimos la respuesta.",
+              "pt": "Nós soubemos a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supimos",
+              "pt": "soubemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You knew the answer.",
+              "es": "Ustedes supieron la respuesta.",
+              "pt": "Vocês souberam a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They knew the answer.",
+              "es": "Ellos supieron la respuesta.",
+              "pt": "Eles souberam a resposta."
+            },
+            "targetWords": {
+              "en": "knew",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not know the answer.",
+              "es": "Yo no supe la respuesta.",
+              "pt": "Eu não soube a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supe",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not know the answer.",
+              "es": "Tú no supiste la respuesta.",
+              "pt": "Você não soube a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supiste",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not know the answer.",
+              "es": "Él no supo la respuesta.",
+              "pt": "Ele não soube a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not know the answer.",
+              "es": "Ella no supo la respuesta.",
+              "pt": "Ela não soube a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not know the answer.",
+              "es": "Eso no supo la respuesta.",
+              "pt": "Isso não soube a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not know the answer.",
+              "es": "Nosotros no supimos la respuesta.",
+              "pt": "Nós não soubemos a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supimos",
+              "pt": "soubemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not know the answer.",
+              "es": "Ustedes no supieron la respuesta.",
+              "pt": "Vocês não souberam a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not know the answer.",
+              "es": "Ellos no supieron la respuesta.",
+              "pt": "Eles não souberam a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I know the answer?",
+              "es": "¿Yo supe la respuesta?",
+              "pt": "Eu soube a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supe",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you know the answer?",
+              "es": "¿Tú supiste la respuesta?",
+              "pt": "Você soube a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supiste",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he know the answer?",
+              "es": "¿Él supo la respuesta?",
+              "pt": "Ele soube a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she know the answer?",
+              "es": "¿Ella supo la respuesta?",
+              "pt": "Ela soube a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it know the answer?",
+              "es": "¿Eso supo la respuesta?",
+              "pt": "Isso soube a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supo",
+              "pt": "soube"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we know the answer?",
+              "es": "¿Nosotros supimos la respuesta?",
+              "pt": "Nós soubemos a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supimos",
+              "pt": "soubemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you know the answer?",
+              "es": "¿Ustedes supieron la respuesta?",
+              "pt": "Vocês souberam a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they know the answer?",
+              "es": "¿Ellos supieron la respuesta?",
+              "pt": "Eles souberam a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "supieron",
+              "pt": "souberam"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will know the answer.",
+              "es": "Yo sabré la respuesta.",
+              "pt": "Eu saberei a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabré",
+              "pt": "saberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will know the answer.",
+              "es": "Tú sabrás la respuesta.",
+              "pt": "Você saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrás",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will know the answer.",
+              "es": "Él sabrá la respuesta.",
+              "pt": "Ele saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will know the answer.",
+              "es": "Ella sabrá la respuesta.",
+              "pt": "Ela saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will know the answer.",
+              "es": "Eso sabrá la respuesta.",
+              "pt": "Isso saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will know the answer.",
+              "es": "Nosotros sabremos la respuesta.",
+              "pt": "Nós saberemos a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabremos",
+              "pt": "saberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will know the answer.",
+              "es": "Ustedes sabrán la respuesta.",
+              "pt": "Vocês saberão a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will know the answer.",
+              "es": "Ellos sabrán la respuesta.",
+              "pt": "Eles saberão a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not know the answer.",
+              "es": "Yo no sabré la respuesta.",
+              "pt": "Eu não saberei a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabré",
+              "pt": "saberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not know the answer.",
+              "es": "Tú no sabrás la respuesta.",
+              "pt": "Você não saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrás",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not know the answer.",
+              "es": "Él no sabrá la respuesta.",
+              "pt": "Ele não saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not know the answer.",
+              "es": "Ella no sabrá la respuesta.",
+              "pt": "Ela não saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not know the answer.",
+              "es": "Eso no sabrá la respuesta.",
+              "pt": "Isso não saberá a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not know the answer.",
+              "es": "Nosotros no sabremos la respuesta.",
+              "pt": "Nós não saberemos a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabremos",
+              "pt": "saberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not know the answer.",
+              "es": "Ustedes no sabrán la respuesta.",
+              "pt": "Vocês não saberão a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not know the answer.",
+              "es": "Ellos no sabrán la respuesta.",
+              "pt": "Eles não saberão a resposta."
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I know the answer?",
+              "es": "¿Yo sabré la respuesta?",
+              "pt": "Eu saberei a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabré",
+              "pt": "saberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you know the answer?",
+              "es": "¿Tú sabrás la respuesta?",
+              "pt": "Você saberá a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrás",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he know the answer?",
+              "es": "¿Él sabrá la respuesta?",
+              "pt": "Ele saberá a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she know the answer?",
+              "es": "¿Ella sabrá la respuesta?",
+              "pt": "Ela saberá a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it know the answer?",
+              "es": "¿Eso sabrá la respuesta?",
+              "pt": "Isso saberá a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrá",
+              "pt": "saberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we know the answer?",
+              "es": "¿Nosotros sabremos la respuesta?",
+              "pt": "Nós saberemos a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabremos",
+              "pt": "saberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you know the answer?",
+              "es": "¿Ustedes sabrán la respuesta?",
+              "pt": "Vocês saberão a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they know the answer?",
+              "es": "¿Ellos sabrán la respuesta?",
+              "pt": "Eles saberão a resposta?"
+            },
+            "targetWords": {
+              "en": "know",
+              "es": "sabrán",
+              "pt": "saberão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

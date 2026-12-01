@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "change",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I change the plan.",
+              "es": "Yo cambio el plan.",
+              "pt": "Eu mudo o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambio",
+              "pt": "mudo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You change the plan.",
+              "es": "Tú cambias el plan.",
+              "pt": "Você muda o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambias",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He changes the plan.",
+              "es": "Él cambia el plan.",
+              "pt": "Ele muda o plano."
+            },
+            "targetWords": {
+              "en": "changes",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She changes the plan.",
+              "es": "Ella cambia el plan.",
+              "pt": "Ela muda o plano."
+            },
+            "targetWords": {
+              "en": "changes",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It changes the plan.",
+              "es": "Eso cambia el plan.",
+              "pt": "Isso muda o plano."
+            },
+            "targetWords": {
+              "en": "changes",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We change the plan.",
+              "es": "Nosotros cambiamos el plan.",
+              "pt": "Nós mudamos o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You change the plan.",
+              "es": "Ustedes cambian el plan.",
+              "pt": "Vocês mudam o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They change the plan.",
+              "es": "Ellos cambian el plan.",
+              "pt": "Eles mudam o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not change the plan.",
+              "es": "Yo no cambio el plan.",
+              "pt": "Eu não mudo o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambio",
+              "pt": "mudo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not change the plan.",
+              "es": "Tú no cambias el plan.",
+              "pt": "Você não muda o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambias",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not change the plan.",
+              "es": "Él no cambia el plan.",
+              "pt": "Ele não muda o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not change the plan.",
+              "es": "Ella no cambia el plan.",
+              "pt": "Ela não muda o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not change the plan.",
+              "es": "Eso no cambia el plan.",
+              "pt": "Isso não muda o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not change the plan.",
+              "es": "Nosotros no cambiamos el plan.",
+              "pt": "Nós não mudamos o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not change the plan.",
+              "es": "Ustedes no cambian el plan.",
+              "pt": "Vocês não mudam o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not change the plan.",
+              "es": "Ellos no cambian el plan.",
+              "pt": "Eles não mudam o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I change the plan?",
+              "es": "¿Yo cambio el plan?",
+              "pt": "Eu mudo o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambio",
+              "pt": "mudo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you change the plan?",
+              "es": "¿Tú cambias el plan?",
+              "pt": "Você muda o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambias",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he change the plan?",
+              "es": "¿Él cambia el plan?",
+              "pt": "Ele muda o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she change the plan?",
+              "es": "¿Ella cambia el plan?",
+              "pt": "Ela muda o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it change the plan?",
+              "es": "¿Eso cambia el plan?",
+              "pt": "Isso muda o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambia",
+              "pt": "muda"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we change the plan?",
+              "es": "¿Nosotros cambiamos el plan?",
+              "pt": "Nós mudamos o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you change the plan?",
+              "es": "¿Ustedes cambian el plan?",
+              "pt": "Vocês mudam o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they change the plan?",
+              "es": "¿Ellos cambian el plan?",
+              "pt": "Eles mudam o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambian",
+              "pt": "mudam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I changed the plan.",
+              "es": "Yo cambié el plan.",
+              "pt": "Eu mudei o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambié",
+              "pt": "mudei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You changed the plan.",
+              "es": "Tú cambiaste el plan.",
+              "pt": "Você mudou o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambiaste",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He changed the plan.",
+              "es": "Él cambió el plan.",
+              "pt": "Ele mudou o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She changed the plan.",
+              "es": "Ella cambió el plan.",
+              "pt": "Ela mudou o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It changed the plan.",
+              "es": "Eso cambió el plan.",
+              "pt": "Isso mudou o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We changed the plan.",
+              "es": "Nosotros cambiamos el plan.",
+              "pt": "Nós mudamos o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You changed the plan.",
+              "es": "Ustedes cambiaron el plan.",
+              "pt": "Vocês mudaram o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They changed the plan.",
+              "es": "Ellos cambiaron el plan.",
+              "pt": "Eles mudaram o plano."
+            },
+            "targetWords": {
+              "en": "changed",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not change the plan.",
+              "es": "Yo no cambié el plan.",
+              "pt": "Eu não mudei o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambié",
+              "pt": "mudei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not change the plan.",
+              "es": "Tú no cambiaste el plan.",
+              "pt": "Você não mudou o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaste",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not change the plan.",
+              "es": "Él no cambió el plan.",
+              "pt": "Ele não mudou o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not change the plan.",
+              "es": "Ella no cambió el plan.",
+              "pt": "Ela não mudou o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not change the plan.",
+              "es": "Eso no cambió el plan.",
+              "pt": "Isso não mudou o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not change the plan.",
+              "es": "Nosotros no cambiamos el plan.",
+              "pt": "Nós não mudamos o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not change the plan.",
+              "es": "Ustedes no cambiaron el plan.",
+              "pt": "Vocês não mudaram o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not change the plan.",
+              "es": "Ellos no cambiaron el plan.",
+              "pt": "Eles não mudaram o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I change the plan?",
+              "es": "¿Yo cambié el plan?",
+              "pt": "Eu mudei o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambié",
+              "pt": "mudei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you change the plan?",
+              "es": "¿Tú cambiaste el plan?",
+              "pt": "Você mudou o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaste",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he change the plan?",
+              "es": "¿Él cambió el plan?",
+              "pt": "Ele mudou o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she change the plan?",
+              "es": "¿Ella cambió el plan?",
+              "pt": "Ela mudou o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it change the plan?",
+              "es": "¿Eso cambió el plan?",
+              "pt": "Isso mudou o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambió",
+              "pt": "mudou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we change the plan?",
+              "es": "¿Nosotros cambiamos el plan?",
+              "pt": "Nós mudamos o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiamos",
+              "pt": "mudamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you change the plan?",
+              "es": "¿Ustedes cambiaron el plan?",
+              "pt": "Vocês mudaram o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they change the plan?",
+              "es": "¿Ellos cambiaron el plan?",
+              "pt": "Eles mudaram o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaron",
+              "pt": "mudaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will change the plan.",
+              "es": "Yo cambiaré el plan.",
+              "pt": "Eu mudarei o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaré",
+              "pt": "mudarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will change the plan.",
+              "es": "Tú cambiarás el plan.",
+              "pt": "Você mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarás",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will change the plan.",
+              "es": "Él cambiará el plan.",
+              "pt": "Ele mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will change the plan.",
+              "es": "Ella cambiará el plan.",
+              "pt": "Ela mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will change the plan.",
+              "es": "Eso cambiará el plan.",
+              "pt": "Isso mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will change the plan.",
+              "es": "Nosotros cambiaremos el plan.",
+              "pt": "Nós mudaremos o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaremos",
+              "pt": "mudaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will change the plan.",
+              "es": "Ustedes cambiarán el plan.",
+              "pt": "Vocês mudarão o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will change the plan.",
+              "es": "Ellos cambiarán el plan.",
+              "pt": "Eles mudarão o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not change the plan.",
+              "es": "Yo no cambiaré el plan.",
+              "pt": "Eu não mudarei o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaré",
+              "pt": "mudarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not change the plan.",
+              "es": "Tú no cambiarás el plan.",
+              "pt": "Você não mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarás",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not change the plan.",
+              "es": "Él no cambiará el plan.",
+              "pt": "Ele não mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not change the plan.",
+              "es": "Ella no cambiará el plan.",
+              "pt": "Ela não mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not change the plan.",
+              "es": "Eso no cambiará el plan.",
+              "pt": "Isso não mudará o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not change the plan.",
+              "es": "Nosotros no cambiaremos el plan.",
+              "pt": "Nós não mudaremos o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaremos",
+              "pt": "mudaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not change the plan.",
+              "es": "Ustedes no cambiarán el plan.",
+              "pt": "Vocês não mudarão o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not change the plan.",
+              "es": "Ellos no cambiarán el plan.",
+              "pt": "Eles não mudarão o plano."
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I change the plan?",
+              "es": "¿Yo cambiaré el plan?",
+              "pt": "Eu mudarei o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaré",
+              "pt": "mudarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you change the plan?",
+              "es": "¿Tú cambiarás el plan?",
+              "pt": "Você mudará o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarás",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he change the plan?",
+              "es": "¿Él cambiará el plan?",
+              "pt": "Ele mudará o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she change the plan?",
+              "es": "¿Ella cambiará el plan?",
+              "pt": "Ela mudará o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it change the plan?",
+              "es": "¿Eso cambiará el plan?",
+              "pt": "Isso mudará o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiará",
+              "pt": "mudará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we change the plan?",
+              "es": "¿Nosotros cambiaremos el plan?",
+              "pt": "Nós mudaremos o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiaremos",
+              "pt": "mudaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you change the plan?",
+              "es": "¿Ustedes cambiarán el plan?",
+              "pt": "Vocês mudarão o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they change the plan?",
+              "es": "¿Ellos cambiarán el plan?",
+              "pt": "Eles mudarão o plano?"
+            },
+            "targetWords": {
+              "en": "change",
+              "es": "cambiarán",
+              "pt": "mudarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

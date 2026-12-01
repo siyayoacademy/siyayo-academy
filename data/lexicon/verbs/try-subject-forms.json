@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "try",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I try again.",
+              "es": "Yo intento de nuevo.",
+              "pt": "Eu tento de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intento",
+              "pt": "tento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You try again.",
+              "es": "Tú intentas de nuevo.",
+              "pt": "Você tenta de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentas",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He tries again.",
+              "es": "Él intenta de nuevo.",
+              "pt": "Ele tenta de novo."
+            },
+            "targetWords": {
+              "en": "tries",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She tries again.",
+              "es": "Ella intenta de nuevo.",
+              "pt": "Ela tenta de novo."
+            },
+            "targetWords": {
+              "en": "tries",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It tries again.",
+              "es": "Eso intenta de nuevo.",
+              "pt": "Isso tenta de novo."
+            },
+            "targetWords": {
+              "en": "tries",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We try again.",
+              "es": "Nosotros intentamos de nuevo.",
+              "pt": "Nós tentamos de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You try again.",
+              "es": "Ustedes intentan de nuevo.",
+              "pt": "Vocês tentam de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They try again.",
+              "es": "Ellos intentan de nuevo.",
+              "pt": "Eles tentam de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not try again.",
+              "es": "Yo no intento de nuevo.",
+              "pt": "Eu não tento de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intento",
+              "pt": "tento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not try again.",
+              "es": "Tú no intentas de nuevo.",
+              "pt": "Você não tenta de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentas",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not try again.",
+              "es": "Él no intenta de nuevo.",
+              "pt": "Ele não tenta de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not try again.",
+              "es": "Ella no intenta de nuevo.",
+              "pt": "Ela não tenta de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not try again.",
+              "es": "Eso no intenta de nuevo.",
+              "pt": "Isso não tenta de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not try again.",
+              "es": "Nosotros no intentamos de nuevo.",
+              "pt": "Nós não tentamos de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not try again.",
+              "es": "Ustedes no intentan de nuevo.",
+              "pt": "Vocês não tentam de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not try again.",
+              "es": "Ellos no intentan de nuevo.",
+              "pt": "Eles não tentam de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I try again?",
+              "es": "¿Yo intento de nuevo?",
+              "pt": "Eu tento de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intento",
+              "pt": "tento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you try again?",
+              "es": "¿Tú intentas de nuevo?",
+              "pt": "Você tenta de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentas",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he try again?",
+              "es": "¿Él intenta de nuevo?",
+              "pt": "Ele tenta de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she try again?",
+              "es": "¿Ella intenta de nuevo?",
+              "pt": "Ela tenta de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it try again?",
+              "es": "¿Eso intenta de nuevo?",
+              "pt": "Isso tenta de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenta",
+              "pt": "tenta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we try again?",
+              "es": "¿Nosotros intentamos de nuevo?",
+              "pt": "Nós tentamos de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you try again?",
+              "es": "¿Ustedes intentan de nuevo?",
+              "pt": "Vocês tentam de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they try again?",
+              "es": "¿Ellos intentan de nuevo?",
+              "pt": "Eles tentam de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentan",
+              "pt": "tentam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I tried again.",
+              "es": "Yo intenté de nuevo.",
+              "pt": "Eu tentei de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intenté",
+              "pt": "tentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You tried again.",
+              "es": "Tú intentaste de nuevo.",
+              "pt": "Você tentou de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentaste",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He tried again.",
+              "es": "Él intentó de nuevo.",
+              "pt": "Ele tentou de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She tried again.",
+              "es": "Ella intentó de nuevo.",
+              "pt": "Ela tentou de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It tried again.",
+              "es": "Eso intentó de nuevo.",
+              "pt": "Isso tentou de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We tried again.",
+              "es": "Nosotros intentamos de nuevo.",
+              "pt": "Nós tentamos de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You tried again.",
+              "es": "Ustedes intentaron de nuevo.",
+              "pt": "Vocês tentaram de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They tried again.",
+              "es": "Ellos intentaron de nuevo.",
+              "pt": "Eles tentaram de novo."
+            },
+            "targetWords": {
+              "en": "tried",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not try again.",
+              "es": "Yo no intenté de nuevo.",
+              "pt": "Eu não tentei de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenté",
+              "pt": "tentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not try again.",
+              "es": "Tú no intentaste de nuevo.",
+              "pt": "Você não tentou de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaste",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not try again.",
+              "es": "Él no intentó de nuevo.",
+              "pt": "Ele não tentou de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not try again.",
+              "es": "Ella no intentó de nuevo.",
+              "pt": "Ela não tentou de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not try again.",
+              "es": "Eso no intentó de nuevo.",
+              "pt": "Isso não tentou de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not try again.",
+              "es": "Nosotros no intentamos de nuevo.",
+              "pt": "Nós não tentamos de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not try again.",
+              "es": "Ustedes no intentaron de nuevo.",
+              "pt": "Vocês não tentaram de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not try again.",
+              "es": "Ellos no intentaron de nuevo.",
+              "pt": "Eles não tentaram de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I try again?",
+              "es": "¿Yo intenté de nuevo?",
+              "pt": "Eu tentei de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intenté",
+              "pt": "tentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you try again?",
+              "es": "¿Tú intentaste de nuevo?",
+              "pt": "Você tentou de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaste",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he try again?",
+              "es": "¿Él intentó de nuevo?",
+              "pt": "Ele tentou de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she try again?",
+              "es": "¿Ella intentó de nuevo?",
+              "pt": "Ela tentou de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it try again?",
+              "es": "¿Eso intentó de nuevo?",
+              "pt": "Isso tentou de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentó",
+              "pt": "tentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we try again?",
+              "es": "¿Nosotros intentamos de nuevo?",
+              "pt": "Nós tentamos de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentamos",
+              "pt": "tentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you try again?",
+              "es": "¿Ustedes intentaron de nuevo?",
+              "pt": "Vocês tentaram de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they try again?",
+              "es": "¿Ellos intentaron de nuevo?",
+              "pt": "Eles tentaram de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaron",
+              "pt": "tentaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will try again.",
+              "es": "Yo intentaré de nuevo.",
+              "pt": "Eu tentarei de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaré",
+              "pt": "tentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will try again.",
+              "es": "Tú intentarás de nuevo.",
+              "pt": "Você tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarás",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will try again.",
+              "es": "Él intentará de nuevo.",
+              "pt": "Ele tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will try again.",
+              "es": "Ella intentará de nuevo.",
+              "pt": "Ela tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will try again.",
+              "es": "Eso intentará de nuevo.",
+              "pt": "Isso tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will try again.",
+              "es": "Nosotros intentaremos de nuevo.",
+              "pt": "Nós tentaremos de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaremos",
+              "pt": "tentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will try again.",
+              "es": "Ustedes intentarán de nuevo.",
+              "pt": "Vocês tentarão de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will try again.",
+              "es": "Ellos intentarán de nuevo.",
+              "pt": "Eles tentarão de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not try again.",
+              "es": "Yo no intentaré de nuevo.",
+              "pt": "Eu não tentarei de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaré",
+              "pt": "tentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not try again.",
+              "es": "Tú no intentarás de nuevo.",
+              "pt": "Você não tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarás",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not try again.",
+              "es": "Él no intentará de nuevo.",
+              "pt": "Ele não tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not try again.",
+              "es": "Ella no intentará de nuevo.",
+              "pt": "Ela não tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not try again.",
+              "es": "Eso no intentará de nuevo.",
+              "pt": "Isso não tentará de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not try again.",
+              "es": "Nosotros no intentaremos de nuevo.",
+              "pt": "Nós não tentaremos de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaremos",
+              "pt": "tentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not try again.",
+              "es": "Ustedes no intentarán de nuevo.",
+              "pt": "Vocês não tentarão de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not try again.",
+              "es": "Ellos no intentarán de nuevo.",
+              "pt": "Eles não tentarão de novo."
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I try again?",
+              "es": "¿Yo intentaré de nuevo?",
+              "pt": "Eu tentarei de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaré",
+              "pt": "tentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you try again?",
+              "es": "¿Tú intentarás de nuevo?",
+              "pt": "Você tentará de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarás",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he try again?",
+              "es": "¿Él intentará de nuevo?",
+              "pt": "Ele tentará de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she try again?",
+              "es": "¿Ella intentará de nuevo?",
+              "pt": "Ela tentará de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it try again?",
+              "es": "¿Eso intentará de nuevo?",
+              "pt": "Isso tentará de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentará",
+              "pt": "tentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we try again?",
+              "es": "¿Nosotros intentaremos de nuevo?",
+              "pt": "Nós tentaremos de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentaremos",
+              "pt": "tentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you try again?",
+              "es": "¿Ustedes intentarán de nuevo?",
+              "pt": "Vocês tentarão de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they try again?",
+              "es": "¿Ellos intentarán de nuevo?",
+              "pt": "Eles tentarão de novo?"
+            },
+            "targetWords": {
+              "en": "try",
+              "es": "intentarán",
+              "pt": "tentarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

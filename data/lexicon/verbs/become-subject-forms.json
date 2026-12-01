@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "become",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I become stronger.",
+              "es": "Yo me vuelvo más fuerte.",
+              "pt": "Eu fico mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelvo",
+              "pt": "fico"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You become stronger.",
+              "es": "Tú te vuelves más fuerte.",
+              "pt": "Você fica mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelves",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He becomes stronger.",
+              "es": "Él se vuelve más fuerte.",
+              "pt": "Ele fica mais forte."
+            },
+            "targetWords": {
+              "en": "becomes",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She becomes stronger.",
+              "es": "Ella se vuelve más fuerte.",
+              "pt": "Ela fica mais forte."
+            },
+            "targetWords": {
+              "en": "becomes",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It becomes stronger.",
+              "es": "Eso se vuelve más fuerte.",
+              "pt": "Isso fica mais forte."
+            },
+            "targetWords": {
+              "en": "becomes",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We become stronger.",
+              "es": "Nosotros nos volvemos más fuertes.",
+              "pt": "Nós ficamos mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvemos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You become stronger.",
+              "es": "Ustedes se vuelven más fuertes.",
+              "pt": "Vocês ficam mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They become stronger.",
+              "es": "Ellos se vuelven más fuertes.",
+              "pt": "Eles ficam mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not become stronger.",
+              "es": "Yo no me vuelvo más fuerte.",
+              "pt": "Eu não fico mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelvo",
+              "pt": "fico"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not become stronger.",
+              "es": "Tú no te vuelves más fuerte.",
+              "pt": "Você não fica mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelves",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not become stronger.",
+              "es": "Él no se vuelve más fuerte.",
+              "pt": "Ele não fica mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not become stronger.",
+              "es": "Ella no se vuelve más fuerte.",
+              "pt": "Ela não fica mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not become stronger.",
+              "es": "Eso no se vuelve más fuerte.",
+              "pt": "Isso não fica mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not become stronger.",
+              "es": "Nosotros no nos volvemos más fuertes.",
+              "pt": "Nós não ficamos mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvemos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not become stronger.",
+              "es": "Ustedes no se vuelven más fuertes.",
+              "pt": "Vocês não ficam mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not become stronger.",
+              "es": "Ellos no se vuelven más fuertes.",
+              "pt": "Eles não ficam mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I become stronger?",
+              "es": "¿Yo me vuelvo más fuerte?",
+              "pt": "Eu fico mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelvo",
+              "pt": "fico"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you become stronger?",
+              "es": "¿Tú te vuelves más fuerte?",
+              "pt": "Você fica mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelves",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he become stronger?",
+              "es": "¿Él se vuelve más fuerte?",
+              "pt": "Ele fica mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she become stronger?",
+              "es": "¿Ella se vuelve más fuerte?",
+              "pt": "Ela fica mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it become stronger?",
+              "es": "¿Eso se vuelve más fuerte?",
+              "pt": "Isso fica mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelve",
+              "pt": "fica"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we become stronger?",
+              "es": "¿Nosotros nos volvemos más fuertes?",
+              "pt": "Nós ficamos mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvemos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you become stronger?",
+              "es": "¿Ustedes se vuelven más fuertes?",
+              "pt": "Vocês ficam mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they become stronger?",
+              "es": "¿Ellos se vuelven más fuertes?",
+              "pt": "Eles ficam mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "vuelven",
+              "pt": "ficam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I became stronger.",
+              "es": "Yo me volví más fuerte.",
+              "pt": "Eu fiquei mais forte."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volví",
+              "pt": "fiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You became stronger.",
+              "es": "Tú te volviste más fuerte.",
+              "pt": "Você ficou mais forte."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volviste",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He became stronger.",
+              "es": "Él se volvió más fuerte.",
+              "pt": "Ele ficou mais forte."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She became stronger.",
+              "es": "Ella se volvió más fuerte.",
+              "pt": "Ela ficou mais forte."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It became stronger.",
+              "es": "Eso se volvió más fuerte.",
+              "pt": "Isso ficou mais forte."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We became stronger.",
+              "es": "Nosotros nos volvimos más fuertes.",
+              "pt": "Nós ficamos mais fortes."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvimos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You became stronger.",
+              "es": "Ustedes se volvieron más fuertes.",
+              "pt": "Vocês ficaram mais fortes."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They became stronger.",
+              "es": "Ellos se volvieron más fuertes.",
+              "pt": "Eles ficaram mais fortes."
+            },
+            "targetWords": {
+              "en": "became",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not become stronger.",
+              "es": "Yo no me volví más fuerte.",
+              "pt": "Eu não fiquei mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volví",
+              "pt": "fiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not become stronger.",
+              "es": "Tú no te volviste más fuerte.",
+              "pt": "Você não ficou mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volviste",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not become stronger.",
+              "es": "Él no se volvió más fuerte.",
+              "pt": "Ele não ficou mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not become stronger.",
+              "es": "Ella no se volvió más fuerte.",
+              "pt": "Ela não ficou mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not become stronger.",
+              "es": "Eso no se volvió más fuerte.",
+              "pt": "Isso não ficou mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not become stronger.",
+              "es": "Nosotros no nos volvimos más fuertes.",
+              "pt": "Nós não ficamos mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvimos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not become stronger.",
+              "es": "Ustedes no se volvieron más fuertes.",
+              "pt": "Vocês não ficaram mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not become stronger.",
+              "es": "Ellos no se volvieron más fuertes.",
+              "pt": "Eles não ficaram mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I become stronger?",
+              "es": "¿Yo me volví más fuerte?",
+              "pt": "Eu fiquei mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volví",
+              "pt": "fiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you become stronger?",
+              "es": "¿Tú te volviste más fuerte?",
+              "pt": "Você ficou mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volviste",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he become stronger?",
+              "es": "¿Él se volvió más fuerte?",
+              "pt": "Ele ficou mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she become stronger?",
+              "es": "¿Ella se volvió más fuerte?",
+              "pt": "Ela ficou mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it become stronger?",
+              "es": "¿Eso se volvió más fuerte?",
+              "pt": "Isso ficou mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvió",
+              "pt": "ficou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we become stronger?",
+              "es": "¿Nosotros nos volvimos más fuertes?",
+              "pt": "Nós ficamos mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvimos",
+              "pt": "ficamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you become stronger?",
+              "es": "¿Ustedes se volvieron más fuertes?",
+              "pt": "Vocês ficaram mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they become stronger?",
+              "es": "¿Ellos se volvieron más fuertes?",
+              "pt": "Eles ficaram mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volvieron",
+              "pt": "ficaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will become stronger.",
+              "es": "Yo me volveré más fuerte.",
+              "pt": "Eu ficarei mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveré",
+              "pt": "ficarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will become stronger.",
+              "es": "Tú te volverás más fuerte.",
+              "pt": "Você ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverás",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will become stronger.",
+              "es": "Él se volverá más fuerte.",
+              "pt": "Ele ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will become stronger.",
+              "es": "Ella se volverá más fuerte.",
+              "pt": "Ela ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will become stronger.",
+              "es": "Eso se volverá más fuerte.",
+              "pt": "Isso ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will become stronger.",
+              "es": "Nosotros nos volveremos más fuertes.",
+              "pt": "Nós ficaremos mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveremos",
+              "pt": "ficaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will become stronger.",
+              "es": "Ustedes se volverán más fuertes.",
+              "pt": "Vocês ficarão mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will become stronger.",
+              "es": "Ellos se volverán más fuertes.",
+              "pt": "Eles ficarão mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not become stronger.",
+              "es": "Yo no me volveré más fuerte.",
+              "pt": "Eu não ficarei mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveré",
+              "pt": "ficarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not become stronger.",
+              "es": "Tú no te volverás más fuerte.",
+              "pt": "Você não ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverás",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not become stronger.",
+              "es": "Él no se volverá más fuerte.",
+              "pt": "Ele não ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not become stronger.",
+              "es": "Ella no se volverá más fuerte.",
+              "pt": "Ela não ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not become stronger.",
+              "es": "Eso no se volverá más fuerte.",
+              "pt": "Isso não ficará mais forte."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not become stronger.",
+              "es": "Nosotros no nos volveremos más fuertes.",
+              "pt": "Nós não ficaremos mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveremos",
+              "pt": "ficaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not become stronger.",
+              "es": "Ustedes no se volverán más fuertes.",
+              "pt": "Vocês não ficarão mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not become stronger.",
+              "es": "Ellos no se volverán más fuertes.",
+              "pt": "Eles não ficarão mais fortes."
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I become stronger?",
+              "es": "¿Yo me volveré más fuerte?",
+              "pt": "Eu ficarei mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveré",
+              "pt": "ficarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you become stronger?",
+              "es": "¿Tú te volverás más fuerte?",
+              "pt": "Você ficará mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverás",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he become stronger?",
+              "es": "¿Él se volverá más fuerte?",
+              "pt": "Ele ficará mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she become stronger?",
+              "es": "¿Ella se volverá más fuerte?",
+              "pt": "Ela ficará mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it become stronger?",
+              "es": "¿Eso se volverá más fuerte?",
+              "pt": "Isso ficará mais forte?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverá",
+              "pt": "ficará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we become stronger?",
+              "es": "¿Nosotros nos volveremos más fuertes?",
+              "pt": "Nós ficaremos mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volveremos",
+              "pt": "ficaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you become stronger?",
+              "es": "¿Ustedes se volverán más fuertes?",
+              "pt": "Vocês ficarão mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they become stronger?",
+              "es": "¿Ellos se volverán más fuertes?",
+              "pt": "Eles ficarão mais fortes?"
+            },
+            "targetWords": {
+              "en": "become",
+              "es": "volverán",
+              "pt": "ficarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

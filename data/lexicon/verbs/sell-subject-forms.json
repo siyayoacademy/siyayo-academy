@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "sell",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I sell books.",
+              "es": "Yo vendo libros.",
+              "pt": "Eu vendo livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendo",
+              "pt": "vendo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You sell books.",
+              "es": "Tú vendes libros.",
+              "pt": "Você vende livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendes",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sells books.",
+              "es": "Él vende libros.",
+              "pt": "Ele vende livros."
+            },
+            "targetWords": {
+              "en": "sells",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sells books.",
+              "es": "Ella vende libros.",
+              "pt": "Ela vende livros."
+            },
+            "targetWords": {
+              "en": "sells",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sells books.",
+              "es": "Eso vende libros.",
+              "pt": "Isso vende livros."
+            },
+            "targetWords": {
+              "en": "sells",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We sell books.",
+              "es": "Nosotros vendemos libros.",
+              "pt": "Nós vendemos livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendemos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You sell books.",
+              "es": "Ustedes venden libros.",
+              "pt": "Vocês vendem livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They sell books.",
+              "es": "Ellos venden libros.",
+              "pt": "Eles vendem livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not sell books.",
+              "es": "Yo no vendo libros.",
+              "pt": "Eu não vendo livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendo",
+              "pt": "vendo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not sell books.",
+              "es": "Tú no vendes libros.",
+              "pt": "Você não vende livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendes",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not sell books.",
+              "es": "Él no vende libros.",
+              "pt": "Ele não vende livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not sell books.",
+              "es": "Ella no vende libros.",
+              "pt": "Ela não vende livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not sell books.",
+              "es": "Eso no vende libros.",
+              "pt": "Isso não vende livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not sell books.",
+              "es": "Nosotros no vendemos libros.",
+              "pt": "Nós não vendemos livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendemos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not sell books.",
+              "es": "Ustedes no venden libros.",
+              "pt": "Vocês não vendem livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not sell books.",
+              "es": "Ellos no venden libros.",
+              "pt": "Eles não vendem livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I sell books?",
+              "es": "¿Yo vendo libros?",
+              "pt": "Eu vendo livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendo",
+              "pt": "vendo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you sell books?",
+              "es": "¿Tú vendes libros?",
+              "pt": "Você vende livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendes",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he sell books?",
+              "es": "¿Él vende libros?",
+              "pt": "Ele vende livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she sell books?",
+              "es": "¿Ella vende libros?",
+              "pt": "Ela vende livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it sell books?",
+              "es": "¿Eso vende libros?",
+              "pt": "Isso vende livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vende",
+              "pt": "vende"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we sell books?",
+              "es": "¿Nosotros vendemos libros?",
+              "pt": "Nós vendemos livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendemos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you sell books?",
+              "es": "¿Ustedes venden libros?",
+              "pt": "Vocês vendem livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they sell books?",
+              "es": "¿Ellos venden libros?",
+              "pt": "Eles vendem livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venden",
+              "pt": "vendem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I sold books.",
+              "es": "Yo vendí libros.",
+              "pt": "Eu vendi livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendí",
+              "pt": "vendi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You sold books.",
+              "es": "Tú vendiste libros.",
+              "pt": "Você vendeu livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendiste",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sold books.",
+              "es": "Él vendió libros.",
+              "pt": "Ele vendeu livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sold books.",
+              "es": "Ella vendió libros.",
+              "pt": "Ela vendeu livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sold books.",
+              "es": "Eso vendió libros.",
+              "pt": "Isso vendeu livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We sold books.",
+              "es": "Nosotros vendimos libros.",
+              "pt": "Nós vendemos livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendimos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You sold books.",
+              "es": "Ustedes vendieron libros.",
+              "pt": "Vocês venderam livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They sold books.",
+              "es": "Ellos vendieron libros.",
+              "pt": "Eles venderam livros."
+            },
+            "targetWords": {
+              "en": "sold",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not sell books.",
+              "es": "Yo no vendí libros.",
+              "pt": "Eu não vendi livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendí",
+              "pt": "vendi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not sell books.",
+              "es": "Tú no vendiste libros.",
+              "pt": "Você não vendeu livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendiste",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not sell books.",
+              "es": "Él no vendió libros.",
+              "pt": "Ele não vendeu livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not sell books.",
+              "es": "Ella no vendió libros.",
+              "pt": "Ela não vendeu livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not sell books.",
+              "es": "Eso no vendió libros.",
+              "pt": "Isso não vendeu livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not sell books.",
+              "es": "Nosotros no vendimos libros.",
+              "pt": "Nós não vendemos livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendimos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not sell books.",
+              "es": "Ustedes no vendieron libros.",
+              "pt": "Vocês não venderam livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not sell books.",
+              "es": "Ellos no vendieron libros.",
+              "pt": "Eles não venderam livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I sell books?",
+              "es": "¿Yo vendí libros?",
+              "pt": "Eu vendi livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendí",
+              "pt": "vendi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you sell books?",
+              "es": "¿Tú vendiste libros?",
+              "pt": "Você vendeu livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendiste",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he sell books?",
+              "es": "¿Él vendió libros?",
+              "pt": "Ele vendeu livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she sell books?",
+              "es": "¿Ella vendió libros?",
+              "pt": "Ela vendeu livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it sell books?",
+              "es": "¿Eso vendió libros?",
+              "pt": "Isso vendeu livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendió",
+              "pt": "vendeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we sell books?",
+              "es": "¿Nosotros vendimos libros?",
+              "pt": "Nós vendemos livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendimos",
+              "pt": "vendemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you sell books?",
+              "es": "¿Ustedes vendieron libros?",
+              "pt": "Vocês venderam livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they sell books?",
+              "es": "¿Ellos vendieron libros?",
+              "pt": "Eles venderam livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "vendieron",
+              "pt": "venderam"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will sell books.",
+              "es": "Yo venderé libros.",
+              "pt": "Eu venderei livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderé",
+              "pt": "venderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will sell books.",
+              "es": "Tú venderás libros.",
+              "pt": "Você venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderás",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will sell books.",
+              "es": "Él venderá libros.",
+              "pt": "Ele venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will sell books.",
+              "es": "Ella venderá libros.",
+              "pt": "Ela venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will sell books.",
+              "es": "Eso venderá libros.",
+              "pt": "Isso venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will sell books.",
+              "es": "Nosotros venderemos libros.",
+              "pt": "Nós venderemos livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderemos",
+              "pt": "venderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will sell books.",
+              "es": "Ustedes venderán libros.",
+              "pt": "Vocês venderão livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will sell books.",
+              "es": "Ellos venderán libros.",
+              "pt": "Eles venderão livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not sell books.",
+              "es": "Yo no venderé libros.",
+              "pt": "Eu não venderei livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderé",
+              "pt": "venderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not sell books.",
+              "es": "Tú no venderás libros.",
+              "pt": "Você não venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderás",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not sell books.",
+              "es": "Él no venderá libros.",
+              "pt": "Ele não venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not sell books.",
+              "es": "Ella no venderá libros.",
+              "pt": "Ela não venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not sell books.",
+              "es": "Eso no venderá libros.",
+              "pt": "Isso não venderá livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not sell books.",
+              "es": "Nosotros no venderemos libros.",
+              "pt": "Nós não venderemos livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderemos",
+              "pt": "venderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not sell books.",
+              "es": "Ustedes no venderán libros.",
+              "pt": "Vocês não venderão livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not sell books.",
+              "es": "Ellos no venderán libros.",
+              "pt": "Eles não venderão livros."
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I sell books?",
+              "es": "¿Yo venderé libros?",
+              "pt": "Eu venderei livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderé",
+              "pt": "venderei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you sell books?",
+              "es": "¿Tú venderás libros?",
+              "pt": "Você venderá livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderás",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he sell books?",
+              "es": "¿Él venderá libros?",
+              "pt": "Ele venderá livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she sell books?",
+              "es": "¿Ella venderá libros?",
+              "pt": "Ela venderá livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it sell books?",
+              "es": "¿Eso venderá libros?",
+              "pt": "Isso venderá livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderá",
+              "pt": "venderá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we sell books?",
+              "es": "¿Nosotros venderemos libros?",
+              "pt": "Nós venderemos livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderemos",
+              "pt": "venderemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you sell books?",
+              "es": "¿Ustedes venderán libros?",
+              "pt": "Vocês venderão livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they sell books?",
+              "es": "¿Ellos venderán libros?",
+              "pt": "Eles venderão livros?"
+            },
+            "targetWords": {
+              "en": "sell",
+              "es": "venderán",
+              "pt": "venderão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

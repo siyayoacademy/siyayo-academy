@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "see",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I see the mountains.",
+              "es": "Yo veo las montañas.",
+              "pt": "Eu vejo as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veo",
+              "pt": "vejo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You see the mountains.",
+              "es": "Tú ves las montañas.",
+              "pt": "Você vê as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ves",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sees the mountains.",
+              "es": "Él ve las montañas.",
+              "pt": "Ele vê as montanhas."
+            },
+            "targetWords": {
+              "en": "sees",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sees the mountains.",
+              "es": "Ella ve las montañas.",
+              "pt": "Ela vê as montanhas."
+            },
+            "targetWords": {
+              "en": "sees",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sees the mountains.",
+              "es": "Eso ve las montañas.",
+              "pt": "Isso vê as montanhas."
+            },
+            "targetWords": {
+              "en": "sees",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We see the mountains.",
+              "es": "Nosotros vemos las montañas.",
+              "pt": "Nós vemos as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vemos",
+              "pt": "vemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You see the mountains.",
+              "es": "Ustedes ven las montañas.",
+              "pt": "Vocês veem as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They see the mountains.",
+              "es": "Ellos ven las montañas.",
+              "pt": "Eles veem as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not see the mountains.",
+              "es": "Yo no veo las montañas.",
+              "pt": "Eu não vejo as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veo",
+              "pt": "vejo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not see the mountains.",
+              "es": "Tú no ves las montañas.",
+              "pt": "Você não vê as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ves",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not see the mountains.",
+              "es": "Él no ve las montañas.",
+              "pt": "Ele não vê as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not see the mountains.",
+              "es": "Ella no ve las montañas.",
+              "pt": "Ela não vê as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not see the mountains.",
+              "es": "Eso no ve las montañas.",
+              "pt": "Isso não vê as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not see the mountains.",
+              "es": "Nosotros no vemos las montañas.",
+              "pt": "Nós não vemos as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vemos",
+              "pt": "vemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not see the mountains.",
+              "es": "Ustedes no ven las montañas.",
+              "pt": "Vocês não veem as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not see the mountains.",
+              "es": "Ellos no ven las montañas.",
+              "pt": "Eles não veem as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I see the mountains?",
+              "es": "¿Yo veo las montañas?",
+              "pt": "Eu vejo as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veo",
+              "pt": "vejo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you see the mountains?",
+              "es": "¿Tú ves las montañas?",
+              "pt": "Você vê as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ves",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he see the mountains?",
+              "es": "¿Él ve las montañas?",
+              "pt": "Ele vê as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she see the mountains?",
+              "es": "¿Ella ve las montañas?",
+              "pt": "Ela vê as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it see the mountains?",
+              "es": "¿Eso ve las montañas?",
+              "pt": "Isso vê as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ve",
+              "pt": "vê"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we see the mountains?",
+              "es": "¿Nosotros vemos las montañas?",
+              "pt": "Nós vemos as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vemos",
+              "pt": "vemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you see the mountains?",
+              "es": "¿Ustedes ven las montañas?",
+              "pt": "Vocês veem as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they see the mountains?",
+              "es": "¿Ellos ven las montañas?",
+              "pt": "Eles veem as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "ven",
+              "pt": "veem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I saw the mountains.",
+              "es": "Yo vi las montañas.",
+              "pt": "Eu vi as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vi",
+              "pt": "vi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You saw the mountains.",
+              "es": "Tú viste las montañas.",
+              "pt": "Você viu as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "viste",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He saw the mountains.",
+              "es": "Él vio las montañas.",
+              "pt": "Ele viu as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She saw the mountains.",
+              "es": "Ella vio las montañas.",
+              "pt": "Ela viu as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It saw the mountains.",
+              "es": "Eso vio las montañas.",
+              "pt": "Isso viu as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We saw the mountains.",
+              "es": "Nosotros vimos las montañas.",
+              "pt": "Nós vimos as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vimos",
+              "pt": "vimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You saw the mountains.",
+              "es": "Ustedes vieron las montañas.",
+              "pt": "Vocês viram as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They saw the mountains.",
+              "es": "Ellos vieron las montañas.",
+              "pt": "Eles viram as montanhas."
+            },
+            "targetWords": {
+              "en": "saw",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not see the mountains.",
+              "es": "Yo no vi las montañas.",
+              "pt": "Eu não vi as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vi",
+              "pt": "vi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not see the mountains.",
+              "es": "Tú no viste las montañas.",
+              "pt": "Você não viu as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "viste",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not see the mountains.",
+              "es": "Él no vio las montañas.",
+              "pt": "Ele não viu as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not see the mountains.",
+              "es": "Ella no vio las montañas.",
+              "pt": "Ela não viu as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not see the mountains.",
+              "es": "Eso no vio las montañas.",
+              "pt": "Isso não viu as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not see the mountains.",
+              "es": "Nosotros no vimos las montañas.",
+              "pt": "Nós não vimos as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vimos",
+              "pt": "vimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not see the mountains.",
+              "es": "Ustedes no vieron las montañas.",
+              "pt": "Vocês não viram as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not see the mountains.",
+              "es": "Ellos no vieron las montañas.",
+              "pt": "Eles não viram as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I see the mountains?",
+              "es": "¿Yo vi las montañas?",
+              "pt": "Eu vi as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vi",
+              "pt": "vi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you see the mountains?",
+              "es": "¿Tú viste las montañas?",
+              "pt": "Você viu as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "viste",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he see the mountains?",
+              "es": "¿Él vio las montañas?",
+              "pt": "Ele viu as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she see the mountains?",
+              "es": "¿Ella vio las montañas?",
+              "pt": "Ela viu as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it see the mountains?",
+              "es": "¿Eso vio las montañas?",
+              "pt": "Isso viu as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vio",
+              "pt": "viu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we see the mountains?",
+              "es": "¿Nosotros vimos las montañas?",
+              "pt": "Nós vimos as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vimos",
+              "pt": "vimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you see the mountains?",
+              "es": "¿Ustedes vieron las montañas?",
+              "pt": "Vocês viram as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they see the mountains?",
+              "es": "¿Ellos vieron las montañas?",
+              "pt": "Eles viram as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "vieron",
+              "pt": "viram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will see the mountains.",
+              "es": "Yo veré las montañas.",
+              "pt": "Eu verei as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veré",
+              "pt": "verei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will see the mountains.",
+              "es": "Tú verás las montañas.",
+              "pt": "Você verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verás",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will see the mountains.",
+              "es": "Él verá las montañas.",
+              "pt": "Ele verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will see the mountains.",
+              "es": "Ella verá las montañas.",
+              "pt": "Ela verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will see the mountains.",
+              "es": "Eso verá las montañas.",
+              "pt": "Isso verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will see the mountains.",
+              "es": "Nosotros veremos las montañas.",
+              "pt": "Nós veremos as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veremos",
+              "pt": "veremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will see the mountains.",
+              "es": "Ustedes verán las montañas.",
+              "pt": "Vocês verão as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will see the mountains.",
+              "es": "Ellos verán las montañas.",
+              "pt": "Eles verão as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not see the mountains.",
+              "es": "Yo no veré las montañas.",
+              "pt": "Eu não verei as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veré",
+              "pt": "verei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not see the mountains.",
+              "es": "Tú no verás las montañas.",
+              "pt": "Você não verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verás",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not see the mountains.",
+              "es": "Él no verá las montañas.",
+              "pt": "Ele não verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not see the mountains.",
+              "es": "Ella no verá las montañas.",
+              "pt": "Ela não verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not see the mountains.",
+              "es": "Eso no verá las montañas.",
+              "pt": "Isso não verá as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not see the mountains.",
+              "es": "Nosotros no veremos las montañas.",
+              "pt": "Nós não veremos as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veremos",
+              "pt": "veremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not see the mountains.",
+              "es": "Ustedes no verán las montañas.",
+              "pt": "Vocês não verão as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not see the mountains.",
+              "es": "Ellos no verán las montañas.",
+              "pt": "Eles não verão as montanhas."
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I see the mountains?",
+              "es": "¿Yo veré las montañas?",
+              "pt": "Eu verei as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veré",
+              "pt": "verei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you see the mountains?",
+              "es": "¿Tú verás las montañas?",
+              "pt": "Você verá as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verás",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he see the mountains?",
+              "es": "¿Él verá las montañas?",
+              "pt": "Ele verá as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she see the mountains?",
+              "es": "¿Ella verá las montañas?",
+              "pt": "Ela verá as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it see the mountains?",
+              "es": "¿Eso verá las montañas?",
+              "pt": "Isso verá as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verá",
+              "pt": "verá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we see the mountains?",
+              "es": "¿Nosotros veremos las montañas?",
+              "pt": "Nós veremos as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "veremos",
+              "pt": "veremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you see the mountains?",
+              "es": "¿Ustedes verán las montañas?",
+              "pt": "Vocês verão as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they see the mountains?",
+              "es": "¿Ellos verán las montañas?",
+              "pt": "Eles verão as montanhas?"
+            },
+            "targetWords": {
+              "en": "see",
+              "es": "verán",
+              "pt": "verão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

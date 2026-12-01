@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "be",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I am here.",
+              "es": "Yo estoy aquí.",
+              "pt": "Eu estou aqui."
+            },
+            "targetWords": {
+              "en": "am",
+              "es": "estoy",
+              "pt": "estou"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You are here.",
+              "es": "Tú estás aquí.",
+              "pt": "Você está aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estás",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He is here.",
+              "es": "Él está aquí.",
+              "pt": "Ele está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She is here.",
+              "es": "Ella está aquí.",
+              "pt": "Ela está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It is here.",
+              "es": "Eso está aquí.",
+              "pt": "Isso está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We are here.",
+              "es": "Nosotros estamos aquí.",
+              "pt": "Nós estamos aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estamos",
+              "pt": "estamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You are here.",
+              "es": "Ustedes están aquí.",
+              "pt": "Vocês estão aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They are here.",
+              "es": "Ellos están aquí.",
+              "pt": "Eles estão aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I am not here.",
+              "es": "Yo no estoy aquí.",
+              "pt": "Eu não estou aqui."
+            },
+            "targetWords": {
+              "en": "am",
+              "es": "estoy",
+              "pt": "estou"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You are not here.",
+              "es": "Tú no estás aquí.",
+              "pt": "Você não está aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estás",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He is not here.",
+              "es": "Él no está aquí.",
+              "pt": "Ele não está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She is not here.",
+              "es": "Ella no está aquí.",
+              "pt": "Ela não está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It is not here.",
+              "es": "Eso no está aquí.",
+              "pt": "Isso não está aqui."
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We are not here.",
+              "es": "Nosotros no estamos aquí.",
+              "pt": "Nós não estamos aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estamos",
+              "pt": "estamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You are not here.",
+              "es": "Ustedes no están aquí.",
+              "pt": "Vocês não estão aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They are not here.",
+              "es": "Ellos no están aquí.",
+              "pt": "Eles não estão aqui."
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Am I here?",
+              "es": "¿Yo estoy aquí?",
+              "pt": "Eu estou aqui?"
+            },
+            "targetWords": {
+              "en": "am",
+              "es": "estoy",
+              "pt": "estou"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Are you here?",
+              "es": "¿Tú estás aquí?",
+              "pt": "Você está aqui?"
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estás",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Is he here?",
+              "es": "¿Él está aquí?",
+              "pt": "Ele está aqui?"
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Is she here?",
+              "es": "¿Ella está aquí?",
+              "pt": "Ela está aqui?"
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Is it here?",
+              "es": "¿Eso está aquí?",
+              "pt": "Isso está aqui?"
+            },
+            "targetWords": {
+              "en": "is",
+              "es": "está",
+              "pt": "está"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Are we here?",
+              "es": "¿Nosotros estamos aquí?",
+              "pt": "Nós estamos aqui?"
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "estamos",
+              "pt": "estamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Are you here?",
+              "es": "¿Ustedes están aquí?",
+              "pt": "Vocês estão aqui?"
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Are they here?",
+              "es": "¿Ellos están aquí?",
+              "pt": "Eles estão aqui?"
+            },
+            "targetWords": {
+              "en": "are",
+              "es": "están",
+              "pt": "estão"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I was here.",
+              "es": "Yo estuve aquí.",
+              "pt": "Eu estive aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuve",
+              "pt": "estive"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You were here.",
+              "es": "Tú estuviste aquí.",
+              "pt": "Você esteve aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuviste",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He was here.",
+              "es": "Él estuvo aquí.",
+              "pt": "Ele esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She was here.",
+              "es": "Ella estuvo aquí.",
+              "pt": "Ela esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It was here.",
+              "es": "Eso estuvo aquí.",
+              "pt": "Isso esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We were here.",
+              "es": "Nosotros estuvimos aquí.",
+              "pt": "Nós estivemos aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvimos",
+              "pt": "estivemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You were here.",
+              "es": "Ustedes estuvieron aquí.",
+              "pt": "Vocês estiveram aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They were here.",
+              "es": "Ellos estuvieron aquí.",
+              "pt": "Eles estiveram aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I was not here.",
+              "es": "Yo no estuve aquí.",
+              "pt": "Eu não estive aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuve",
+              "pt": "estive"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You were not here.",
+              "es": "Tú no estuviste aquí.",
+              "pt": "Você não esteve aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuviste",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He was not here.",
+              "es": "Él no estuvo aquí.",
+              "pt": "Ele não esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She was not here.",
+              "es": "Ella no estuvo aquí.",
+              "pt": "Ela não esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It was not here.",
+              "es": "Eso no estuvo aquí.",
+              "pt": "Isso não esteve aqui."
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We were not here.",
+              "es": "Nosotros no estuvimos aquí.",
+              "pt": "Nós não estivemos aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvimos",
+              "pt": "estivemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You were not here.",
+              "es": "Ustedes no estuvieron aquí.",
+              "pt": "Vocês não estiveram aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They were not here.",
+              "es": "Ellos no estuvieron aquí.",
+              "pt": "Eles não estiveram aqui."
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Was I here?",
+              "es": "¿Yo estuve aquí?",
+              "pt": "Eu estive aqui?"
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuve",
+              "pt": "estive"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Were you here?",
+              "es": "¿Tú estuviste aquí?",
+              "pt": "Você esteve aqui?"
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuviste",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Was he here?",
+              "es": "¿Él estuvo aquí?",
+              "pt": "Ele esteve aqui?"
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Was she here?",
+              "es": "¿Ella estuvo aquí?",
+              "pt": "Ela esteve aqui?"
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Was it here?",
+              "es": "¿Eso estuvo aquí?",
+              "pt": "Isso esteve aqui?"
+            },
+            "targetWords": {
+              "en": "was",
+              "es": "estuvo",
+              "pt": "esteve"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Were we here?",
+              "es": "¿Nosotros estuvimos aquí?",
+              "pt": "Nós estivemos aqui?"
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvimos",
+              "pt": "estivemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Were you here?",
+              "es": "¿Ustedes estuvieron aquí?",
+              "pt": "Vocês estiveram aqui?"
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Were they here?",
+              "es": "¿Ellos estuvieron aquí?",
+              "pt": "Eles estiveram aqui?"
+            },
+            "targetWords": {
+              "en": "were",
+              "es": "estuvieron",
+              "pt": "estiveram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will be here.",
+              "es": "Yo estaré aquí.",
+              "pt": "Eu estarei aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaré",
+              "pt": "estarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will be here.",
+              "es": "Tú estarás aquí.",
+              "pt": "Você estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarás",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will be here.",
+              "es": "Él estará aquí.",
+              "pt": "Ele estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will be here.",
+              "es": "Ella estará aquí.",
+              "pt": "Ela estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will be here.",
+              "es": "Eso estará aquí.",
+              "pt": "Isso estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will be here.",
+              "es": "Nosotros estaremos aquí.",
+              "pt": "Nós estaremos aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaremos",
+              "pt": "estaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will be here.",
+              "es": "Ustedes estarán aquí.",
+              "pt": "Vocês estarão aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will be here.",
+              "es": "Ellos estarán aquí.",
+              "pt": "Eles estarão aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not be here.",
+              "es": "Yo no estaré aquí.",
+              "pt": "Eu não estarei aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaré",
+              "pt": "estarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not be here.",
+              "es": "Tú no estarás aquí.",
+              "pt": "Você não estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarás",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not be here.",
+              "es": "Él no estará aquí.",
+              "pt": "Ele não estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not be here.",
+              "es": "Ella no estará aquí.",
+              "pt": "Ela não estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not be here.",
+              "es": "Eso no estará aquí.",
+              "pt": "Isso não estará aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not be here.",
+              "es": "Nosotros no estaremos aquí.",
+              "pt": "Nós não estaremos aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaremos",
+              "pt": "estaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not be here.",
+              "es": "Ustedes no estarán aquí.",
+              "pt": "Vocês não estarão aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not be here.",
+              "es": "Ellos no estarán aquí.",
+              "pt": "Eles não estarão aqui."
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I be here?",
+              "es": "¿Yo estaré aquí?",
+              "pt": "Eu estarei aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaré",
+              "pt": "estarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you be here?",
+              "es": "¿Tú estarás aquí?",
+              "pt": "Você estará aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarás",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he be here?",
+              "es": "¿Él estará aquí?",
+              "pt": "Ele estará aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she be here?",
+              "es": "¿Ella estará aquí?",
+              "pt": "Ela estará aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it be here?",
+              "es": "¿Eso estará aquí?",
+              "pt": "Isso estará aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estará",
+              "pt": "estará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we be here?",
+              "es": "¿Nosotros estaremos aquí?",
+              "pt": "Nós estaremos aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estaremos",
+              "pt": "estaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you be here?",
+              "es": "¿Ustedes estarán aquí?",
+              "pt": "Vocês estarão aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they be here?",
+              "es": "¿Ellos estarán aquí?",
+              "pt": "Eles estarão aqui?"
+            },
+            "targetWords": {
+              "en": "be",
+              "es": "estarán",
+              "pt": "estarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "throw",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I throw the ball.",
+              "es": "Yo lanzo la pelota.",
+              "pt": "Eu jogo a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzo",
+              "pt": "jogo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You throw the ball.",
+              "es": "Tú lanzas la pelota.",
+              "pt": "Você joga a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzas",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He throws the ball.",
+              "es": "Él lanza la pelota.",
+              "pt": "Ele joga a bola."
+            },
+            "targetWords": {
+              "en": "throws",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She throws the ball.",
+              "es": "Ella lanza la pelota.",
+              "pt": "Ela joga a bola."
+            },
+            "targetWords": {
+              "en": "throws",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It throws the ball.",
+              "es": "Eso lanza la pelota.",
+              "pt": "Isso joga a bola."
+            },
+            "targetWords": {
+              "en": "throws",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We throw the ball.",
+              "es": "Nosotros lanzamos la pelota.",
+              "pt": "Nós jogamos a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You throw the ball.",
+              "es": "Ustedes lanzan la pelota.",
+              "pt": "Vocês jogam a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They throw the ball.",
+              "es": "Ellos lanzan la pelota.",
+              "pt": "Eles jogam a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not throw the ball.",
+              "es": "Yo no lanzo la pelota.",
+              "pt": "Eu não jogo a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzo",
+              "pt": "jogo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not throw the ball.",
+              "es": "Tú no lanzas la pelota.",
+              "pt": "Você não joga a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzas",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not throw the ball.",
+              "es": "Él no lanza la pelota.",
+              "pt": "Ele não joga a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not throw the ball.",
+              "es": "Ella no lanza la pelota.",
+              "pt": "Ela não joga a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not throw the ball.",
+              "es": "Eso no lanza la pelota.",
+              "pt": "Isso não joga a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not throw the ball.",
+              "es": "Nosotros no lanzamos la pelota.",
+              "pt": "Nós não jogamos a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not throw the ball.",
+              "es": "Ustedes no lanzan la pelota.",
+              "pt": "Vocês não jogam a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not throw the ball.",
+              "es": "Ellos no lanzan la pelota.",
+              "pt": "Eles não jogam a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I throw the ball?",
+              "es": "¿Yo lanzo la pelota?",
+              "pt": "Eu jogo a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzo",
+              "pt": "jogo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you throw the ball?",
+              "es": "¿Tú lanzas la pelota?",
+              "pt": "Você joga a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzas",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he throw the ball?",
+              "es": "¿Él lanza la pelota?",
+              "pt": "Ele joga a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she throw the ball?",
+              "es": "¿Ella lanza la pelota?",
+              "pt": "Ela joga a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it throw the ball?",
+              "es": "¿Eso lanza la pelota?",
+              "pt": "Isso joga a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanza",
+              "pt": "joga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we throw the ball?",
+              "es": "¿Nosotros lanzamos la pelota?",
+              "pt": "Nós jogamos a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you throw the ball?",
+              "es": "¿Ustedes lanzan la pelota?",
+              "pt": "Vocês jogam a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they throw the ball?",
+              "es": "¿Ellos lanzan la pelota?",
+              "pt": "Eles jogam a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzan",
+              "pt": "jogam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I threw the ball.",
+              "es": "Yo lancé la pelota.",
+              "pt": "Eu joguei a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lancé",
+              "pt": "joguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You threw the ball.",
+              "es": "Tú lanzaste la pelota.",
+              "pt": "Você jogou a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzaste",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He threw the ball.",
+              "es": "Él lanzó la pelota.",
+              "pt": "Ele jogou a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She threw the ball.",
+              "es": "Ella lanzó la pelota.",
+              "pt": "Ela jogou a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It threw the ball.",
+              "es": "Eso lanzó la pelota.",
+              "pt": "Isso jogou a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We threw the ball.",
+              "es": "Nosotros lanzamos la pelota.",
+              "pt": "Nós jogamos a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You threw the ball.",
+              "es": "Ustedes lanzaron la pelota.",
+              "pt": "Vocês jogaram a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They threw the ball.",
+              "es": "Ellos lanzaron la pelota.",
+              "pt": "Eles jogaram a bola."
+            },
+            "targetWords": {
+              "en": "threw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not throw the ball.",
+              "es": "Yo no lancé la pelota.",
+              "pt": "Eu não joguei a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lancé",
+              "pt": "joguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not throw the ball.",
+              "es": "Tú no lanzaste la pelota.",
+              "pt": "Você não jogou a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaste",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not throw the ball.",
+              "es": "Él no lanzó la pelota.",
+              "pt": "Ele não jogou a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not throw the ball.",
+              "es": "Ella no lanzó la pelota.",
+              "pt": "Ela não jogou a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not throw the ball.",
+              "es": "Eso no lanzó la pelota.",
+              "pt": "Isso não jogou a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not throw the ball.",
+              "es": "Nosotros no lanzamos la pelota.",
+              "pt": "Nós não jogamos a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not throw the ball.",
+              "es": "Ustedes no lanzaron la pelota.",
+              "pt": "Vocês não jogaram a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not throw the ball.",
+              "es": "Ellos no lanzaron la pelota.",
+              "pt": "Eles não jogaram a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I throw the ball?",
+              "es": "¿Yo lancé la pelota?",
+              "pt": "Eu joguei a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lancé",
+              "pt": "joguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you throw the ball?",
+              "es": "¿Tú lanzaste la pelota?",
+              "pt": "Você jogou a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaste",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he throw the ball?",
+              "es": "¿Él lanzó la pelota?",
+              "pt": "Ele jogou a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she throw the ball?",
+              "es": "¿Ella lanzó la pelota?",
+              "pt": "Ela jogou a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it throw the ball?",
+              "es": "¿Eso lanzó la pelota?",
+              "pt": "Isso jogou a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzó",
+              "pt": "jogou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we throw the ball?",
+              "es": "¿Nosotros lanzamos la pelota?",
+              "pt": "Nós jogamos a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzamos",
+              "pt": "jogamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you throw the ball?",
+              "es": "¿Ustedes lanzaron la pelota?",
+              "pt": "Vocês jogaram a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they throw the ball?",
+              "es": "¿Ellos lanzaron la pelota?",
+              "pt": "Eles jogaram a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaron",
+              "pt": "jogaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will throw the ball.",
+              "es": "Yo lanzaré la pelota.",
+              "pt": "Eu jogarei a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaré",
+              "pt": "jogarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will throw the ball.",
+              "es": "Tú lanzarás la pelota.",
+              "pt": "Você jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarás",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will throw the ball.",
+              "es": "Él lanzará la pelota.",
+              "pt": "Ele jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will throw the ball.",
+              "es": "Ella lanzará la pelota.",
+              "pt": "Ela jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will throw the ball.",
+              "es": "Eso lanzará la pelota.",
+              "pt": "Isso jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will throw the ball.",
+              "es": "Nosotros lanzaremos la pelota.",
+              "pt": "Nós jogaremos a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaremos",
+              "pt": "jogaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will throw the ball.",
+              "es": "Ustedes lanzarán la pelota.",
+              "pt": "Vocês jogarão a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will throw the ball.",
+              "es": "Ellos lanzarán la pelota.",
+              "pt": "Eles jogarão a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not throw the ball.",
+              "es": "Yo no lanzaré la pelota.",
+              "pt": "Eu não jogarei a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaré",
+              "pt": "jogarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not throw the ball.",
+              "es": "Tú no lanzarás la pelota.",
+              "pt": "Você não jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarás",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not throw the ball.",
+              "es": "Él no lanzará la pelota.",
+              "pt": "Ele não jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not throw the ball.",
+              "es": "Ella no lanzará la pelota.",
+              "pt": "Ela não jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not throw the ball.",
+              "es": "Eso no lanzará la pelota.",
+              "pt": "Isso não jogará a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not throw the ball.",
+              "es": "Nosotros no lanzaremos la pelota.",
+              "pt": "Nós não jogaremos a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaremos",
+              "pt": "jogaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not throw the ball.",
+              "es": "Ustedes no lanzarán la pelota.",
+              "pt": "Vocês não jogarão a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not throw the ball.",
+              "es": "Ellos no lanzarán la pelota.",
+              "pt": "Eles não jogarão a bola."
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I throw the ball?",
+              "es": "¿Yo lanzaré la pelota?",
+              "pt": "Eu jogarei a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaré",
+              "pt": "jogarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you throw the ball?",
+              "es": "¿Tú lanzarás la pelota?",
+              "pt": "Você jogará a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarás",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he throw the ball?",
+              "es": "¿Él lanzará la pelota?",
+              "pt": "Ele jogará a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she throw the ball?",
+              "es": "¿Ella lanzará la pelota?",
+              "pt": "Ela jogará a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it throw the ball?",
+              "es": "¿Eso lanzará la pelota?",
+              "pt": "Isso jogará a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzará",
+              "pt": "jogará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we throw the ball?",
+              "es": "¿Nosotros lanzaremos la pelota?",
+              "pt": "Nós jogaremos a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzaremos",
+              "pt": "jogaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you throw the ball?",
+              "es": "¿Ustedes lanzarán la pelota?",
+              "pt": "Vocês jogarão a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they throw the ball?",
+              "es": "¿Ellos lanzarán la pelota?",
+              "pt": "Eles jogarão a bola?"
+            },
+            "targetWords": {
+              "en": "throw",
+              "es": "lanzarán",
+              "pt": "jogarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

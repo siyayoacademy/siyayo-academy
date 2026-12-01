@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "divide",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I divide the cake.",
+              "es": "Yo divido el pastel.",
+              "pt": "Eu divido o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divido",
+              "pt": "divido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You divide the cake.",
+              "es": "Tú divides el pastel.",
+              "pt": "Você divide o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divides",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He divides the cake.",
+              "es": "Él divide el pastel.",
+              "pt": "Ele divide o bolo."
+            },
+            "targetWords": {
+              "en": "divides",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She divides the cake.",
+              "es": "Ella divide el pastel.",
+              "pt": "Ela divide o bolo."
+            },
+            "targetWords": {
+              "en": "divides",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It divides the cake.",
+              "es": "Eso divide el pastel.",
+              "pt": "Isso divide o bolo."
+            },
+            "targetWords": {
+              "en": "divides",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We divide the cake.",
+              "es": "Nosotros dividimos el pastel.",
+              "pt": "Nós dividimos o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You divide the cake.",
+              "es": "Ustedes dividen el pastel.",
+              "pt": "Vocês dividem o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They divide the cake.",
+              "es": "Ellos dividen el pastel.",
+              "pt": "Eles dividem o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not divide the cake.",
+              "es": "Yo no divido el pastel.",
+              "pt": "Eu não divido o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divido",
+              "pt": "divido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not divide the cake.",
+              "es": "Tú no divides el pastel.",
+              "pt": "Você não divide o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divides",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not divide the cake.",
+              "es": "Él no divide el pastel.",
+              "pt": "Ele não divide o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not divide the cake.",
+              "es": "Ella no divide el pastel.",
+              "pt": "Ela não divide o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not divide the cake.",
+              "es": "Eso no divide el pastel.",
+              "pt": "Isso não divide o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not divide the cake.",
+              "es": "Nosotros no dividimos el pastel.",
+              "pt": "Nós não dividimos o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not divide the cake.",
+              "es": "Ustedes no dividen el pastel.",
+              "pt": "Vocês não dividem o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not divide the cake.",
+              "es": "Ellos no dividen el pastel.",
+              "pt": "Eles não dividem o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I divide the cake?",
+              "es": "¿Yo divido el pastel?",
+              "pt": "Eu divido o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divido",
+              "pt": "divido"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you divide the cake?",
+              "es": "¿Tú divides el pastel?",
+              "pt": "Você divide o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divides",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he divide the cake?",
+              "es": "¿Él divide el pastel?",
+              "pt": "Ele divide o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she divide the cake?",
+              "es": "¿Ella divide el pastel?",
+              "pt": "Ela divide o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it divide the cake?",
+              "es": "¿Eso divide el pastel?",
+              "pt": "Isso divide o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "divide",
+              "pt": "divide"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we divide the cake?",
+              "es": "¿Nosotros dividimos el pastel?",
+              "pt": "Nós dividimos o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you divide the cake?",
+              "es": "¿Ustedes dividen el pastel?",
+              "pt": "Vocês dividem o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they divide the cake?",
+              "es": "¿Ellos dividen el pastel?",
+              "pt": "Eles dividem o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividen",
+              "pt": "dividem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I divided the cake.",
+              "es": "Yo dividí el pastel.",
+              "pt": "Eu dividi o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividí",
+              "pt": "dividi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You divided the cake.",
+              "es": "Tú dividiste el pastel.",
+              "pt": "Você dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividiste",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He divided the cake.",
+              "es": "Él dividió el pastel.",
+              "pt": "Ele dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She divided the cake.",
+              "es": "Ella dividió el pastel.",
+              "pt": "Ela dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It divided the cake.",
+              "es": "Eso dividió el pastel.",
+              "pt": "Isso dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We divided the cake.",
+              "es": "Nosotros dividimos el pastel.",
+              "pt": "Nós dividimos o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You divided the cake.",
+              "es": "Ustedes dividieron el pastel.",
+              "pt": "Vocês dividiram o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They divided the cake.",
+              "es": "Ellos dividieron el pastel.",
+              "pt": "Eles dividiram o bolo."
+            },
+            "targetWords": {
+              "en": "divided",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not divide the cake.",
+              "es": "Yo no dividí el pastel.",
+              "pt": "Eu não dividi o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividí",
+              "pt": "dividi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not divide the cake.",
+              "es": "Tú no dividiste el pastel.",
+              "pt": "Você não dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiste",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not divide the cake.",
+              "es": "Él no dividió el pastel.",
+              "pt": "Ele não dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not divide the cake.",
+              "es": "Ella no dividió el pastel.",
+              "pt": "Ela não dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not divide the cake.",
+              "es": "Eso no dividió el pastel.",
+              "pt": "Isso não dividiu o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not divide the cake.",
+              "es": "Nosotros no dividimos el pastel.",
+              "pt": "Nós não dividimos o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not divide the cake.",
+              "es": "Ustedes no dividieron el pastel.",
+              "pt": "Vocês não dividiram o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not divide the cake.",
+              "es": "Ellos no dividieron el pastel.",
+              "pt": "Eles não dividiram o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I divide the cake?",
+              "es": "¿Yo dividí el pastel?",
+              "pt": "Eu dividi o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividí",
+              "pt": "dividi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you divide the cake?",
+              "es": "¿Tú dividiste el pastel?",
+              "pt": "Você dividiu o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiste",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he divide the cake?",
+              "es": "¿Él dividió el pastel?",
+              "pt": "Ele dividiu o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she divide the cake?",
+              "es": "¿Ella dividió el pastel?",
+              "pt": "Ela dividiu o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it divide the cake?",
+              "es": "¿Eso dividió el pastel?",
+              "pt": "Isso dividiu o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividió",
+              "pt": "dividiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we divide the cake?",
+              "es": "¿Nosotros dividimos el pastel?",
+              "pt": "Nós dividimos o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividimos",
+              "pt": "dividimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you divide the cake?",
+              "es": "¿Ustedes dividieron el pastel?",
+              "pt": "Vocês dividiram o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they divide the cake?",
+              "es": "¿Ellos dividieron el pastel?",
+              "pt": "Eles dividiram o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividieron",
+              "pt": "dividiram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will divide the cake.",
+              "es": "Yo dividiré el pastel.",
+              "pt": "Eu dividirei o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiré",
+              "pt": "dividirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will divide the cake.",
+              "es": "Tú dividirás el pastel.",
+              "pt": "Você dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirás",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will divide the cake.",
+              "es": "Él dividirá el pastel.",
+              "pt": "Ele dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will divide the cake.",
+              "es": "Ella dividirá el pastel.",
+              "pt": "Ela dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will divide the cake.",
+              "es": "Eso dividirá el pastel.",
+              "pt": "Isso dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will divide the cake.",
+              "es": "Nosotros dividiremos el pastel.",
+              "pt": "Nós dividiremos o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiremos",
+              "pt": "dividiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will divide the cake.",
+              "es": "Ustedes dividirán el pastel.",
+              "pt": "Vocês dividirão o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will divide the cake.",
+              "es": "Ellos dividirán el pastel.",
+              "pt": "Eles dividirão o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not divide the cake.",
+              "es": "Yo no dividiré el pastel.",
+              "pt": "Eu não dividirei o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiré",
+              "pt": "dividirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not divide the cake.",
+              "es": "Tú no dividirás el pastel.",
+              "pt": "Você não dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirás",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not divide the cake.",
+              "es": "Él no dividirá el pastel.",
+              "pt": "Ele não dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not divide the cake.",
+              "es": "Ella no dividirá el pastel.",
+              "pt": "Ela não dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not divide the cake.",
+              "es": "Eso no dividirá el pastel.",
+              "pt": "Isso não dividirá o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not divide the cake.",
+              "es": "Nosotros no dividiremos el pastel.",
+              "pt": "Nós não dividiremos o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiremos",
+              "pt": "dividiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not divide the cake.",
+              "es": "Ustedes no dividirán el pastel.",
+              "pt": "Vocês não dividirão o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not divide the cake.",
+              "es": "Ellos no dividirán el pastel.",
+              "pt": "Eles não dividirão o bolo."
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I divide the cake?",
+              "es": "¿Yo dividiré el pastel?",
+              "pt": "Eu dividirei o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiré",
+              "pt": "dividirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you divide the cake?",
+              "es": "¿Tú dividirás el pastel?",
+              "pt": "Você dividirá o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirás",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he divide the cake?",
+              "es": "¿Él dividirá el pastel?",
+              "pt": "Ele dividirá o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she divide the cake?",
+              "es": "¿Ella dividirá el pastel?",
+              "pt": "Ela dividirá o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it divide the cake?",
+              "es": "¿Eso dividirá el pastel?",
+              "pt": "Isso dividirá o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirá",
+              "pt": "dividirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we divide the cake?",
+              "es": "¿Nosotros dividiremos el pastel?",
+              "pt": "Nós dividiremos o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividiremos",
+              "pt": "dividiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you divide the cake?",
+              "es": "¿Ustedes dividirán el pastel?",
+              "pt": "Vocês dividirão o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they divide the cake?",
+              "es": "¿Ellos dividirán el pastel?",
+              "pt": "Eles dividirão o bolo?"
+            },
+            "targetWords": {
+              "en": "divide",
+              "es": "dividirán",
+              "pt": "dividirão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

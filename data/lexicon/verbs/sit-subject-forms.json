@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "sit",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I sit on the bench.",
+              "es": "Yo me siento en el banco.",
+              "pt": "Eu sento no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "siento",
+              "pt": "sento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You sit on the bench.",
+              "es": "Tú te sientas en el banco.",
+              "pt": "Você senta no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientas",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sits on the bench.",
+              "es": "Él se sienta en el banco.",
+              "pt": "Ele senta no banco."
+            },
+            "targetWords": {
+              "en": "sits",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sits on the bench.",
+              "es": "Ella se sienta en el banco.",
+              "pt": "Ela senta no banco."
+            },
+            "targetWords": {
+              "en": "sits",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sits on the bench.",
+              "es": "Eso se sienta en el banco.",
+              "pt": "Isso senta no banco."
+            },
+            "targetWords": {
+              "en": "sits",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We sit on the bench.",
+              "es": "Nosotros nos sentamos en el banco.",
+              "pt": "Nós sentamos no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You sit on the bench.",
+              "es": "Ustedes se sientan en el banco.",
+              "pt": "Vocês sentam no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They sit on the bench.",
+              "es": "Ellos se sientan en el banco.",
+              "pt": "Eles sentam no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not sit on the bench.",
+              "es": "Yo no me siento en el banco.",
+              "pt": "Eu não sento no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "siento",
+              "pt": "sento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not sit on the bench.",
+              "es": "Tú no te sientas en el banco.",
+              "pt": "Você não senta no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientas",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not sit on the bench.",
+              "es": "Él no se sienta en el banco.",
+              "pt": "Ele não senta no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not sit on the bench.",
+              "es": "Ella no se sienta en el banco.",
+              "pt": "Ela não senta no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not sit on the bench.",
+              "es": "Eso no se sienta en el banco.",
+              "pt": "Isso não senta no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not sit on the bench.",
+              "es": "Nosotros no nos sentamos en el banco.",
+              "pt": "Nós não sentamos no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not sit on the bench.",
+              "es": "Ustedes no se sientan en el banco.",
+              "pt": "Vocês não sentam no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not sit on the bench.",
+              "es": "Ellos no se sientan en el banco.",
+              "pt": "Eles não sentam no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I sit on the bench?",
+              "es": "¿Yo me siento en el banco?",
+              "pt": "Eu sento no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "siento",
+              "pt": "sento"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you sit on the bench?",
+              "es": "¿Tú te sientas en el banco?",
+              "pt": "Você senta no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientas",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he sit on the bench?",
+              "es": "¿Él se sienta en el banco?",
+              "pt": "Ele senta no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she sit on the bench?",
+              "es": "¿Ella se sienta en el banco?",
+              "pt": "Ela senta no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it sit on the bench?",
+              "es": "¿Eso se sienta en el banco?",
+              "pt": "Isso senta no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sienta",
+              "pt": "senta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we sit on the bench?",
+              "es": "¿Nosotros nos sentamos en el banco?",
+              "pt": "Nós sentamos no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you sit on the bench?",
+              "es": "¿Ustedes se sientan en el banco?",
+              "pt": "Vocês sentam no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they sit on the bench?",
+              "es": "¿Ellos se sientan en el banco?",
+              "pt": "Eles sentam no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sientan",
+              "pt": "sentam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I sat on the bench.",
+              "es": "Yo me senté en el banco.",
+              "pt": "Eu sentei no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "senté",
+              "pt": "sentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You sat on the bench.",
+              "es": "Tú te sentaste en el banco.",
+              "pt": "Você sentou no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentaste",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sat on the bench.",
+              "es": "Él se sentó en el banco.",
+              "pt": "Ele sentou no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sat on the bench.",
+              "es": "Ella se sentó en el banco.",
+              "pt": "Ela sentou no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sat on the bench.",
+              "es": "Eso se sentó en el banco.",
+              "pt": "Isso sentou no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We sat on the bench.",
+              "es": "Nosotros nos sentamos en el banco.",
+              "pt": "Nós sentamos no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You sat on the bench.",
+              "es": "Ustedes se sentaron en el banco.",
+              "pt": "Vocês sentaram no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They sat on the bench.",
+              "es": "Ellos se sentaron en el banco.",
+              "pt": "Eles sentaram no banco."
+            },
+            "targetWords": {
+              "en": "sat",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not sit on the bench.",
+              "es": "Yo no me senté en el banco.",
+              "pt": "Eu não sentei no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "senté",
+              "pt": "sentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not sit on the bench.",
+              "es": "Tú no te sentaste en el banco.",
+              "pt": "Você não sentou no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaste",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not sit on the bench.",
+              "es": "Él no se sentó en el banco.",
+              "pt": "Ele não sentou no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not sit on the bench.",
+              "es": "Ella no se sentó en el banco.",
+              "pt": "Ela não sentou no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not sit on the bench.",
+              "es": "Eso no se sentó en el banco.",
+              "pt": "Isso não sentou no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not sit on the bench.",
+              "es": "Nosotros no nos sentamos en el banco.",
+              "pt": "Nós não sentamos no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not sit on the bench.",
+              "es": "Ustedes no se sentaron en el banco.",
+              "pt": "Vocês não sentaram no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not sit on the bench.",
+              "es": "Ellos no se sentaron en el banco.",
+              "pt": "Eles não sentaram no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I sit on the bench?",
+              "es": "¿Yo me senté en el banco?",
+              "pt": "Eu sentei no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "senté",
+              "pt": "sentei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you sit on the bench?",
+              "es": "¿Tú te sentaste en el banco?",
+              "pt": "Você sentou no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaste",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he sit on the bench?",
+              "es": "¿Él se sentó en el banco?",
+              "pt": "Ele sentou no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she sit on the bench?",
+              "es": "¿Ella se sentó en el banco?",
+              "pt": "Ela sentou no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it sit on the bench?",
+              "es": "¿Eso se sentó en el banco?",
+              "pt": "Isso sentou no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentó",
+              "pt": "sentou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we sit on the bench?",
+              "es": "¿Nosotros nos sentamos en el banco?",
+              "pt": "Nós sentamos no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentamos",
+              "pt": "sentamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you sit on the bench?",
+              "es": "¿Ustedes se sentaron en el banco?",
+              "pt": "Vocês sentaram no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they sit on the bench?",
+              "es": "¿Ellos se sentaron en el banco?",
+              "pt": "Eles sentaram no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaron",
+              "pt": "sentaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will sit on the bench.",
+              "es": "Yo me sentaré en el banco.",
+              "pt": "Eu sentarei no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaré",
+              "pt": "sentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will sit on the bench.",
+              "es": "Tú te sentarás en el banco.",
+              "pt": "Você sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarás",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will sit on the bench.",
+              "es": "Él se sentará en el banco.",
+              "pt": "Ele sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will sit on the bench.",
+              "es": "Ella se sentará en el banco.",
+              "pt": "Ela sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will sit on the bench.",
+              "es": "Eso se sentará en el banco.",
+              "pt": "Isso sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will sit on the bench.",
+              "es": "Nosotros nos sentaremos en el banco.",
+              "pt": "Nós sentaremos no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaremos",
+              "pt": "sentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will sit on the bench.",
+              "es": "Ustedes se sentarán en el banco.",
+              "pt": "Vocês sentarão no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will sit on the bench.",
+              "es": "Ellos se sentarán en el banco.",
+              "pt": "Eles sentarão no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not sit on the bench.",
+              "es": "Yo no me sentaré en el banco.",
+              "pt": "Eu não sentarei no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaré",
+              "pt": "sentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not sit on the bench.",
+              "es": "Tú no te sentarás en el banco.",
+              "pt": "Você não sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarás",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not sit on the bench.",
+              "es": "Él no se sentará en el banco.",
+              "pt": "Ele não sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not sit on the bench.",
+              "es": "Ella no se sentará en el banco.",
+              "pt": "Ela não sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not sit on the bench.",
+              "es": "Eso no se sentará en el banco.",
+              "pt": "Isso não sentará no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not sit on the bench.",
+              "es": "Nosotros no nos sentaremos en el banco.",
+              "pt": "Nós não sentaremos no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaremos",
+              "pt": "sentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not sit on the bench.",
+              "es": "Ustedes no se sentarán en el banco.",
+              "pt": "Vocês não sentarão no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not sit on the bench.",
+              "es": "Ellos no se sentarán en el banco.",
+              "pt": "Eles não sentarão no banco."
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I sit on the bench?",
+              "es": "¿Yo me sentaré en el banco?",
+              "pt": "Eu sentarei no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaré",
+              "pt": "sentarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you sit on the bench?",
+              "es": "¿Tú te sentarás en el banco?",
+              "pt": "Você sentará no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarás",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he sit on the bench?",
+              "es": "¿Él se sentará en el banco?",
+              "pt": "Ele sentará no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she sit on the bench?",
+              "es": "¿Ella se sentará en el banco?",
+              "pt": "Ela sentará no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it sit on the bench?",
+              "es": "¿Eso se sentará en el banco?",
+              "pt": "Isso sentará no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentará",
+              "pt": "sentará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we sit on the bench?",
+              "es": "¿Nosotros nos sentaremos en el banco?",
+              "pt": "Nós sentaremos no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentaremos",
+              "pt": "sentaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you sit on the bench?",
+              "es": "¿Ustedes se sentarán en el banco?",
+              "pt": "Vocês sentarão no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they sit on the bench?",
+              "es": "¿Ellos se sentarán en el banco?",
+              "pt": "Eles sentarão no banco?"
+            },
+            "targetWords": {
+              "en": "sit",
+              "es": "sentarán",
+              "pt": "sentarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

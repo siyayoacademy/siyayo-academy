@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "leave",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I leave early.",
+              "es": "Yo salgo temprano.",
+              "pt": "Eu saio cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salgo",
+              "pt": "saio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You leave early.",
+              "es": "Tú sales temprano.",
+              "pt": "Você sai cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sales",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He leaves early.",
+              "es": "Él sale temprano.",
+              "pt": "Ele sai cedo."
+            },
+            "targetWords": {
+              "en": "leaves",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She leaves early.",
+              "es": "Ella sale temprano.",
+              "pt": "Ela sai cedo."
+            },
+            "targetWords": {
+              "en": "leaves",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It leaves early.",
+              "es": "Eso sale temprano.",
+              "pt": "Isso sai cedo."
+            },
+            "targetWords": {
+              "en": "leaves",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We leave early.",
+              "es": "Nosotros salimos temprano.",
+              "pt": "Nós saímos cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You leave early.",
+              "es": "Ustedes salen temprano.",
+              "pt": "Vocês saem cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They leave early.",
+              "es": "Ellos salen temprano.",
+              "pt": "Eles saem cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not leave early.",
+              "es": "Yo no salgo temprano.",
+              "pt": "Eu não saio cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salgo",
+              "pt": "saio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not leave early.",
+              "es": "Tú no sales temprano.",
+              "pt": "Você não sai cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sales",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not leave early.",
+              "es": "Él no sale temprano.",
+              "pt": "Ele não sai cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not leave early.",
+              "es": "Ella no sale temprano.",
+              "pt": "Ela não sai cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not leave early.",
+              "es": "Eso no sale temprano.",
+              "pt": "Isso não sai cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not leave early.",
+              "es": "Nosotros no salimos temprano.",
+              "pt": "Nós não saímos cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not leave early.",
+              "es": "Ustedes no salen temprano.",
+              "pt": "Vocês não saem cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not leave early.",
+              "es": "Ellos no salen temprano.",
+              "pt": "Eles não saem cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I leave early?",
+              "es": "¿Yo salgo temprano?",
+              "pt": "Eu saio cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salgo",
+              "pt": "saio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you leave early?",
+              "es": "¿Tú sales temprano?",
+              "pt": "Você sai cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sales",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he leave early?",
+              "es": "¿Él sale temprano?",
+              "pt": "Ele sai cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she leave early?",
+              "es": "¿Ella sale temprano?",
+              "pt": "Ela sai cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it leave early?",
+              "es": "¿Eso sale temprano?",
+              "pt": "Isso sai cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "sale",
+              "pt": "sai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we leave early?",
+              "es": "¿Nosotros salimos temprano?",
+              "pt": "Nós saímos cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you leave early?",
+              "es": "¿Ustedes salen temprano?",
+              "pt": "Vocês saem cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they leave early?",
+              "es": "¿Ellos salen temprano?",
+              "pt": "Eles saem cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salen",
+              "pt": "saem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I left early.",
+              "es": "Yo salí temprano.",
+              "pt": "Eu saí cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salí",
+              "pt": "saí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You left early.",
+              "es": "Tú saliste temprano.",
+              "pt": "Você saiu cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "saliste",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He left early.",
+              "es": "Él salió temprano.",
+              "pt": "Ele saiu cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She left early.",
+              "es": "Ella salió temprano.",
+              "pt": "Ela saiu cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It left early.",
+              "es": "Eso salió temprano.",
+              "pt": "Isso saiu cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We left early.",
+              "es": "Nosotros salimos temprano.",
+              "pt": "Nós saímos cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You left early.",
+              "es": "Ustedes salieron temprano.",
+              "pt": "Vocês saíram cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They left early.",
+              "es": "Ellos salieron temprano.",
+              "pt": "Eles saíram cedo."
+            },
+            "targetWords": {
+              "en": "left",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not leave early.",
+              "es": "Yo no salí temprano.",
+              "pt": "Eu não saí cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salí",
+              "pt": "saí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not leave early.",
+              "es": "Tú no saliste temprano.",
+              "pt": "Você não saiu cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saliste",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not leave early.",
+              "es": "Él no salió temprano.",
+              "pt": "Ele não saiu cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not leave early.",
+              "es": "Ella no salió temprano.",
+              "pt": "Ela não saiu cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not leave early.",
+              "es": "Eso no salió temprano.",
+              "pt": "Isso não saiu cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not leave early.",
+              "es": "Nosotros no salimos temprano.",
+              "pt": "Nós não saímos cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not leave early.",
+              "es": "Ustedes no salieron temprano.",
+              "pt": "Vocês não saíram cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not leave early.",
+              "es": "Ellos no salieron temprano.",
+              "pt": "Eles não saíram cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I leave early?",
+              "es": "¿Yo salí temprano?",
+              "pt": "Eu saí cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salí",
+              "pt": "saí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you leave early?",
+              "es": "¿Tú saliste temprano?",
+              "pt": "Você saiu cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saliste",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he leave early?",
+              "es": "¿Él salió temprano?",
+              "pt": "Ele saiu cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she leave early?",
+              "es": "¿Ella salió temprano?",
+              "pt": "Ela saiu cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it leave early?",
+              "es": "¿Eso salió temprano?",
+              "pt": "Isso saiu cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salió",
+              "pt": "saiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we leave early?",
+              "es": "¿Nosotros salimos temprano?",
+              "pt": "Nós saímos cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salimos",
+              "pt": "saímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you leave early?",
+              "es": "¿Ustedes salieron temprano?",
+              "pt": "Vocês saíram cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they leave early?",
+              "es": "¿Ellos salieron temprano?",
+              "pt": "Eles saíram cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "salieron",
+              "pt": "saíram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will leave early.",
+              "es": "Yo saldré temprano.",
+              "pt": "Eu sairei cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldré",
+              "pt": "sairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will leave early.",
+              "es": "Tú saldrás temprano.",
+              "pt": "Você sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrás",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will leave early.",
+              "es": "Él saldrá temprano.",
+              "pt": "Ele sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will leave early.",
+              "es": "Ella saldrá temprano.",
+              "pt": "Ela sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will leave early.",
+              "es": "Eso saldrá temprano.",
+              "pt": "Isso sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will leave early.",
+              "es": "Nosotros saldremos temprano.",
+              "pt": "Nós sairemos cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldremos",
+              "pt": "sairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will leave early.",
+              "es": "Ustedes saldrán temprano.",
+              "pt": "Vocês sairão cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will leave early.",
+              "es": "Ellos saldrán temprano.",
+              "pt": "Eles sairão cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not leave early.",
+              "es": "Yo no saldré temprano.",
+              "pt": "Eu não sairei cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldré",
+              "pt": "sairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not leave early.",
+              "es": "Tú no saldrás temprano.",
+              "pt": "Você não sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrás",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not leave early.",
+              "es": "Él no saldrá temprano.",
+              "pt": "Ele não sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not leave early.",
+              "es": "Ella no saldrá temprano.",
+              "pt": "Ela não sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not leave early.",
+              "es": "Eso no saldrá temprano.",
+              "pt": "Isso não sairá cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not leave early.",
+              "es": "Nosotros no saldremos temprano.",
+              "pt": "Nós não sairemos cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldremos",
+              "pt": "sairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not leave early.",
+              "es": "Ustedes no saldrán temprano.",
+              "pt": "Vocês não sairão cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not leave early.",
+              "es": "Ellos no saldrán temprano.",
+              "pt": "Eles não sairão cedo."
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I leave early?",
+              "es": "¿Yo saldré temprano?",
+              "pt": "Eu sairei cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldré",
+              "pt": "sairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you leave early?",
+              "es": "¿Tú saldrás temprano?",
+              "pt": "Você sairá cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrás",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he leave early?",
+              "es": "¿Él saldrá temprano?",
+              "pt": "Ele sairá cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she leave early?",
+              "es": "¿Ella saldrá temprano?",
+              "pt": "Ela sairá cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it leave early?",
+              "es": "¿Eso saldrá temprano?",
+              "pt": "Isso sairá cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrá",
+              "pt": "sairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we leave early?",
+              "es": "¿Nosotros saldremos temprano?",
+              "pt": "Nós sairemos cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldremos",
+              "pt": "sairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you leave early?",
+              "es": "¿Ustedes saldrán temprano?",
+              "pt": "Vocês sairão cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they leave early?",
+              "es": "¿Ellos saldrán temprano?",
+              "pt": "Eles sairão cedo?"
+            },
+            "targetWords": {
+              "en": "leave",
+              "es": "saldrán",
+              "pt": "sairão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

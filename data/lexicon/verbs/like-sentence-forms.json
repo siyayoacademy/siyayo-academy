@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "like",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I like this music.",
+            "es": "A mí me gusta esta música.",
+            "pt": "Eu aprecio esta música."
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gusta",
+            "pt": "aprecio"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not like this music.",
+            "es": "A mí no me gusta esta música.",
+            "pt": "Eu não aprecio esta música."
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gusta",
+            "pt": "aprecio"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I like this music?",
+            "es": "¿A mí me gusta esta música?",
+            "pt": "Eu aprecio esta música?"
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gusta",
+            "pt": "aprecio"
+          }
+        }
+      }
+    },
+    {
+      "verb": "like",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I liked this music.",
+            "es": "A mí me gustó esta música.",
+            "pt": "Eu apreciei esta música."
+          },
+          "targetWords": {
+            "en": "liked",
+            "es": "gustó",
+            "pt": "apreciei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not like this music.",
+            "es": "A mí no me gustó esta música.",
+            "pt": "Eu não apreciei esta música."
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gustó",
+            "pt": "apreciei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I like this music?",
+            "es": "¿A mí me gustó esta música?",
+            "pt": "Eu apreciei esta música?"
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gustó",
+            "pt": "apreciei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "like",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will like this music.",
+            "es": "A mí me gustará esta música.",
+            "pt": "Eu apreciarei esta música."
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gustará",
+            "pt": "apreciarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not like this music.",
+            "es": "A mí no me gustará esta música.",
+            "pt": "Eu não apreciarei esta música."
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gustará",
+            "pt": "apreciarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I like this music?",
+            "es": "¿A mí me gustará esta música?",
+            "pt": "Eu apreciarei esta música?"
+          },
+          "targetWords": {
+            "en": "like",
+            "es": "gustará",
+            "pt": "apreciarei"
+          }
+        }
+      }
+    }
+  ]
+}

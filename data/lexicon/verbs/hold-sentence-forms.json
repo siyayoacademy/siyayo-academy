@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "hold",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I hold the rope.",
+            "es": "Yo sostengo la cuerda.",
+            "pt": "Eu seguro a corda."
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostengo",
+            "pt": "seguro"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not hold the rope.",
+            "es": "Yo no sostengo la cuerda.",
+            "pt": "Eu não seguro a corda."
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostengo",
+            "pt": "seguro"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I hold the rope?",
+            "es": "¿Yo sostengo la cuerda?",
+            "pt": "Eu seguro a corda?"
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostengo",
+            "pt": "seguro"
+          }
+        }
+      }
+    },
+    {
+      "verb": "hold",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I held the rope.",
+            "es": "Yo sostuve la cuerda.",
+            "pt": "Eu segurei a corda."
+          },
+          "targetWords": {
+            "en": "held",
+            "es": "sostuve",
+            "pt": "segurei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not hold the rope.",
+            "es": "Yo no sostuve la cuerda.",
+            "pt": "Eu não segurei a corda."
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostuve",
+            "pt": "segurei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I hold the rope?",
+            "es": "¿Yo sostuve la cuerda?",
+            "pt": "Eu segurei a corda?"
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostuve",
+            "pt": "segurei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "hold",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will hold the rope.",
+            "es": "Yo sostendré la cuerda.",
+            "pt": "Eu segurarei a corda."
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostendré",
+            "pt": "segurarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not hold the rope.",
+            "es": "Yo no sostendré la cuerda.",
+            "pt": "Eu não segurarei a corda."
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostendré",
+            "pt": "segurarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I hold the rope?",
+            "es": "¿Yo sostendré la cuerda?",
+            "pt": "Eu segurarei a corda?"
+          },
+          "targetWords": {
+            "en": "hold",
+            "es": "sostendré",
+            "pt": "segurarei"
+          }
+        }
+      }
+    }
+  ]
+}

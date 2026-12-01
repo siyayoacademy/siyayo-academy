@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "cost",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It costs more than expected.",
+            "es": "Eso cuesta más de lo esperado.",
+            "pt": "Isso custa mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "costs",
+            "es": "cuesta",
+            "pt": "custa"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It does not cost more than expected.",
+            "es": "Eso no cuesta más de lo esperado.",
+            "pt": "Isso não custa mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "cuesta",
+            "pt": "custa"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Does it cost more than expected?",
+            "es": "¿Eso cuesta más de lo esperado?",
+            "pt": "Isso custa mais do que o esperado?"
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "cuesta",
+            "pt": "custa"
+          }
+        }
+      }
+    },
+    {
+      "verb": "cost",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It cost more than expected.",
+            "es": "Eso costó más de lo esperado.",
+            "pt": "Isso custou mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costó",
+            "pt": "custou"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It did not cost more than expected.",
+            "es": "Eso no costó más de lo esperado.",
+            "pt": "Isso não custou mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costó",
+            "pt": "custou"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did it cost more than expected?",
+            "es": "¿Eso costó más de lo esperado?",
+            "pt": "Isso custou mais do que o esperado?"
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costó",
+            "pt": "custou"
+          }
+        }
+      }
+    },
+    {
+      "verb": "cost",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "It will cost more than expected.",
+            "es": "Eso costará más de lo esperado.",
+            "pt": "Isso custará mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costará",
+            "pt": "custará"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "It will not cost more than expected.",
+            "es": "Eso no costará más de lo esperado.",
+            "pt": "Isso não custará mais do que o esperado."
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costará",
+            "pt": "custará"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will it cost more than expected?",
+            "es": "¿Eso costará más de lo esperado?",
+            "pt": "Isso custará mais do que o esperado?"
+          },
+          "targetWords": {
+            "en": "cost",
+            "es": "costará",
+            "pt": "custará"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -343,12 +343,13 @@ if (Array.isArray(actions) && Array.isArray(subjects)) {
   if (new Set(subjectIds).size !== subjectIds.length) fail('Duplicate subject IDs in subjects.json');
 
   for (const action of actions) {
+    if (action.allowedSubjects && (new Set(action.allowedSubjects).size !== action.allowedSubjects.length || action.allowedSubjects.some(id => !subjectIds.includes(id)))) fail('Invalid allowedSubjects', action.id);
     const sentencePath = path.join(VERB_DIR, `${action.id}-sentence-forms.json`);
     const subjectPath = path.join(VERB_DIR, `${action.id}-subject-forms.json`);
     if (!fs.existsSync(sentencePath)) fail('Missing sentence forms file', path.relative(ROOT, sentencePath));
     else { validateSentenceFile(action.id, sentencePath); validateEnglishAuxiliaries(action, sentencePath, false); }
     if (!fs.existsSync(subjectPath)) fail('Missing subject forms file', path.relative(ROOT, subjectPath));
-    else { validateSubjectFile(action.id, subjectPath, subjectIds); validateEnglishAuxiliaries(action, subjectPath, true); }
+    else { validateSubjectFile(action.id, subjectPath, action.allowedSubjects || subjectIds); validateEnglishAuxiliaries(action, subjectPath, true); }
   }
 
   nounCorpus = validateNouns();

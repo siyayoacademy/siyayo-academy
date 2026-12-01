@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "decide",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I decide to help.",
+            "es": "Yo decido ayudar.",
+            "pt": "Eu decido ajudar."
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decido",
+            "pt": "decido"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not decide to help.",
+            "es": "Yo no decido ayudar.",
+            "pt": "Eu não decido ajudar."
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decido",
+            "pt": "decido"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I decide to help?",
+            "es": "¿Yo decido ayudar?",
+            "pt": "Eu decido ajudar?"
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decido",
+            "pt": "decido"
+          }
+        }
+      }
+    },
+    {
+      "verb": "decide",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I decided to help.",
+            "es": "Yo decidí ayudar.",
+            "pt": "Eu decidi ajudar."
+          },
+          "targetWords": {
+            "en": "decided",
+            "es": "decidí",
+            "pt": "decidi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not decide to help.",
+            "es": "Yo no decidí ayudar.",
+            "pt": "Eu não decidi ajudar."
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decidí",
+            "pt": "decidi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I decide to help?",
+            "es": "¿Yo decidí ayudar?",
+            "pt": "Eu decidi ajudar?"
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decidí",
+            "pt": "decidi"
+          }
+        }
+      }
+    },
+    {
+      "verb": "decide",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will decide to help.",
+            "es": "Yo decidiré ayudar.",
+            "pt": "Eu decidirei ajudar."
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decidiré",
+            "pt": "decidirei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not decide to help.",
+            "es": "Yo no decidiré ayudar.",
+            "pt": "Eu não decidirei ajudar."
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decidiré",
+            "pt": "decidirei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I decide to help?",
+            "es": "¿Yo decidiré ayudar?",
+            "pt": "Eu decidirei ajudar?"
+          },
+          "targetWords": {
+            "en": "decide",
+            "es": "decidiré",
+            "pt": "decidirei"
+          }
+        }
+      }
+    }
+  ]
+}

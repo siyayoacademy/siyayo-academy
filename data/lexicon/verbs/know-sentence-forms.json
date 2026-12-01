@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "know",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I know the answer.",
+            "es": "Yo sé la respuesta.",
+            "pt": "Eu sei a resposta."
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sé",
+            "pt": "sei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not know the answer.",
+            "es": "Yo no sé la respuesta.",
+            "pt": "Eu não sei a resposta."
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sé",
+            "pt": "sei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I know the answer?",
+            "es": "¿Yo sé la respuesta?",
+            "pt": "Eu sei a resposta?"
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sé",
+            "pt": "sei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "know",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I knew the answer.",
+            "es": "Yo supe la respuesta.",
+            "pt": "Eu soube a resposta."
+          },
+          "targetWords": {
+            "en": "knew",
+            "es": "supe",
+            "pt": "soube"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not know the answer.",
+            "es": "Yo no supe la respuesta.",
+            "pt": "Eu não soube a resposta."
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "supe",
+            "pt": "soube"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I know the answer?",
+            "es": "¿Yo supe la respuesta?",
+            "pt": "Eu soube a resposta?"
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "supe",
+            "pt": "soube"
+          }
+        }
+      }
+    },
+    {
+      "verb": "know",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will know the answer.",
+            "es": "Yo sabré la respuesta.",
+            "pt": "Eu saberei a resposta."
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sabré",
+            "pt": "saberei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not know the answer.",
+            "es": "Yo no sabré la respuesta.",
+            "pt": "Eu não saberei a resposta."
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sabré",
+            "pt": "saberei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I know the answer?",
+            "es": "¿Yo sabré la respuesta?",
+            "pt": "Eu saberei a resposta?"
+          },
+          "targetWords": {
+            "en": "know",
+            "es": "sabré",
+            "pt": "saberei"
+          }
+        }
+      }
+    }
+  ]
+}

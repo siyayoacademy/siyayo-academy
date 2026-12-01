@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "do",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I do the exercise.",
+            "es": "Yo hago el ejercicio.",
+            "pt": "Eu faço o exercício."
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "hago",
+            "pt": "faço"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not do the exercise.",
+            "es": "Yo no hago el ejercicio.",
+            "pt": "Eu não faço o exercício."
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "hago",
+            "pt": "faço"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I do the exercise?",
+            "es": "¿Yo hago el ejercicio?",
+            "pt": "Eu faço o exercício?"
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "hago",
+            "pt": "faço"
+          }
+        }
+      }
+    },
+    {
+      "verb": "do",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I did the exercise.",
+            "es": "Yo hice el ejercicio.",
+            "pt": "Eu fiz o exercício."
+          },
+          "targetWords": {
+            "en": "did",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not do the exercise.",
+            "es": "Yo no hice el ejercicio.",
+            "pt": "Eu não fiz o exercício."
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I do the exercise?",
+            "es": "¿Yo hice el ejercicio?",
+            "pt": "Eu fiz o exercício?"
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        }
+      }
+    },
+    {
+      "verb": "do",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will do the exercise.",
+            "es": "Yo haré el ejercicio.",
+            "pt": "Eu farei o exercício."
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "haré",
+            "pt": "farei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not do the exercise.",
+            "es": "Yo no haré el ejercicio.",
+            "pt": "Eu não farei o exercício."
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "haré",
+            "pt": "farei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I do the exercise?",
+            "es": "¿Yo haré el ejercicio?",
+            "pt": "Eu farei o exercício?"
+          },
+          "targetWords": {
+            "en": "do",
+            "es": "haré",
+            "pt": "farei"
+          }
+        }
+      }
+    }
+  ]
+}

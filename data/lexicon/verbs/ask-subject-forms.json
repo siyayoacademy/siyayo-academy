@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "ask",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I ask about the course.",
+              "es": "Yo pregunto por el curso.",
+              "pt": "Eu pergunto sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunto",
+              "pt": "pergunto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You ask about the course.",
+              "es": "Tú preguntas por el curso.",
+              "pt": "Você pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntas",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He asks about the course.",
+              "es": "Él pregunta por el curso.",
+              "pt": "Ele pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "asks",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She asks about the course.",
+              "es": "Ella pregunta por el curso.",
+              "pt": "Ela pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "asks",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It asks about the course.",
+              "es": "Eso pregunta por el curso.",
+              "pt": "Isso pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "asks",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We ask about the course.",
+              "es": "Nosotros preguntamos por el curso.",
+              "pt": "Nós perguntamos sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You ask about the course.",
+              "es": "Ustedes preguntan por el curso.",
+              "pt": "Vocês perguntam sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They ask about the course.",
+              "es": "Ellos preguntan por el curso.",
+              "pt": "Eles perguntam sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not ask about the course.",
+              "es": "Yo no pregunto por el curso.",
+              "pt": "Eu não pergunto sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunto",
+              "pt": "pergunto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not ask about the course.",
+              "es": "Tú no preguntas por el curso.",
+              "pt": "Você não pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntas",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not ask about the course.",
+              "es": "Él no pregunta por el curso.",
+              "pt": "Ele não pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not ask about the course.",
+              "es": "Ella no pregunta por el curso.",
+              "pt": "Ela não pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not ask about the course.",
+              "es": "Eso no pregunta por el curso.",
+              "pt": "Isso não pergunta sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not ask about the course.",
+              "es": "Nosotros no preguntamos por el curso.",
+              "pt": "Nós não perguntamos sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not ask about the course.",
+              "es": "Ustedes no preguntan por el curso.",
+              "pt": "Vocês não perguntam sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not ask about the course.",
+              "es": "Ellos no preguntan por el curso.",
+              "pt": "Eles não perguntam sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I ask about the course?",
+              "es": "¿Yo pregunto por el curso?",
+              "pt": "Eu pergunto sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunto",
+              "pt": "pergunto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you ask about the course?",
+              "es": "¿Tú preguntas por el curso?",
+              "pt": "Você pergunta sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntas",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he ask about the course?",
+              "es": "¿Él pregunta por el curso?",
+              "pt": "Ele pergunta sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she ask about the course?",
+              "es": "¿Ella pregunta por el curso?",
+              "pt": "Ela pergunta sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it ask about the course?",
+              "es": "¿Eso pregunta por el curso?",
+              "pt": "Isso pergunta sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunta",
+              "pt": "pergunta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we ask about the course?",
+              "es": "¿Nosotros preguntamos por el curso?",
+              "pt": "Nós perguntamos sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you ask about the course?",
+              "es": "¿Ustedes preguntan por el curso?",
+              "pt": "Vocês perguntam sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they ask about the course?",
+              "es": "¿Ellos preguntan por el curso?",
+              "pt": "Eles perguntam sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntan",
+              "pt": "perguntam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I asked about the course.",
+              "es": "Yo pregunté por el curso.",
+              "pt": "Eu perguntei sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "pregunté",
+              "pt": "perguntei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You asked about the course.",
+              "es": "Tú preguntaste por el curso.",
+              "pt": "Você perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntaste",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He asked about the course.",
+              "es": "Él preguntó por el curso.",
+              "pt": "Ele perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She asked about the course.",
+              "es": "Ella preguntó por el curso.",
+              "pt": "Ela perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It asked about the course.",
+              "es": "Eso preguntó por el curso.",
+              "pt": "Isso perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We asked about the course.",
+              "es": "Nosotros preguntamos por el curso.",
+              "pt": "Nós perguntamos sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You asked about the course.",
+              "es": "Ustedes preguntaron por el curso.",
+              "pt": "Vocês perguntaram sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They asked about the course.",
+              "es": "Ellos preguntaron por el curso.",
+              "pt": "Eles perguntaram sobre o curso."
+            },
+            "targetWords": {
+              "en": "asked",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not ask about the course.",
+              "es": "Yo no pregunté por el curso.",
+              "pt": "Eu não perguntei sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunté",
+              "pt": "perguntei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not ask about the course.",
+              "es": "Tú no preguntaste por el curso.",
+              "pt": "Você não perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaste",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not ask about the course.",
+              "es": "Él no preguntó por el curso.",
+              "pt": "Ele não perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not ask about the course.",
+              "es": "Ella no preguntó por el curso.",
+              "pt": "Ela não perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not ask about the course.",
+              "es": "Eso no preguntó por el curso.",
+              "pt": "Isso não perguntou sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not ask about the course.",
+              "es": "Nosotros no preguntamos por el curso.",
+              "pt": "Nós não perguntamos sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not ask about the course.",
+              "es": "Ustedes no preguntaron por el curso.",
+              "pt": "Vocês não perguntaram sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not ask about the course.",
+              "es": "Ellos no preguntaron por el curso.",
+              "pt": "Eles não perguntaram sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I ask about the course?",
+              "es": "¿Yo pregunté por el curso?",
+              "pt": "Eu perguntei sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "pregunté",
+              "pt": "perguntei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you ask about the course?",
+              "es": "¿Tú preguntaste por el curso?",
+              "pt": "Você perguntou sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaste",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he ask about the course?",
+              "es": "¿Él preguntó por el curso?",
+              "pt": "Ele perguntou sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she ask about the course?",
+              "es": "¿Ella preguntó por el curso?",
+              "pt": "Ela perguntou sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it ask about the course?",
+              "es": "¿Eso preguntó por el curso?",
+              "pt": "Isso perguntou sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntó",
+              "pt": "perguntou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we ask about the course?",
+              "es": "¿Nosotros preguntamos por el curso?",
+              "pt": "Nós perguntamos sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntamos",
+              "pt": "perguntamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you ask about the course?",
+              "es": "¿Ustedes preguntaron por el curso?",
+              "pt": "Vocês perguntaram sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they ask about the course?",
+              "es": "¿Ellos preguntaron por el curso?",
+              "pt": "Eles perguntaram sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaron",
+              "pt": "perguntaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will ask about the course.",
+              "es": "Yo preguntaré por el curso.",
+              "pt": "Eu perguntarei sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaré",
+              "pt": "perguntarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will ask about the course.",
+              "es": "Tú preguntarás por el curso.",
+              "pt": "Você perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarás",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will ask about the course.",
+              "es": "Él preguntará por el curso.",
+              "pt": "Ele perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will ask about the course.",
+              "es": "Ella preguntará por el curso.",
+              "pt": "Ela perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will ask about the course.",
+              "es": "Eso preguntará por el curso.",
+              "pt": "Isso perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will ask about the course.",
+              "es": "Nosotros preguntaremos por el curso.",
+              "pt": "Nós perguntaremos sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaremos",
+              "pt": "perguntaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will ask about the course.",
+              "es": "Ustedes preguntarán por el curso.",
+              "pt": "Vocês perguntarão sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will ask about the course.",
+              "es": "Ellos preguntarán por el curso.",
+              "pt": "Eles perguntarão sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not ask about the course.",
+              "es": "Yo no preguntaré por el curso.",
+              "pt": "Eu não perguntarei sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaré",
+              "pt": "perguntarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not ask about the course.",
+              "es": "Tú no preguntarás por el curso.",
+              "pt": "Você não perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarás",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not ask about the course.",
+              "es": "Él no preguntará por el curso.",
+              "pt": "Ele não perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not ask about the course.",
+              "es": "Ella no preguntará por el curso.",
+              "pt": "Ela não perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not ask about the course.",
+              "es": "Eso no preguntará por el curso.",
+              "pt": "Isso não perguntará sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not ask about the course.",
+              "es": "Nosotros no preguntaremos por el curso.",
+              "pt": "Nós não perguntaremos sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaremos",
+              "pt": "perguntaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not ask about the course.",
+              "es": "Ustedes no preguntarán por el curso.",
+              "pt": "Vocês não perguntarão sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not ask about the course.",
+              "es": "Ellos no preguntarán por el curso.",
+              "pt": "Eles não perguntarão sobre o curso."
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I ask about the course?",
+              "es": "¿Yo preguntaré por el curso?",
+              "pt": "Eu perguntarei sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaré",
+              "pt": "perguntarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you ask about the course?",
+              "es": "¿Tú preguntarás por el curso?",
+              "pt": "Você perguntará sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarás",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he ask about the course?",
+              "es": "¿Él preguntará por el curso?",
+              "pt": "Ele perguntará sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she ask about the course?",
+              "es": "¿Ella preguntará por el curso?",
+              "pt": "Ela perguntará sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it ask about the course?",
+              "es": "¿Eso preguntará por el curso?",
+              "pt": "Isso perguntará sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntará",
+              "pt": "perguntará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we ask about the course?",
+              "es": "¿Nosotros preguntaremos por el curso?",
+              "pt": "Nós perguntaremos sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntaremos",
+              "pt": "perguntaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you ask about the course?",
+              "es": "¿Ustedes preguntarán por el curso?",
+              "pt": "Vocês perguntarão sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they ask about the course?",
+              "es": "¿Ellos preguntarán por el curso?",
+              "pt": "Eles perguntarão sobre o curso?"
+            },
+            "targetWords": {
+              "en": "ask",
+              "es": "preguntarán",
+              "pt": "perguntarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

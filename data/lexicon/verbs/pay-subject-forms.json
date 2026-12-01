@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "pay",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I pay the bill.",
+              "es": "Yo pago la cuenta.",
+              "pt": "Eu pago a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pago",
+              "pt": "pago"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You pay the bill.",
+              "es": "Tú pagas la cuenta.",
+              "pt": "Você paga a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagas",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He pays the bill.",
+              "es": "Él paga la cuenta.",
+              "pt": "Ele paga a conta."
+            },
+            "targetWords": {
+              "en": "pays",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She pays the bill.",
+              "es": "Ella paga la cuenta.",
+              "pt": "Ela paga a conta."
+            },
+            "targetWords": {
+              "en": "pays",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It pays the bill.",
+              "es": "Eso paga la cuenta.",
+              "pt": "Isso paga a conta."
+            },
+            "targetWords": {
+              "en": "pays",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We pay the bill.",
+              "es": "Nosotros pagamos la cuenta.",
+              "pt": "Nós pagamos a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You pay the bill.",
+              "es": "Ustedes pagan la cuenta.",
+              "pt": "Vocês pagam a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They pay the bill.",
+              "es": "Ellos pagan la cuenta.",
+              "pt": "Eles pagam a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not pay the bill.",
+              "es": "Yo no pago la cuenta.",
+              "pt": "Eu não pago a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pago",
+              "pt": "pago"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not pay the bill.",
+              "es": "Tú no pagas la cuenta.",
+              "pt": "Você não paga a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagas",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not pay the bill.",
+              "es": "Él no paga la cuenta.",
+              "pt": "Ele não paga a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not pay the bill.",
+              "es": "Ella no paga la cuenta.",
+              "pt": "Ela não paga a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not pay the bill.",
+              "es": "Eso no paga la cuenta.",
+              "pt": "Isso não paga a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not pay the bill.",
+              "es": "Nosotros no pagamos la cuenta.",
+              "pt": "Nós não pagamos a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not pay the bill.",
+              "es": "Ustedes no pagan la cuenta.",
+              "pt": "Vocês não pagam a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not pay the bill.",
+              "es": "Ellos no pagan la cuenta.",
+              "pt": "Eles não pagam a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I pay the bill?",
+              "es": "¿Yo pago la cuenta?",
+              "pt": "Eu pago a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pago",
+              "pt": "pago"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you pay the bill?",
+              "es": "¿Tú pagas la cuenta?",
+              "pt": "Você paga a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagas",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he pay the bill?",
+              "es": "¿Él paga la cuenta?",
+              "pt": "Ele paga a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she pay the bill?",
+              "es": "¿Ella paga la cuenta?",
+              "pt": "Ela paga a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it pay the bill?",
+              "es": "¿Eso paga la cuenta?",
+              "pt": "Isso paga a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "paga",
+              "pt": "paga"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we pay the bill?",
+              "es": "¿Nosotros pagamos la cuenta?",
+              "pt": "Nós pagamos a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you pay the bill?",
+              "es": "¿Ustedes pagan la cuenta?",
+              "pt": "Vocês pagam a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they pay the bill?",
+              "es": "¿Ellos pagan la cuenta?",
+              "pt": "Eles pagam a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagan",
+              "pt": "pagam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I paid the bill.",
+              "es": "Yo pagué la cuenta.",
+              "pt": "Eu paguei a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagué",
+              "pt": "paguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You paid the bill.",
+              "es": "Tú pagaste la cuenta.",
+              "pt": "Você pagou a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagaste",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He paid the bill.",
+              "es": "Él pagó la cuenta.",
+              "pt": "Ele pagou a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She paid the bill.",
+              "es": "Ella pagó la cuenta.",
+              "pt": "Ela pagou a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It paid the bill.",
+              "es": "Eso pagó la cuenta.",
+              "pt": "Isso pagou a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We paid the bill.",
+              "es": "Nosotros pagamos la cuenta.",
+              "pt": "Nós pagamos a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You paid the bill.",
+              "es": "Ustedes pagaron la cuenta.",
+              "pt": "Vocês pagaram a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They paid the bill.",
+              "es": "Ellos pagaron la cuenta.",
+              "pt": "Eles pagaram a conta."
+            },
+            "targetWords": {
+              "en": "paid",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not pay the bill.",
+              "es": "Yo no pagué la cuenta.",
+              "pt": "Eu não paguei a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagué",
+              "pt": "paguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not pay the bill.",
+              "es": "Tú no pagaste la cuenta.",
+              "pt": "Você não pagou a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaste",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not pay the bill.",
+              "es": "Él no pagó la cuenta.",
+              "pt": "Ele não pagou a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not pay the bill.",
+              "es": "Ella no pagó la cuenta.",
+              "pt": "Ela não pagou a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not pay the bill.",
+              "es": "Eso no pagó la cuenta.",
+              "pt": "Isso não pagou a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not pay the bill.",
+              "es": "Nosotros no pagamos la cuenta.",
+              "pt": "Nós não pagamos a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not pay the bill.",
+              "es": "Ustedes no pagaron la cuenta.",
+              "pt": "Vocês não pagaram a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not pay the bill.",
+              "es": "Ellos no pagaron la cuenta.",
+              "pt": "Eles não pagaram a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I pay the bill?",
+              "es": "¿Yo pagué la cuenta?",
+              "pt": "Eu paguei a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagué",
+              "pt": "paguei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you pay the bill?",
+              "es": "¿Tú pagaste la cuenta?",
+              "pt": "Você pagou a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaste",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he pay the bill?",
+              "es": "¿Él pagó la cuenta?",
+              "pt": "Ele pagou a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she pay the bill?",
+              "es": "¿Ella pagó la cuenta?",
+              "pt": "Ela pagou a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it pay the bill?",
+              "es": "¿Eso pagó la cuenta?",
+              "pt": "Isso pagou a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagó",
+              "pt": "pagou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we pay the bill?",
+              "es": "¿Nosotros pagamos la cuenta?",
+              "pt": "Nós pagamos a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagamos",
+              "pt": "pagamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you pay the bill?",
+              "es": "¿Ustedes pagaron la cuenta?",
+              "pt": "Vocês pagaram a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they pay the bill?",
+              "es": "¿Ellos pagaron la cuenta?",
+              "pt": "Eles pagaram a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaron",
+              "pt": "pagaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will pay the bill.",
+              "es": "Yo pagaré la cuenta.",
+              "pt": "Eu pagarei a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaré",
+              "pt": "pagarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will pay the bill.",
+              "es": "Tú pagarás la cuenta.",
+              "pt": "Você pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarás",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will pay the bill.",
+              "es": "Él pagará la cuenta.",
+              "pt": "Ele pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will pay the bill.",
+              "es": "Ella pagará la cuenta.",
+              "pt": "Ela pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will pay the bill.",
+              "es": "Eso pagará la cuenta.",
+              "pt": "Isso pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will pay the bill.",
+              "es": "Nosotros pagaremos la cuenta.",
+              "pt": "Nós pagaremos a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaremos",
+              "pt": "pagaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will pay the bill.",
+              "es": "Ustedes pagarán la cuenta.",
+              "pt": "Vocês pagarão a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will pay the bill.",
+              "es": "Ellos pagarán la cuenta.",
+              "pt": "Eles pagarão a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not pay the bill.",
+              "es": "Yo no pagaré la cuenta.",
+              "pt": "Eu não pagarei a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaré",
+              "pt": "pagarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not pay the bill.",
+              "es": "Tú no pagarás la cuenta.",
+              "pt": "Você não pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarás",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not pay the bill.",
+              "es": "Él no pagará la cuenta.",
+              "pt": "Ele não pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not pay the bill.",
+              "es": "Ella no pagará la cuenta.",
+              "pt": "Ela não pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not pay the bill.",
+              "es": "Eso no pagará la cuenta.",
+              "pt": "Isso não pagará a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not pay the bill.",
+              "es": "Nosotros no pagaremos la cuenta.",
+              "pt": "Nós não pagaremos a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaremos",
+              "pt": "pagaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not pay the bill.",
+              "es": "Ustedes no pagarán la cuenta.",
+              "pt": "Vocês não pagarão a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not pay the bill.",
+              "es": "Ellos no pagarán la cuenta.",
+              "pt": "Eles não pagarão a conta."
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I pay the bill?",
+              "es": "¿Yo pagaré la cuenta?",
+              "pt": "Eu pagarei a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaré",
+              "pt": "pagarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you pay the bill?",
+              "es": "¿Tú pagarás la cuenta?",
+              "pt": "Você pagará a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarás",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he pay the bill?",
+              "es": "¿Él pagará la cuenta?",
+              "pt": "Ele pagará a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she pay the bill?",
+              "es": "¿Ella pagará la cuenta?",
+              "pt": "Ela pagará a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it pay the bill?",
+              "es": "¿Eso pagará la cuenta?",
+              "pt": "Isso pagará a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagará",
+              "pt": "pagará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we pay the bill?",
+              "es": "¿Nosotros pagaremos la cuenta?",
+              "pt": "Nós pagaremos a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagaremos",
+              "pt": "pagaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you pay the bill?",
+              "es": "¿Ustedes pagarán la cuenta?",
+              "pt": "Vocês pagarão a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they pay the bill?",
+              "es": "¿Ellos pagarán la cuenta?",
+              "pt": "Eles pagarão a conta?"
+            },
+            "targetWords": {
+              "en": "pay",
+              "es": "pagarán",
+              "pt": "pagarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "finish",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I finish the task.",
+              "es": "Yo termino la tarea.",
+              "pt": "Eu termino a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termino",
+              "pt": "termino"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You finish the task.",
+              "es": "Tú terminas la tarea.",
+              "pt": "Você termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminas",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He finishes the task.",
+              "es": "Él termina la tarea.",
+              "pt": "Ele termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finishes",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She finishes the task.",
+              "es": "Ella termina la tarea.",
+              "pt": "Ela termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finishes",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It finishes the task.",
+              "es": "Eso termina la tarea.",
+              "pt": "Isso termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finishes",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We finish the task.",
+              "es": "Nosotros terminamos la tarea.",
+              "pt": "Nós terminamos a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You finish the task.",
+              "es": "Ustedes terminan la tarea.",
+              "pt": "Vocês terminam a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They finish the task.",
+              "es": "Ellos terminan la tarea.",
+              "pt": "Eles terminam a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not finish the task.",
+              "es": "Yo no termino la tarea.",
+              "pt": "Eu não termino a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termino",
+              "pt": "termino"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not finish the task.",
+              "es": "Tú no terminas la tarea.",
+              "pt": "Você não termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminas",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not finish the task.",
+              "es": "Él no termina la tarea.",
+              "pt": "Ele não termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not finish the task.",
+              "es": "Ella no termina la tarea.",
+              "pt": "Ela não termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not finish the task.",
+              "es": "Eso no termina la tarea.",
+              "pt": "Isso não termina a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not finish the task.",
+              "es": "Nosotros no terminamos la tarea.",
+              "pt": "Nós não terminamos a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not finish the task.",
+              "es": "Ustedes no terminan la tarea.",
+              "pt": "Vocês não terminam a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not finish the task.",
+              "es": "Ellos no terminan la tarea.",
+              "pt": "Eles não terminam a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I finish the task?",
+              "es": "¿Yo termino la tarea?",
+              "pt": "Eu termino a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termino",
+              "pt": "termino"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you finish the task?",
+              "es": "¿Tú terminas la tarea?",
+              "pt": "Você termina a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminas",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he finish the task?",
+              "es": "¿Él termina la tarea?",
+              "pt": "Ele termina a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she finish the task?",
+              "es": "¿Ella termina la tarea?",
+              "pt": "Ela termina a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it finish the task?",
+              "es": "¿Eso termina la tarea?",
+              "pt": "Isso termina a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "termina",
+              "pt": "termina"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we finish the task?",
+              "es": "¿Nosotros terminamos la tarea?",
+              "pt": "Nós terminamos a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you finish the task?",
+              "es": "¿Ustedes terminan la tarea?",
+              "pt": "Vocês terminam a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they finish the task?",
+              "es": "¿Ellos terminan la tarea?",
+              "pt": "Eles terminam a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminan",
+              "pt": "terminam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I finished the task.",
+              "es": "Yo terminé la tarea.",
+              "pt": "Eu terminei a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminé",
+              "pt": "terminei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You finished the task.",
+              "es": "Tú terminaste la tarea.",
+              "pt": "Você terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminaste",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He finished the task.",
+              "es": "Él terminó la tarea.",
+              "pt": "Ele terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She finished the task.",
+              "es": "Ella terminó la tarea.",
+              "pt": "Ela terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It finished the task.",
+              "es": "Eso terminó la tarea.",
+              "pt": "Isso terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We finished the task.",
+              "es": "Nosotros terminamos la tarea.",
+              "pt": "Nós terminamos a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You finished the task.",
+              "es": "Ustedes terminaron la tarea.",
+              "pt": "Vocês terminaram a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They finished the task.",
+              "es": "Ellos terminaron la tarea.",
+              "pt": "Eles terminaram a tarefa."
+            },
+            "targetWords": {
+              "en": "finished",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not finish the task.",
+              "es": "Yo no terminé la tarea.",
+              "pt": "Eu não terminei a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminé",
+              "pt": "terminei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not finish the task.",
+              "es": "Tú no terminaste la tarea.",
+              "pt": "Você não terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaste",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not finish the task.",
+              "es": "Él no terminó la tarea.",
+              "pt": "Ele não terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not finish the task.",
+              "es": "Ella no terminó la tarea.",
+              "pt": "Ela não terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not finish the task.",
+              "es": "Eso no terminó la tarea.",
+              "pt": "Isso não terminou a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not finish the task.",
+              "es": "Nosotros no terminamos la tarea.",
+              "pt": "Nós não terminamos a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not finish the task.",
+              "es": "Ustedes no terminaron la tarea.",
+              "pt": "Vocês não terminaram a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not finish the task.",
+              "es": "Ellos no terminaron la tarea.",
+              "pt": "Eles não terminaram a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I finish the task?",
+              "es": "¿Yo terminé la tarea?",
+              "pt": "Eu terminei a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminé",
+              "pt": "terminei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you finish the task?",
+              "es": "¿Tú terminaste la tarea?",
+              "pt": "Você terminou a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaste",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he finish the task?",
+              "es": "¿Él terminó la tarea?",
+              "pt": "Ele terminou a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she finish the task?",
+              "es": "¿Ella terminó la tarea?",
+              "pt": "Ela terminou a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it finish the task?",
+              "es": "¿Eso terminó la tarea?",
+              "pt": "Isso terminou a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminó",
+              "pt": "terminou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we finish the task?",
+              "es": "¿Nosotros terminamos la tarea?",
+              "pt": "Nós terminamos a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminamos",
+              "pt": "terminamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you finish the task?",
+              "es": "¿Ustedes terminaron la tarea?",
+              "pt": "Vocês terminaram a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they finish the task?",
+              "es": "¿Ellos terminaron la tarea?",
+              "pt": "Eles terminaram a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaron",
+              "pt": "terminaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will finish the task.",
+              "es": "Yo terminaré la tarea.",
+              "pt": "Eu terminarei a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaré",
+              "pt": "terminarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will finish the task.",
+              "es": "Tú terminarás la tarea.",
+              "pt": "Você terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarás",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will finish the task.",
+              "es": "Él terminará la tarea.",
+              "pt": "Ele terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will finish the task.",
+              "es": "Ella terminará la tarea.",
+              "pt": "Ela terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will finish the task.",
+              "es": "Eso terminará la tarea.",
+              "pt": "Isso terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will finish the task.",
+              "es": "Nosotros terminaremos la tarea.",
+              "pt": "Nós terminaremos a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaremos",
+              "pt": "terminaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will finish the task.",
+              "es": "Ustedes terminarán la tarea.",
+              "pt": "Vocês terminarão a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will finish the task.",
+              "es": "Ellos terminarán la tarea.",
+              "pt": "Eles terminarão a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not finish the task.",
+              "es": "Yo no terminaré la tarea.",
+              "pt": "Eu não terminarei a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaré",
+              "pt": "terminarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not finish the task.",
+              "es": "Tú no terminarás la tarea.",
+              "pt": "Você não terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarás",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not finish the task.",
+              "es": "Él no terminará la tarea.",
+              "pt": "Ele não terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not finish the task.",
+              "es": "Ella no terminará la tarea.",
+              "pt": "Ela não terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not finish the task.",
+              "es": "Eso no terminará la tarea.",
+              "pt": "Isso não terminará a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not finish the task.",
+              "es": "Nosotros no terminaremos la tarea.",
+              "pt": "Nós não terminaremos a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaremos",
+              "pt": "terminaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not finish the task.",
+              "es": "Ustedes no terminarán la tarea.",
+              "pt": "Vocês não terminarão a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not finish the task.",
+              "es": "Ellos no terminarán la tarea.",
+              "pt": "Eles não terminarão a tarefa."
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I finish the task?",
+              "es": "¿Yo terminaré la tarea?",
+              "pt": "Eu terminarei a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaré",
+              "pt": "terminarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you finish the task?",
+              "es": "¿Tú terminarás la tarea?",
+              "pt": "Você terminará a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarás",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he finish the task?",
+              "es": "¿Él terminará la tarea?",
+              "pt": "Ele terminará a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she finish the task?",
+              "es": "¿Ella terminará la tarea?",
+              "pt": "Ela terminará a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it finish the task?",
+              "es": "¿Eso terminará la tarea?",
+              "pt": "Isso terminará a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminará",
+              "pt": "terminará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we finish the task?",
+              "es": "¿Nosotros terminaremos la tarea?",
+              "pt": "Nós terminaremos a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminaremos",
+              "pt": "terminaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you finish the task?",
+              "es": "¿Ustedes terminarán la tarea?",
+              "pt": "Vocês terminarão a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they finish the task?",
+              "es": "¿Ellos terminarán la tarea?",
+              "pt": "Eles terminarão a tarefa?"
+            },
+            "targetWords": {
+              "en": "finish",
+              "es": "terminarán",
+              "pt": "terminarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

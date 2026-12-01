@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "cut",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I cut the paper.",
+              "es": "Yo corto el papel.",
+              "pt": "Eu corto o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corto",
+              "pt": "corto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You cut the paper.",
+              "es": "Tú cortas el papel.",
+              "pt": "Você corta o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortas",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He cuts the paper.",
+              "es": "Él corta el papel.",
+              "pt": "Ele corta o papel."
+            },
+            "targetWords": {
+              "en": "cuts",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She cuts the paper.",
+              "es": "Ella corta el papel.",
+              "pt": "Ela corta o papel."
+            },
+            "targetWords": {
+              "en": "cuts",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It cuts the paper.",
+              "es": "Eso corta el papel.",
+              "pt": "Isso corta o papel."
+            },
+            "targetWords": {
+              "en": "cuts",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We cut the paper.",
+              "es": "Nosotros cortamos el papel.",
+              "pt": "Nós cortamos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You cut the paper.",
+              "es": "Ustedes cortan el papel.",
+              "pt": "Vocês cortam o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They cut the paper.",
+              "es": "Ellos cortan el papel.",
+              "pt": "Eles cortam o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not cut the paper.",
+              "es": "Yo no corto el papel.",
+              "pt": "Eu não corto o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corto",
+              "pt": "corto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not cut the paper.",
+              "es": "Tú no cortas el papel.",
+              "pt": "Você não corta o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortas",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not cut the paper.",
+              "es": "Él no corta el papel.",
+              "pt": "Ele não corta o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not cut the paper.",
+              "es": "Ella no corta el papel.",
+              "pt": "Ela não corta o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not cut the paper.",
+              "es": "Eso no corta el papel.",
+              "pt": "Isso não corta o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not cut the paper.",
+              "es": "Nosotros no cortamos el papel.",
+              "pt": "Nós não cortamos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not cut the paper.",
+              "es": "Ustedes no cortan el papel.",
+              "pt": "Vocês não cortam o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not cut the paper.",
+              "es": "Ellos no cortan el papel.",
+              "pt": "Eles não cortam o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I cut the paper?",
+              "es": "¿Yo corto el papel?",
+              "pt": "Eu corto o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corto",
+              "pt": "corto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you cut the paper?",
+              "es": "¿Tú cortas el papel?",
+              "pt": "Você corta o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortas",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he cut the paper?",
+              "es": "¿Él corta el papel?",
+              "pt": "Ele corta o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she cut the paper?",
+              "es": "¿Ella corta el papel?",
+              "pt": "Ela corta o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it cut the paper?",
+              "es": "¿Eso corta el papel?",
+              "pt": "Isso corta o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corta",
+              "pt": "corta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we cut the paper?",
+              "es": "¿Nosotros cortamos el papel?",
+              "pt": "Nós cortamos o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you cut the paper?",
+              "es": "¿Ustedes cortan el papel?",
+              "pt": "Vocês cortam o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they cut the paper?",
+              "es": "¿Ellos cortan el papel?",
+              "pt": "Eles cortam o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortan",
+              "pt": "cortam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I cut the paper.",
+              "es": "Yo corté el papel.",
+              "pt": "Eu cortei o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corté",
+              "pt": "cortei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You cut the paper.",
+              "es": "Tú cortaste el papel.",
+              "pt": "Você cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaste",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He cut the paper.",
+              "es": "Él cortó el papel.",
+              "pt": "Ele cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She cut the paper.",
+              "es": "Ella cortó el papel.",
+              "pt": "Ela cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It cut the paper.",
+              "es": "Eso cortó el papel.",
+              "pt": "Isso cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We cut the paper.",
+              "es": "Nosotros cortamos el papel.",
+              "pt": "Nós cortamos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You cut the paper.",
+              "es": "Ustedes cortaron el papel.",
+              "pt": "Vocês cortaram o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They cut the paper.",
+              "es": "Ellos cortaron el papel.",
+              "pt": "Eles cortaram o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not cut the paper.",
+              "es": "Yo no corté el papel.",
+              "pt": "Eu não cortei o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corté",
+              "pt": "cortei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not cut the paper.",
+              "es": "Tú no cortaste el papel.",
+              "pt": "Você não cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaste",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not cut the paper.",
+              "es": "Él no cortó el papel.",
+              "pt": "Ele não cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not cut the paper.",
+              "es": "Ella no cortó el papel.",
+              "pt": "Ela não cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not cut the paper.",
+              "es": "Eso no cortó el papel.",
+              "pt": "Isso não cortou o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not cut the paper.",
+              "es": "Nosotros no cortamos el papel.",
+              "pt": "Nós não cortamos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not cut the paper.",
+              "es": "Ustedes no cortaron el papel.",
+              "pt": "Vocês não cortaram o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not cut the paper.",
+              "es": "Ellos no cortaron el papel.",
+              "pt": "Eles não cortaram o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I cut the paper?",
+              "es": "¿Yo corté el papel?",
+              "pt": "Eu cortei o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "corté",
+              "pt": "cortei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you cut the paper?",
+              "es": "¿Tú cortaste el papel?",
+              "pt": "Você cortou o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaste",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he cut the paper?",
+              "es": "¿Él cortó el papel?",
+              "pt": "Ele cortou o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she cut the paper?",
+              "es": "¿Ella cortó el papel?",
+              "pt": "Ela cortou o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it cut the paper?",
+              "es": "¿Eso cortó el papel?",
+              "pt": "Isso cortou o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortó",
+              "pt": "cortou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we cut the paper?",
+              "es": "¿Nosotros cortamos el papel?",
+              "pt": "Nós cortamos o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortamos",
+              "pt": "cortamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you cut the paper?",
+              "es": "¿Ustedes cortaron el papel?",
+              "pt": "Vocês cortaram o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they cut the paper?",
+              "es": "¿Ellos cortaron el papel?",
+              "pt": "Eles cortaram o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaron",
+              "pt": "cortaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will cut the paper.",
+              "es": "Yo cortaré el papel.",
+              "pt": "Eu cortarei o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaré",
+              "pt": "cortarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will cut the paper.",
+              "es": "Tú cortarás el papel.",
+              "pt": "Você cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarás",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will cut the paper.",
+              "es": "Él cortará el papel.",
+              "pt": "Ele cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will cut the paper.",
+              "es": "Ella cortará el papel.",
+              "pt": "Ela cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will cut the paper.",
+              "es": "Eso cortará el papel.",
+              "pt": "Isso cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will cut the paper.",
+              "es": "Nosotros cortaremos el papel.",
+              "pt": "Nós cortaremos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaremos",
+              "pt": "cortaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will cut the paper.",
+              "es": "Ustedes cortarán el papel.",
+              "pt": "Vocês cortarão o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will cut the paper.",
+              "es": "Ellos cortarán el papel.",
+              "pt": "Eles cortarão o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not cut the paper.",
+              "es": "Yo no cortaré el papel.",
+              "pt": "Eu não cortarei o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaré",
+              "pt": "cortarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not cut the paper.",
+              "es": "Tú no cortarás el papel.",
+              "pt": "Você não cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarás",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not cut the paper.",
+              "es": "Él no cortará el papel.",
+              "pt": "Ele não cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not cut the paper.",
+              "es": "Ella no cortará el papel.",
+              "pt": "Ela não cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not cut the paper.",
+              "es": "Eso no cortará el papel.",
+              "pt": "Isso não cortará o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not cut the paper.",
+              "es": "Nosotros no cortaremos el papel.",
+              "pt": "Nós não cortaremos o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaremos",
+              "pt": "cortaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not cut the paper.",
+              "es": "Ustedes no cortarán el papel.",
+              "pt": "Vocês não cortarão o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not cut the paper.",
+              "es": "Ellos no cortarán el papel.",
+              "pt": "Eles não cortarão o papel."
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I cut the paper?",
+              "es": "¿Yo cortaré el papel?",
+              "pt": "Eu cortarei o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaré",
+              "pt": "cortarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you cut the paper?",
+              "es": "¿Tú cortarás el papel?",
+              "pt": "Você cortará o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarás",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he cut the paper?",
+              "es": "¿Él cortará el papel?",
+              "pt": "Ele cortará o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she cut the paper?",
+              "es": "¿Ella cortará el papel?",
+              "pt": "Ela cortará o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it cut the paper?",
+              "es": "¿Eso cortará el papel?",
+              "pt": "Isso cortará o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortará",
+              "pt": "cortará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we cut the paper?",
+              "es": "¿Nosotros cortaremos el papel?",
+              "pt": "Nós cortaremos o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortaremos",
+              "pt": "cortaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you cut the paper?",
+              "es": "¿Ustedes cortarán el papel?",
+              "pt": "Vocês cortarão o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they cut the paper?",
+              "es": "¿Ellos cortarán el papel?",
+              "pt": "Eles cortarão o papel?"
+            },
+            "targetWords": {
+              "en": "cut",
+              "es": "cortarán",
+              "pt": "cortarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

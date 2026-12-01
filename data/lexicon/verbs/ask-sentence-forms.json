@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "ask",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I ask about the course.",
+            "es": "Yo pregunto por el curso.",
+            "pt": "Eu pergunto sobre o curso."
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "pregunto",
+            "pt": "pergunto"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not ask about the course.",
+            "es": "Yo no pregunto por el curso.",
+            "pt": "Eu não pergunto sobre o curso."
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "pregunto",
+            "pt": "pergunto"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I ask about the course?",
+            "es": "¿Yo pregunto por el curso?",
+            "pt": "Eu pergunto sobre o curso?"
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "pregunto",
+            "pt": "pergunto"
+          }
+        }
+      }
+    },
+    {
+      "verb": "ask",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I asked about the course.",
+            "es": "Yo pregunté por el curso.",
+            "pt": "Eu perguntei sobre o curso."
+          },
+          "targetWords": {
+            "en": "asked",
+            "es": "pregunté",
+            "pt": "perguntei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not ask about the course.",
+            "es": "Yo no pregunté por el curso.",
+            "pt": "Eu não perguntei sobre o curso."
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "pregunté",
+            "pt": "perguntei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I ask about the course?",
+            "es": "¿Yo pregunté por el curso?",
+            "pt": "Eu perguntei sobre o curso?"
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "pregunté",
+            "pt": "perguntei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "ask",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will ask about the course.",
+            "es": "Yo preguntaré por el curso.",
+            "pt": "Eu perguntarei sobre o curso."
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "preguntaré",
+            "pt": "perguntarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not ask about the course.",
+            "es": "Yo no preguntaré por el curso.",
+            "pt": "Eu não perguntarei sobre o curso."
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "preguntaré",
+            "pt": "perguntarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I ask about the course?",
+            "es": "¿Yo preguntaré por el curso?",
+            "pt": "Eu perguntarei sobre o curso?"
+          },
+          "targetWords": {
+            "en": "ask",
+            "es": "preguntaré",
+            "pt": "perguntarei"
+          }
+        }
+      }
+    }
+  ]
+}

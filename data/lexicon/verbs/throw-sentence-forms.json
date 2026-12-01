@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "throw",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I throw the ball.",
+            "es": "Yo lanzo la pelota.",
+            "pt": "Eu jogo a bola."
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzo",
+            "pt": "jogo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not throw the ball.",
+            "es": "Yo no lanzo la pelota.",
+            "pt": "Eu não jogo a bola."
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzo",
+            "pt": "jogo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I throw the ball?",
+            "es": "¿Yo lanzo la pelota?",
+            "pt": "Eu jogo a bola?"
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzo",
+            "pt": "jogo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "throw",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I threw the ball.",
+            "es": "Yo lancé la pelota.",
+            "pt": "Eu joguei a bola."
+          },
+          "targetWords": {
+            "en": "threw",
+            "es": "lancé",
+            "pt": "joguei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not throw the ball.",
+            "es": "Yo no lancé la pelota.",
+            "pt": "Eu não joguei a bola."
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lancé",
+            "pt": "joguei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I throw the ball?",
+            "es": "¿Yo lancé la pelota?",
+            "pt": "Eu joguei a bola?"
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lancé",
+            "pt": "joguei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "throw",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will throw the ball.",
+            "es": "Yo lanzaré la pelota.",
+            "pt": "Eu jogarei a bola."
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzaré",
+            "pt": "jogarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not throw the ball.",
+            "es": "Yo no lanzaré la pelota.",
+            "pt": "Eu não jogarei a bola."
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzaré",
+            "pt": "jogarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I throw the ball?",
+            "es": "¿Yo lanzaré la pelota?",
+            "pt": "Eu jogarei a bola?"
+          },
+          "targetWords": {
+            "en": "throw",
+            "es": "lanzaré",
+            "pt": "jogarei"
+          }
+        }
+      }
+    }
+  ]
+}

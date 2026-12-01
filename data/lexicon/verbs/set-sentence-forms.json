@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "set",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I set the table.",
+            "es": "Yo pongo la mesa.",
+            "pt": "Eu ponho a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pongo",
+            "pt": "ponho"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not set the table.",
+            "es": "Yo no pongo la mesa.",
+            "pt": "Eu não ponho a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pongo",
+            "pt": "ponho"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I set the table?",
+            "es": "¿Yo pongo la mesa?",
+            "pt": "Eu ponho a mesa?"
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pongo",
+            "pt": "ponho"
+          }
+        }
+      }
+    },
+    {
+      "verb": "set",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I set the table.",
+            "es": "Yo puse la mesa.",
+            "pt": "Eu pus a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "puse",
+            "pt": "pus"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not set the table.",
+            "es": "Yo no puse la mesa.",
+            "pt": "Eu não pus a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "puse",
+            "pt": "pus"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I set the table?",
+            "es": "¿Yo puse la mesa?",
+            "pt": "Eu pus a mesa?"
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "puse",
+            "pt": "pus"
+          }
+        }
+      }
+    },
+    {
+      "verb": "set",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will set the table.",
+            "es": "Yo pondré la mesa.",
+            "pt": "Eu porei a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pondré",
+            "pt": "porei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not set the table.",
+            "es": "Yo no pondré la mesa.",
+            "pt": "Eu não porei a mesa."
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pondré",
+            "pt": "porei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I set the table?",
+            "es": "¿Yo pondré la mesa?",
+            "pt": "Eu porei a mesa?"
+          },
+          "targetWords": {
+            "en": "set",
+            "es": "pondré",
+            "pt": "porei"
+          }
+        }
+      }
+    }
+  ]
+}

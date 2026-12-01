@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "say",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I say hello.",
+            "es": "Yo digo hola.",
+            "pt": "Eu digo olá."
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "digo",
+            "pt": "digo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not say hello.",
+            "es": "Yo no digo hola.",
+            "pt": "Eu não digo olá."
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "digo",
+            "pt": "digo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I say hello?",
+            "es": "¿Yo digo hola?",
+            "pt": "Eu digo olá?"
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "digo",
+            "pt": "digo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "say",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I said hello.",
+            "es": "Yo dije hola.",
+            "pt": "Eu disse olá."
+          },
+          "targetWords": {
+            "en": "said",
+            "es": "dije",
+            "pt": "disse"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not say hello.",
+            "es": "Yo no dije hola.",
+            "pt": "Eu não disse olá."
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "dije",
+            "pt": "disse"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I say hello?",
+            "es": "¿Yo dije hola?",
+            "pt": "Eu disse olá?"
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "dije",
+            "pt": "disse"
+          }
+        }
+      }
+    },
+    {
+      "verb": "say",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will say hello.",
+            "es": "Yo diré hola.",
+            "pt": "Eu direi olá."
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "diré",
+            "pt": "direi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not say hello.",
+            "es": "Yo no diré hola.",
+            "pt": "Eu não direi olá."
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "diré",
+            "pt": "direi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I say hello?",
+            "es": "¿Yo diré hola?",
+            "pt": "Eu direi olá?"
+          },
+          "targetWords": {
+            "en": "say",
+            "es": "diré",
+            "pt": "direi"
+          }
+        }
+      }
+    }
+  ]
+}

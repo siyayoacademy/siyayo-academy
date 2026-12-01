@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "fight",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I fight for peace.",
+              "es": "Yo lucho por la paz.",
+              "pt": "Eu luto pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucho",
+              "pt": "luto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You fight for peace.",
+              "es": "Tú luchas por la paz.",
+              "pt": "Você luta pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchas",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He fights for peace.",
+              "es": "Él lucha por la paz.",
+              "pt": "Ele luta pela paz."
+            },
+            "targetWords": {
+              "en": "fights",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She fights for peace.",
+              "es": "Ella lucha por la paz.",
+              "pt": "Ela luta pela paz."
+            },
+            "targetWords": {
+              "en": "fights",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It fights for peace.",
+              "es": "Eso lucha por la paz.",
+              "pt": "Isso luta pela paz."
+            },
+            "targetWords": {
+              "en": "fights",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We fight for peace.",
+              "es": "Nosotros luchamos por la paz.",
+              "pt": "Nós lutamos pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You fight for peace.",
+              "es": "Ustedes luchan por la paz.",
+              "pt": "Vocês lutam pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They fight for peace.",
+              "es": "Ellos luchan por la paz.",
+              "pt": "Eles lutam pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not fight for peace.",
+              "es": "Yo no lucho por la paz.",
+              "pt": "Eu não luto pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucho",
+              "pt": "luto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not fight for peace.",
+              "es": "Tú no luchas por la paz.",
+              "pt": "Você não luta pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchas",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not fight for peace.",
+              "es": "Él no lucha por la paz.",
+              "pt": "Ele não luta pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not fight for peace.",
+              "es": "Ella no lucha por la paz.",
+              "pt": "Ela não luta pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not fight for peace.",
+              "es": "Eso no lucha por la paz.",
+              "pt": "Isso não luta pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not fight for peace.",
+              "es": "Nosotros no luchamos por la paz.",
+              "pt": "Nós não lutamos pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not fight for peace.",
+              "es": "Ustedes no luchan por la paz.",
+              "pt": "Vocês não lutam pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not fight for peace.",
+              "es": "Ellos no luchan por la paz.",
+              "pt": "Eles não lutam pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I fight for peace?",
+              "es": "¿Yo lucho por la paz?",
+              "pt": "Eu luto pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucho",
+              "pt": "luto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you fight for peace?",
+              "es": "¿Tú luchas por la paz?",
+              "pt": "Você luta pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchas",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he fight for peace?",
+              "es": "¿Él lucha por la paz?",
+              "pt": "Ele luta pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she fight for peace?",
+              "es": "¿Ella lucha por la paz?",
+              "pt": "Ela luta pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it fight for peace?",
+              "es": "¿Eso lucha por la paz?",
+              "pt": "Isso luta pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucha",
+              "pt": "luta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we fight for peace?",
+              "es": "¿Nosotros luchamos por la paz?",
+              "pt": "Nós lutamos pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you fight for peace?",
+              "es": "¿Ustedes luchan por la paz?",
+              "pt": "Vocês lutam pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they fight for peace?",
+              "es": "¿Ellos luchan por la paz?",
+              "pt": "Eles lutam pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchan",
+              "pt": "lutam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I fought for peace.",
+              "es": "Yo luché por la paz.",
+              "pt": "Eu lutei pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luché",
+              "pt": "lutei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You fought for peace.",
+              "es": "Tú luchaste por la paz.",
+              "pt": "Você lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luchaste",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He fought for peace.",
+              "es": "Él luchó por la paz.",
+              "pt": "Ele lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She fought for peace.",
+              "es": "Ella luchó por la paz.",
+              "pt": "Ela lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It fought for peace.",
+              "es": "Eso luchó por la paz.",
+              "pt": "Isso lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We fought for peace.",
+              "es": "Nosotros luchamos por la paz.",
+              "pt": "Nós lutamos pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You fought for peace.",
+              "es": "Ustedes lucharon por la paz.",
+              "pt": "Vocês lutaram pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They fought for peace.",
+              "es": "Ellos lucharon por la paz.",
+              "pt": "Eles lutaram pela paz."
+            },
+            "targetWords": {
+              "en": "fought",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not fight for peace.",
+              "es": "Yo no luché por la paz.",
+              "pt": "Eu não lutei pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luché",
+              "pt": "lutei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not fight for peace.",
+              "es": "Tú no luchaste por la paz.",
+              "pt": "Você não lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchaste",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not fight for peace.",
+              "es": "Él no luchó por la paz.",
+              "pt": "Ele não lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not fight for peace.",
+              "es": "Ella no luchó por la paz.",
+              "pt": "Ela não lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not fight for peace.",
+              "es": "Eso no luchó por la paz.",
+              "pt": "Isso não lutou pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not fight for peace.",
+              "es": "Nosotros no luchamos por la paz.",
+              "pt": "Nós não lutamos pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not fight for peace.",
+              "es": "Ustedes no lucharon por la paz.",
+              "pt": "Vocês não lutaram pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not fight for peace.",
+              "es": "Ellos no lucharon por la paz.",
+              "pt": "Eles não lutaram pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I fight for peace?",
+              "es": "¿Yo luché por la paz?",
+              "pt": "Eu lutei pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luché",
+              "pt": "lutei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you fight for peace?",
+              "es": "¿Tú luchaste por la paz?",
+              "pt": "Você lutou pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchaste",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he fight for peace?",
+              "es": "¿Él luchó por la paz?",
+              "pt": "Ele lutou pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she fight for peace?",
+              "es": "¿Ella luchó por la paz?",
+              "pt": "Ela lutou pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it fight for peace?",
+              "es": "¿Eso luchó por la paz?",
+              "pt": "Isso lutou pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchó",
+              "pt": "lutou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we fight for peace?",
+              "es": "¿Nosotros luchamos por la paz?",
+              "pt": "Nós lutamos pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchamos",
+              "pt": "lutamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you fight for peace?",
+              "es": "¿Ustedes lucharon por la paz?",
+              "pt": "Vocês lutaram pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they fight for peace?",
+              "es": "¿Ellos lucharon por la paz?",
+              "pt": "Eles lutaram pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharon",
+              "pt": "lutaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will fight for peace.",
+              "es": "Yo lucharé por la paz.",
+              "pt": "Eu lutarei pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharé",
+              "pt": "lutarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will fight for peace.",
+              "es": "Tú lucharás por la paz.",
+              "pt": "Você lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharás",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will fight for peace.",
+              "es": "Él luchará por la paz.",
+              "pt": "Ele lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will fight for peace.",
+              "es": "Ella luchará por la paz.",
+              "pt": "Ela lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will fight for peace.",
+              "es": "Eso luchará por la paz.",
+              "pt": "Isso lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will fight for peace.",
+              "es": "Nosotros lucharemos por la paz.",
+              "pt": "Nós lutaremos pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharemos",
+              "pt": "lutaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will fight for peace.",
+              "es": "Ustedes lucharán por la paz.",
+              "pt": "Vocês lutarão pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will fight for peace.",
+              "es": "Ellos lucharán por la paz.",
+              "pt": "Eles lutarão pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not fight for peace.",
+              "es": "Yo no lucharé por la paz.",
+              "pt": "Eu não lutarei pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharé",
+              "pt": "lutarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not fight for peace.",
+              "es": "Tú no lucharás por la paz.",
+              "pt": "Você não lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharás",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not fight for peace.",
+              "es": "Él no luchará por la paz.",
+              "pt": "Ele não lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not fight for peace.",
+              "es": "Ella no luchará por la paz.",
+              "pt": "Ela não lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not fight for peace.",
+              "es": "Eso no luchará por la paz.",
+              "pt": "Isso não lutará pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not fight for peace.",
+              "es": "Nosotros no lucharemos por la paz.",
+              "pt": "Nós não lutaremos pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharemos",
+              "pt": "lutaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not fight for peace.",
+              "es": "Ustedes no lucharán por la paz.",
+              "pt": "Vocês não lutarão pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not fight for peace.",
+              "es": "Ellos no lucharán por la paz.",
+              "pt": "Eles não lutarão pela paz."
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I fight for peace?",
+              "es": "¿Yo lucharé por la paz?",
+              "pt": "Eu lutarei pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharé",
+              "pt": "lutarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you fight for peace?",
+              "es": "¿Tú lucharás por la paz?",
+              "pt": "Você lutará pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharás",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he fight for peace?",
+              "es": "¿Él luchará por la paz?",
+              "pt": "Ele lutará pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she fight for peace?",
+              "es": "¿Ella luchará por la paz?",
+              "pt": "Ela lutará pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it fight for peace?",
+              "es": "¿Eso luchará por la paz?",
+              "pt": "Isso lutará pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "luchará",
+              "pt": "lutará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we fight for peace?",
+              "es": "¿Nosotros lucharemos por la paz?",
+              "pt": "Nós lutaremos pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharemos",
+              "pt": "lutaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you fight for peace?",
+              "es": "¿Ustedes lucharán por la paz?",
+              "pt": "Vocês lutarão pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they fight for peace?",
+              "es": "¿Ellos lucharán por la paz?",
+              "pt": "Eles lutarão pela paz?"
+            },
+            "targetWords": {
+              "en": "fight",
+              "es": "lucharán",
+              "pt": "lutarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

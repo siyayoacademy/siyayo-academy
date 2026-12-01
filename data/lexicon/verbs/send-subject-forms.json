@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "send",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I send a message.",
+              "es": "Yo envío un mensaje.",
+              "pt": "Eu envio uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envío",
+              "pt": "envio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You send a message.",
+              "es": "Tú envías un mensaje.",
+              "pt": "Você envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envías",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sends a message.",
+              "es": "Él envía un mensaje.",
+              "pt": "Ele envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "sends",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sends a message.",
+              "es": "Ella envía un mensaje.",
+              "pt": "Ela envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "sends",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sends a message.",
+              "es": "Eso envía un mensaje.",
+              "pt": "Isso envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "sends",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We send a message.",
+              "es": "Nosotros enviamos un mensaje.",
+              "pt": "Nós enviamos uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You send a message.",
+              "es": "Ustedes envían un mensaje.",
+              "pt": "Vocês enviam uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They send a message.",
+              "es": "Ellos envían un mensaje.",
+              "pt": "Eles enviam uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not send a message.",
+              "es": "Yo no envío un mensaje.",
+              "pt": "Eu não envio uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envío",
+              "pt": "envio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not send a message.",
+              "es": "Tú no envías un mensaje.",
+              "pt": "Você não envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envías",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not send a message.",
+              "es": "Él no envía un mensaje.",
+              "pt": "Ele não envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not send a message.",
+              "es": "Ella no envía un mensaje.",
+              "pt": "Ela não envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not send a message.",
+              "es": "Eso no envía un mensaje.",
+              "pt": "Isso não envia uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not send a message.",
+              "es": "Nosotros no enviamos un mensaje.",
+              "pt": "Nós não enviamos uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not send a message.",
+              "es": "Ustedes no envían un mensaje.",
+              "pt": "Vocês não enviam uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not send a message.",
+              "es": "Ellos no envían un mensaje.",
+              "pt": "Eles não enviam uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I send a message?",
+              "es": "¿Yo envío un mensaje?",
+              "pt": "Eu envio uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envío",
+              "pt": "envio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you send a message?",
+              "es": "¿Tú envías un mensaje?",
+              "pt": "Você envia uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envías",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he send a message?",
+              "es": "¿Él envía un mensaje?",
+              "pt": "Ele envia uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she send a message?",
+              "es": "¿Ella envía un mensaje?",
+              "pt": "Ela envia uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it send a message?",
+              "es": "¿Eso envía un mensaje?",
+              "pt": "Isso envia uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envía",
+              "pt": "envia"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we send a message?",
+              "es": "¿Nosotros enviamos un mensaje?",
+              "pt": "Nós enviamos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you send a message?",
+              "es": "¿Ustedes envían un mensaje?",
+              "pt": "Vocês enviam uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they send a message?",
+              "es": "¿Ellos envían un mensaje?",
+              "pt": "Eles enviam uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envían",
+              "pt": "enviam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I sent a message.",
+              "es": "Yo envié un mensaje.",
+              "pt": "Eu enviei uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "envié",
+              "pt": "enviei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You sent a message.",
+              "es": "Tú enviaste un mensaje.",
+              "pt": "Você enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "enviaste",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sent a message.",
+              "es": "Él envió un mensaje.",
+              "pt": "Ele enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sent a message.",
+              "es": "Ella envió un mensaje.",
+              "pt": "Ela enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sent a message.",
+              "es": "Eso envió un mensaje.",
+              "pt": "Isso enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We sent a message.",
+              "es": "Nosotros enviamos un mensaje.",
+              "pt": "Nós enviamos uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You sent a message.",
+              "es": "Ustedes enviaron un mensaje.",
+              "pt": "Vocês enviaram uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They sent a message.",
+              "es": "Ellos enviaron un mensaje.",
+              "pt": "Eles enviaram uma mensagem."
+            },
+            "targetWords": {
+              "en": "sent",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not send a message.",
+              "es": "Yo no envié un mensaje.",
+              "pt": "Eu não enviei uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envié",
+              "pt": "enviei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not send a message.",
+              "es": "Tú no enviaste un mensaje.",
+              "pt": "Você não enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaste",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not send a message.",
+              "es": "Él no envió un mensaje.",
+              "pt": "Ele não enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not send a message.",
+              "es": "Ella no envió un mensaje.",
+              "pt": "Ela não enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not send a message.",
+              "es": "Eso no envió un mensaje.",
+              "pt": "Isso não enviou uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not send a message.",
+              "es": "Nosotros no enviamos un mensaje.",
+              "pt": "Nós não enviamos uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not send a message.",
+              "es": "Ustedes no enviaron un mensaje.",
+              "pt": "Vocês não enviaram uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not send a message.",
+              "es": "Ellos no enviaron un mensaje.",
+              "pt": "Eles não enviaram uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I send a message?",
+              "es": "¿Yo envié un mensaje?",
+              "pt": "Eu enviei uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envié",
+              "pt": "enviei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you send a message?",
+              "es": "¿Tú enviaste un mensaje?",
+              "pt": "Você enviou uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaste",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he send a message?",
+              "es": "¿Él envió un mensaje?",
+              "pt": "Ele enviou uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she send a message?",
+              "es": "¿Ella envió un mensaje?",
+              "pt": "Ela enviou uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it send a message?",
+              "es": "¿Eso envió un mensaje?",
+              "pt": "Isso enviou uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "envió",
+              "pt": "enviou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we send a message?",
+              "es": "¿Nosotros enviamos un mensaje?",
+              "pt": "Nós enviamos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviamos",
+              "pt": "enviamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you send a message?",
+              "es": "¿Ustedes enviaron un mensaje?",
+              "pt": "Vocês enviaram uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they send a message?",
+              "es": "¿Ellos enviaron un mensaje?",
+              "pt": "Eles enviaram uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaron",
+              "pt": "enviaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will send a message.",
+              "es": "Yo enviaré un mensaje.",
+              "pt": "Eu enviarei uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaré",
+              "pt": "enviarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will send a message.",
+              "es": "Tú enviarás un mensaje.",
+              "pt": "Você enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarás",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will send a message.",
+              "es": "Él enviará un mensaje.",
+              "pt": "Ele enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will send a message.",
+              "es": "Ella enviará un mensaje.",
+              "pt": "Ela enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will send a message.",
+              "es": "Eso enviará un mensaje.",
+              "pt": "Isso enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will send a message.",
+              "es": "Nosotros enviaremos un mensaje.",
+              "pt": "Nós enviaremos uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaremos",
+              "pt": "enviaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will send a message.",
+              "es": "Ustedes enviarán un mensaje.",
+              "pt": "Vocês enviarão uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will send a message.",
+              "es": "Ellos enviarán un mensaje.",
+              "pt": "Eles enviarão uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not send a message.",
+              "es": "Yo no enviaré un mensaje.",
+              "pt": "Eu não enviarei uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaré",
+              "pt": "enviarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not send a message.",
+              "es": "Tú no enviarás un mensaje.",
+              "pt": "Você não enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarás",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not send a message.",
+              "es": "Él no enviará un mensaje.",
+              "pt": "Ele não enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not send a message.",
+              "es": "Ella no enviará un mensaje.",
+              "pt": "Ela não enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not send a message.",
+              "es": "Eso no enviará un mensaje.",
+              "pt": "Isso não enviará uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not send a message.",
+              "es": "Nosotros no enviaremos un mensaje.",
+              "pt": "Nós não enviaremos uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaremos",
+              "pt": "enviaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not send a message.",
+              "es": "Ustedes no enviarán un mensaje.",
+              "pt": "Vocês não enviarão uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not send a message.",
+              "es": "Ellos no enviarán un mensaje.",
+              "pt": "Eles não enviarão uma mensagem."
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I send a message?",
+              "es": "¿Yo enviaré un mensaje?",
+              "pt": "Eu enviarei uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaré",
+              "pt": "enviarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you send a message?",
+              "es": "¿Tú enviarás un mensaje?",
+              "pt": "Você enviará uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarás",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he send a message?",
+              "es": "¿Él enviará un mensaje?",
+              "pt": "Ele enviará uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she send a message?",
+              "es": "¿Ella enviará un mensaje?",
+              "pt": "Ela enviará uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it send a message?",
+              "es": "¿Eso enviará un mensaje?",
+              "pt": "Isso enviará uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviará",
+              "pt": "enviará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we send a message?",
+              "es": "¿Nosotros enviaremos un mensaje?",
+              "pt": "Nós enviaremos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviaremos",
+              "pt": "enviaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you send a message?",
+              "es": "¿Ustedes enviarán un mensaje?",
+              "pt": "Vocês enviarão uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they send a message?",
+              "es": "¿Ellos enviarán un mensaje?",
+              "pt": "Eles enviarão uma mensagem?"
+            },
+            "targetWords": {
+              "en": "send",
+              "es": "enviarán",
+              "pt": "enviarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "answer",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I answer the question.",
+            "es": "Yo respondo a la pregunta.",
+            "pt": "Eu respondo à pergunta."
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "respondo",
+            "pt": "respondo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not answer the question.",
+            "es": "Yo no respondo a la pregunta.",
+            "pt": "Eu não respondo à pergunta."
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "respondo",
+            "pt": "respondo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I answer the question?",
+            "es": "¿Yo respondo a la pregunta?",
+            "pt": "Eu respondo à pergunta?"
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "respondo",
+            "pt": "respondo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "answer",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I answered the question.",
+            "es": "Yo respondí a la pregunta.",
+            "pt": "Eu respondi à pergunta."
+          },
+          "targetWords": {
+            "en": "answered",
+            "es": "respondí",
+            "pt": "respondi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not answer the question.",
+            "es": "Yo no respondí a la pregunta.",
+            "pt": "Eu não respondi à pergunta."
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "respondí",
+            "pt": "respondi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I answer the question?",
+            "es": "¿Yo respondí a la pregunta?",
+            "pt": "Eu respondi à pergunta?"
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "respondí",
+            "pt": "respondi"
+          }
+        }
+      }
+    },
+    {
+      "verb": "answer",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will answer the question.",
+            "es": "Yo responderé a la pregunta.",
+            "pt": "Eu responderei à pergunta."
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "responderé",
+            "pt": "responderei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not answer the question.",
+            "es": "Yo no responderé a la pregunta.",
+            "pt": "Eu não responderei à pergunta."
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "responderé",
+            "pt": "responderei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I answer the question?",
+            "es": "¿Yo responderé a la pregunta?",
+            "pt": "Eu responderei à pergunta?"
+          },
+          "targetWords": {
+            "en": "answer",
+            "es": "responderé",
+            "pt": "responderei"
+          }
+        }
+      }
+    }
+  ]
+}

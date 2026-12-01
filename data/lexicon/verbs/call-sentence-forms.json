@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "call",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I call the school.",
+            "es": "Yo llamo a la escuela.",
+            "pt": "Eu ligo para a escola."
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamo",
+            "pt": "ligo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not call the school.",
+            "es": "Yo no llamo a la escuela.",
+            "pt": "Eu não ligo para a escola."
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamo",
+            "pt": "ligo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I call the school?",
+            "es": "¿Yo llamo a la escuela?",
+            "pt": "Eu ligo para a escola?"
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamo",
+            "pt": "ligo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "call",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I called the school.",
+            "es": "Yo llamé a la escuela.",
+            "pt": "Eu liguei para a escola."
+          },
+          "targetWords": {
+            "en": "called",
+            "es": "llamé",
+            "pt": "liguei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not call the school.",
+            "es": "Yo no llamé a la escuela.",
+            "pt": "Eu não liguei para a escola."
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamé",
+            "pt": "liguei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I call the school?",
+            "es": "¿Yo llamé a la escuela?",
+            "pt": "Eu liguei para a escola?"
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamé",
+            "pt": "liguei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "call",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will call the school.",
+            "es": "Yo llamaré a la escuela.",
+            "pt": "Eu ligarei para a escola."
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamaré",
+            "pt": "ligarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not call the school.",
+            "es": "Yo no llamaré a la escuela.",
+            "pt": "Eu não ligarei para a escola."
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamaré",
+            "pt": "ligarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I call the school?",
+            "es": "¿Yo llamaré a la escuela?",
+            "pt": "Eu ligarei para a escola?"
+          },
+          "targetWords": {
+            "en": "call",
+            "es": "llamaré",
+            "pt": "ligarei"
+          }
+        }
+      }
+    }
+  ]
+}

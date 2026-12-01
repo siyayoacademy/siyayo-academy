@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "make",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I make a cake.",
+              "es": "Yo hago un pastel.",
+              "pt": "Eu faço um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hago",
+              "pt": "faço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You make a cake.",
+              "es": "Tú haces un pastel.",
+              "pt": "Você faz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haces",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He makes a cake.",
+              "es": "Él hace un pastel.",
+              "pt": "Ele faz um bolo."
+            },
+            "targetWords": {
+              "en": "makes",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She makes a cake.",
+              "es": "Ella hace un pastel.",
+              "pt": "Ela faz um bolo."
+            },
+            "targetWords": {
+              "en": "makes",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It makes a cake.",
+              "es": "Eso hace un pastel.",
+              "pt": "Isso faz um bolo."
+            },
+            "targetWords": {
+              "en": "makes",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We make a cake.",
+              "es": "Nosotros hacemos un pastel.",
+              "pt": "Nós fazemos um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacemos",
+              "pt": "fazemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You make a cake.",
+              "es": "Ustedes hacen un pastel.",
+              "pt": "Vocês fazem um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They make a cake.",
+              "es": "Ellos hacen un pastel.",
+              "pt": "Eles fazem um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not make a cake.",
+              "es": "Yo no hago un pastel.",
+              "pt": "Eu não faço um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hago",
+              "pt": "faço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not make a cake.",
+              "es": "Tú no haces un pastel.",
+              "pt": "Você não faz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haces",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not make a cake.",
+              "es": "Él no hace un pastel.",
+              "pt": "Ele não faz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not make a cake.",
+              "es": "Ella no hace un pastel.",
+              "pt": "Ela não faz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not make a cake.",
+              "es": "Eso no hace un pastel.",
+              "pt": "Isso não faz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not make a cake.",
+              "es": "Nosotros no hacemos un pastel.",
+              "pt": "Nós não fazemos um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacemos",
+              "pt": "fazemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not make a cake.",
+              "es": "Ustedes no hacen un pastel.",
+              "pt": "Vocês não fazem um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not make a cake.",
+              "es": "Ellos no hacen un pastel.",
+              "pt": "Eles não fazem um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I make a cake?",
+              "es": "¿Yo hago un pastel?",
+              "pt": "Eu faço um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hago",
+              "pt": "faço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you make a cake?",
+              "es": "¿Tú haces un pastel?",
+              "pt": "Você faz um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haces",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he make a cake?",
+              "es": "¿Él hace un pastel?",
+              "pt": "Ele faz um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she make a cake?",
+              "es": "¿Ella hace un pastel?",
+              "pt": "Ela faz um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it make a cake?",
+              "es": "¿Eso hace un pastel?",
+              "pt": "Isso faz um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hace",
+              "pt": "faz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we make a cake?",
+              "es": "¿Nosotros hacemos un pastel?",
+              "pt": "Nós fazemos um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacemos",
+              "pt": "fazemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you make a cake?",
+              "es": "¿Ustedes hacen un pastel?",
+              "pt": "Vocês fazem um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they make a cake?",
+              "es": "¿Ellos hacen un pastel?",
+              "pt": "Eles fazem um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hacen",
+              "pt": "fazem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I made a cake.",
+              "es": "Yo hice un pastel.",
+              "pt": "Eu fiz um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hice",
+              "pt": "fiz"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You made a cake.",
+              "es": "Tú hiciste un pastel.",
+              "pt": "Você fez um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hiciste",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He made a cake.",
+              "es": "Él hizo un pastel.",
+              "pt": "Ele fez um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She made a cake.",
+              "es": "Ella hizo un pastel.",
+              "pt": "Ela fez um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It made a cake.",
+              "es": "Eso hizo un pastel.",
+              "pt": "Isso fez um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We made a cake.",
+              "es": "Nosotros hicimos un pastel.",
+              "pt": "Nós fizemos um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hicimos",
+              "pt": "fizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You made a cake.",
+              "es": "Ustedes hicieron un pastel.",
+              "pt": "Vocês fizeram um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They made a cake.",
+              "es": "Ellos hicieron un pastel.",
+              "pt": "Eles fizeram um bolo."
+            },
+            "targetWords": {
+              "en": "made",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not make a cake.",
+              "es": "Yo no hice un pastel.",
+              "pt": "Eu não fiz um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hice",
+              "pt": "fiz"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not make a cake.",
+              "es": "Tú no hiciste un pastel.",
+              "pt": "Você não fez um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hiciste",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not make a cake.",
+              "es": "Él no hizo un pastel.",
+              "pt": "Ele não fez um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not make a cake.",
+              "es": "Ella no hizo un pastel.",
+              "pt": "Ela não fez um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not make a cake.",
+              "es": "Eso no hizo un pastel.",
+              "pt": "Isso não fez um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not make a cake.",
+              "es": "Nosotros no hicimos un pastel.",
+              "pt": "Nós não fizemos um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicimos",
+              "pt": "fizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not make a cake.",
+              "es": "Ustedes no hicieron un pastel.",
+              "pt": "Vocês não fizeram um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not make a cake.",
+              "es": "Ellos no hicieron un pastel.",
+              "pt": "Eles não fizeram um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I make a cake?",
+              "es": "¿Yo hice un pastel?",
+              "pt": "Eu fiz um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hice",
+              "pt": "fiz"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you make a cake?",
+              "es": "¿Tú hiciste un pastel?",
+              "pt": "Você fez um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hiciste",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he make a cake?",
+              "es": "¿Él hizo un pastel?",
+              "pt": "Ele fez um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she make a cake?",
+              "es": "¿Ella hizo un pastel?",
+              "pt": "Ela fez um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it make a cake?",
+              "es": "¿Eso hizo un pastel?",
+              "pt": "Isso fez um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hizo",
+              "pt": "fez"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we make a cake?",
+              "es": "¿Nosotros hicimos un pastel?",
+              "pt": "Nós fizemos um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicimos",
+              "pt": "fizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you make a cake?",
+              "es": "¿Ustedes hicieron un pastel?",
+              "pt": "Vocês fizeram um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they make a cake?",
+              "es": "¿Ellos hicieron un pastel?",
+              "pt": "Eles fizeram um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hicieron",
+              "pt": "fizeram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will make a cake.",
+              "es": "Yo haré un pastel.",
+              "pt": "Eu farei um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haré",
+              "pt": "farei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will make a cake.",
+              "es": "Tú harás un pastel.",
+              "pt": "Você fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harás",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will make a cake.",
+              "es": "Él hará un pastel.",
+              "pt": "Ele fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will make a cake.",
+              "es": "Ella hará un pastel.",
+              "pt": "Ela fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will make a cake.",
+              "es": "Eso hará un pastel.",
+              "pt": "Isso fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will make a cake.",
+              "es": "Nosotros haremos un pastel.",
+              "pt": "Nós faremos um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haremos",
+              "pt": "faremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will make a cake.",
+              "es": "Ustedes harán un pastel.",
+              "pt": "Vocês farão um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will make a cake.",
+              "es": "Ellos harán un pastel.",
+              "pt": "Eles farão um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not make a cake.",
+              "es": "Yo no haré un pastel.",
+              "pt": "Eu não farei um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haré",
+              "pt": "farei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not make a cake.",
+              "es": "Tú no harás un pastel.",
+              "pt": "Você não fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harás",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not make a cake.",
+              "es": "Él no hará un pastel.",
+              "pt": "Ele não fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not make a cake.",
+              "es": "Ella no hará un pastel.",
+              "pt": "Ela não fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not make a cake.",
+              "es": "Eso no hará un pastel.",
+              "pt": "Isso não fará um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not make a cake.",
+              "es": "Nosotros no haremos un pastel.",
+              "pt": "Nós não faremos um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haremos",
+              "pt": "faremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not make a cake.",
+              "es": "Ustedes no harán un pastel.",
+              "pt": "Vocês não farão um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not make a cake.",
+              "es": "Ellos no harán un pastel.",
+              "pt": "Eles não farão um bolo."
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I make a cake?",
+              "es": "¿Yo haré un pastel?",
+              "pt": "Eu farei um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haré",
+              "pt": "farei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you make a cake?",
+              "es": "¿Tú harás un pastel?",
+              "pt": "Você fará um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harás",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he make a cake?",
+              "es": "¿Él hará un pastel?",
+              "pt": "Ele fará um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she make a cake?",
+              "es": "¿Ella hará un pastel?",
+              "pt": "Ela fará um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it make a cake?",
+              "es": "¿Eso hará un pastel?",
+              "pt": "Isso fará um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "hará",
+              "pt": "fará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we make a cake?",
+              "es": "¿Nosotros haremos un pastel?",
+              "pt": "Nós faremos um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "haremos",
+              "pt": "faremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you make a cake?",
+              "es": "¿Ustedes harán un pastel?",
+              "pt": "Vocês farão um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they make a cake?",
+              "es": "¿Ellos harán un pastel?",
+              "pt": "Eles farão um bolo?"
+            },
+            "targetWords": {
+              "en": "make",
+              "es": "harán",
+              "pt": "farão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "tell",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I tell a story.",
+              "es": "Yo cuento una historia.",
+              "pt": "Eu conto uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuento",
+              "pt": "conto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You tell a story.",
+              "es": "Tú cuentas una historia.",
+              "pt": "Você conta uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentas",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He tells a story.",
+              "es": "Él cuenta una historia.",
+              "pt": "Ele conta uma história."
+            },
+            "targetWords": {
+              "en": "tells",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She tells a story.",
+              "es": "Ella cuenta una historia.",
+              "pt": "Ela conta uma história."
+            },
+            "targetWords": {
+              "en": "tells",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It tells a story.",
+              "es": "Eso cuenta una historia.",
+              "pt": "Isso conta uma história."
+            },
+            "targetWords": {
+              "en": "tells",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We tell a story.",
+              "es": "Nosotros contamos una historia.",
+              "pt": "Nós contamos uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You tell a story.",
+              "es": "Ustedes cuentan una historia.",
+              "pt": "Vocês contam uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They tell a story.",
+              "es": "Ellos cuentan una historia.",
+              "pt": "Eles contam uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not tell a story.",
+              "es": "Yo no cuento una historia.",
+              "pt": "Eu não conto uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuento",
+              "pt": "conto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not tell a story.",
+              "es": "Tú no cuentas una historia.",
+              "pt": "Você não conta uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentas",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not tell a story.",
+              "es": "Él no cuenta una historia.",
+              "pt": "Ele não conta uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not tell a story.",
+              "es": "Ella no cuenta una historia.",
+              "pt": "Ela não conta uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not tell a story.",
+              "es": "Eso no cuenta una historia.",
+              "pt": "Isso não conta uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not tell a story.",
+              "es": "Nosotros no contamos una historia.",
+              "pt": "Nós não contamos uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not tell a story.",
+              "es": "Ustedes no cuentan una historia.",
+              "pt": "Vocês não contam uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not tell a story.",
+              "es": "Ellos no cuentan una historia.",
+              "pt": "Eles não contam uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I tell a story?",
+              "es": "¿Yo cuento una historia?",
+              "pt": "Eu conto uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuento",
+              "pt": "conto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you tell a story?",
+              "es": "¿Tú cuentas una historia?",
+              "pt": "Você conta uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentas",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he tell a story?",
+              "es": "¿Él cuenta una historia?",
+              "pt": "Ele conta uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she tell a story?",
+              "es": "¿Ella cuenta una historia?",
+              "pt": "Ela conta uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it tell a story?",
+              "es": "¿Eso cuenta una historia?",
+              "pt": "Isso conta uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuenta",
+              "pt": "conta"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we tell a story?",
+              "es": "¿Nosotros contamos una historia?",
+              "pt": "Nós contamos uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you tell a story?",
+              "es": "¿Ustedes cuentan una historia?",
+              "pt": "Vocês contam uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they tell a story?",
+              "es": "¿Ellos cuentan una historia?",
+              "pt": "Eles contam uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "cuentan",
+              "pt": "contam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I told a story.",
+              "es": "Yo conté una historia.",
+              "pt": "Eu contei uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "conté",
+              "pt": "contei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You told a story.",
+              "es": "Tú contaste una historia.",
+              "pt": "Você contou uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contaste",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He told a story.",
+              "es": "Él contó una historia.",
+              "pt": "Ele contou uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She told a story.",
+              "es": "Ella contó una historia.",
+              "pt": "Ela contou uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It told a story.",
+              "es": "Eso contó una historia.",
+              "pt": "Isso contou uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We told a story.",
+              "es": "Nosotros contamos una historia.",
+              "pt": "Nós contamos uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You told a story.",
+              "es": "Ustedes contaron una historia.",
+              "pt": "Vocês contaram uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They told a story.",
+              "es": "Ellos contaron una historia.",
+              "pt": "Eles contaram uma história."
+            },
+            "targetWords": {
+              "en": "told",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not tell a story.",
+              "es": "Yo no conté una historia.",
+              "pt": "Eu não contei uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "conté",
+              "pt": "contei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not tell a story.",
+              "es": "Tú no contaste una historia.",
+              "pt": "Você não contou uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaste",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not tell a story.",
+              "es": "Él no contó una historia.",
+              "pt": "Ele não contou uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not tell a story.",
+              "es": "Ella no contó una historia.",
+              "pt": "Ela não contou uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not tell a story.",
+              "es": "Eso no contó una historia.",
+              "pt": "Isso não contou uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not tell a story.",
+              "es": "Nosotros no contamos una historia.",
+              "pt": "Nós não contamos uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not tell a story.",
+              "es": "Ustedes no contaron una historia.",
+              "pt": "Vocês não contaram uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not tell a story.",
+              "es": "Ellos no contaron una historia.",
+              "pt": "Eles não contaram uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I tell a story?",
+              "es": "¿Yo conté una historia?",
+              "pt": "Eu contei uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "conté",
+              "pt": "contei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you tell a story?",
+              "es": "¿Tú contaste una historia?",
+              "pt": "Você contou uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaste",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he tell a story?",
+              "es": "¿Él contó una historia?",
+              "pt": "Ele contou uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she tell a story?",
+              "es": "¿Ella contó una historia?",
+              "pt": "Ela contou uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it tell a story?",
+              "es": "¿Eso contó una historia?",
+              "pt": "Isso contou uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contó",
+              "pt": "contou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we tell a story?",
+              "es": "¿Nosotros contamos una historia?",
+              "pt": "Nós contamos uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contamos",
+              "pt": "contamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you tell a story?",
+              "es": "¿Ustedes contaron una historia?",
+              "pt": "Vocês contaram uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they tell a story?",
+              "es": "¿Ellos contaron una historia?",
+              "pt": "Eles contaram uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaron",
+              "pt": "contaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will tell a story.",
+              "es": "Yo contaré una historia.",
+              "pt": "Eu contarei uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaré",
+              "pt": "contarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will tell a story.",
+              "es": "Tú contarás una historia.",
+              "pt": "Você contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarás",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will tell a story.",
+              "es": "Él contará una historia.",
+              "pt": "Ele contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will tell a story.",
+              "es": "Ella contará una historia.",
+              "pt": "Ela contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will tell a story.",
+              "es": "Eso contará una historia.",
+              "pt": "Isso contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will tell a story.",
+              "es": "Nosotros contaremos una historia.",
+              "pt": "Nós contaremos uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaremos",
+              "pt": "contaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will tell a story.",
+              "es": "Ustedes contarán una historia.",
+              "pt": "Vocês contarão uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will tell a story.",
+              "es": "Ellos contarán una historia.",
+              "pt": "Eles contarão uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not tell a story.",
+              "es": "Yo no contaré una historia.",
+              "pt": "Eu não contarei uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaré",
+              "pt": "contarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not tell a story.",
+              "es": "Tú no contarás una historia.",
+              "pt": "Você não contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarás",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not tell a story.",
+              "es": "Él no contará una historia.",
+              "pt": "Ele não contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not tell a story.",
+              "es": "Ella no contará una historia.",
+              "pt": "Ela não contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not tell a story.",
+              "es": "Eso no contará una historia.",
+              "pt": "Isso não contará uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not tell a story.",
+              "es": "Nosotros no contaremos una historia.",
+              "pt": "Nós não contaremos uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaremos",
+              "pt": "contaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not tell a story.",
+              "es": "Ustedes no contarán una historia.",
+              "pt": "Vocês não contarão uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not tell a story.",
+              "es": "Ellos no contarán una historia.",
+              "pt": "Eles não contarão uma história."
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I tell a story?",
+              "es": "¿Yo contaré una historia?",
+              "pt": "Eu contarei uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaré",
+              "pt": "contarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you tell a story?",
+              "es": "¿Tú contarás una historia?",
+              "pt": "Você contará uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarás",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he tell a story?",
+              "es": "¿Él contará una historia?",
+              "pt": "Ele contará uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she tell a story?",
+              "es": "¿Ella contará una historia?",
+              "pt": "Ela contará uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it tell a story?",
+              "es": "¿Eso contará una historia?",
+              "pt": "Isso contará uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contará",
+              "pt": "contará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we tell a story?",
+              "es": "¿Nosotros contaremos una historia?",
+              "pt": "Nós contaremos uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contaremos",
+              "pt": "contaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you tell a story?",
+              "es": "¿Ustedes contarán una historia?",
+              "pt": "Vocês contarão uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they tell a story?",
+              "es": "¿Ellos contarán una historia?",
+              "pt": "Eles contarão uma história?"
+            },
+            "targetWords": {
+              "en": "tell",
+              "es": "contarán",
+              "pt": "contarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

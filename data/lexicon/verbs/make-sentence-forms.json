@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "make",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I make a cake.",
+            "es": "Yo hago un pastel.",
+            "pt": "Eu faço um bolo."
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "hago",
+            "pt": "faço"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not make a cake.",
+            "es": "Yo no hago un pastel.",
+            "pt": "Eu não faço um bolo."
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "hago",
+            "pt": "faço"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I make a cake?",
+            "es": "¿Yo hago un pastel?",
+            "pt": "Eu faço um bolo?"
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "hago",
+            "pt": "faço"
+          }
+        }
+      }
+    },
+    {
+      "verb": "make",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I made a cake.",
+            "es": "Yo hice un pastel.",
+            "pt": "Eu fiz um bolo."
+          },
+          "targetWords": {
+            "en": "made",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not make a cake.",
+            "es": "Yo no hice un pastel.",
+            "pt": "Eu não fiz um bolo."
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I make a cake?",
+            "es": "¿Yo hice un pastel?",
+            "pt": "Eu fiz um bolo?"
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "hice",
+            "pt": "fiz"
+          }
+        }
+      }
+    },
+    {
+      "verb": "make",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will make a cake.",
+            "es": "Yo haré un pastel.",
+            "pt": "Eu farei um bolo."
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "haré",
+            "pt": "farei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not make a cake.",
+            "es": "Yo no haré un pastel.",
+            "pt": "Eu não farei um bolo."
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "haré",
+            "pt": "farei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I make a cake?",
+            "es": "¿Yo haré un pastel?",
+            "pt": "Eu farei um bolo?"
+          },
+          "targetWords": {
+            "en": "make",
+            "es": "haré",
+            "pt": "farei"
+          }
+        }
+      }
+    }
+  ]
+}

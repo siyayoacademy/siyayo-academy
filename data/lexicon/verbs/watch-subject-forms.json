@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "watch",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I watch the film.",
+              "es": "Yo veo la película.",
+              "pt": "Eu assisto ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veo",
+              "pt": "assisto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You watch the film.",
+              "es": "Tú ves la película.",
+              "pt": "Você assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ves",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He watches the film.",
+              "es": "Él ve la película.",
+              "pt": "Ele assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watches",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She watches the film.",
+              "es": "Ella ve la película.",
+              "pt": "Ela assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watches",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It watches the film.",
+              "es": "Eso ve la película.",
+              "pt": "Isso assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watches",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We watch the film.",
+              "es": "Nosotros vemos la película.",
+              "pt": "Nós assistimos ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vemos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You watch the film.",
+              "es": "Ustedes ven la película.",
+              "pt": "Vocês assistem ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They watch the film.",
+              "es": "Ellos ven la película.",
+              "pt": "Eles assistem ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not watch the film.",
+              "es": "Yo no veo la película.",
+              "pt": "Eu não assisto ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veo",
+              "pt": "assisto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not watch the film.",
+              "es": "Tú no ves la película.",
+              "pt": "Você não assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ves",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not watch the film.",
+              "es": "Él no ve la película.",
+              "pt": "Ele não assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not watch the film.",
+              "es": "Ella no ve la película.",
+              "pt": "Ela não assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not watch the film.",
+              "es": "Eso no ve la película.",
+              "pt": "Isso não assiste ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not watch the film.",
+              "es": "Nosotros no vemos la película.",
+              "pt": "Nós não assistimos ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vemos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not watch the film.",
+              "es": "Ustedes no ven la película.",
+              "pt": "Vocês não assistem ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not watch the film.",
+              "es": "Ellos no ven la película.",
+              "pt": "Eles não assistem ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I watch the film?",
+              "es": "¿Yo veo la película?",
+              "pt": "Eu assisto ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veo",
+              "pt": "assisto"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you watch the film?",
+              "es": "¿Tú ves la película?",
+              "pt": "Você assiste ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ves",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he watch the film?",
+              "es": "¿Él ve la película?",
+              "pt": "Ele assiste ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she watch the film?",
+              "es": "¿Ella ve la película?",
+              "pt": "Ela assiste ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it watch the film?",
+              "es": "¿Eso ve la película?",
+              "pt": "Isso assiste ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ve",
+              "pt": "assiste"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we watch the film?",
+              "es": "¿Nosotros vemos la película?",
+              "pt": "Nós assistimos ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vemos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you watch the film?",
+              "es": "¿Ustedes ven la película?",
+              "pt": "Vocês assistem ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they watch the film?",
+              "es": "¿Ellos ven la película?",
+              "pt": "Eles assistem ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "ven",
+              "pt": "assistem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I watched the film.",
+              "es": "Yo vi la película.",
+              "pt": "Eu assisti ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vi",
+              "pt": "assisti"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You watched the film.",
+              "es": "Tú viste la película.",
+              "pt": "Você assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "viste",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He watched the film.",
+              "es": "Él vio la película.",
+              "pt": "Ele assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She watched the film.",
+              "es": "Ella vio la película.",
+              "pt": "Ela assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It watched the film.",
+              "es": "Eso vio la película.",
+              "pt": "Isso assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We watched the film.",
+              "es": "Nosotros vimos la película.",
+              "pt": "Nós assistimos ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vimos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You watched the film.",
+              "es": "Ustedes vieron la película.",
+              "pt": "Vocês assistiram ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They watched the film.",
+              "es": "Ellos vieron la película.",
+              "pt": "Eles assistiram ao filme."
+            },
+            "targetWords": {
+              "en": "watched",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not watch the film.",
+              "es": "Yo no vi la película.",
+              "pt": "Eu não assisti ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vi",
+              "pt": "assisti"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not watch the film.",
+              "es": "Tú no viste la película.",
+              "pt": "Você não assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "viste",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not watch the film.",
+              "es": "Él no vio la película.",
+              "pt": "Ele não assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not watch the film.",
+              "es": "Ella no vio la película.",
+              "pt": "Ela não assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not watch the film.",
+              "es": "Eso no vio la película.",
+              "pt": "Isso não assistiu ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not watch the film.",
+              "es": "Nosotros no vimos la película.",
+              "pt": "Nós não assistimos ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vimos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not watch the film.",
+              "es": "Ustedes no vieron la película.",
+              "pt": "Vocês não assistiram ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not watch the film.",
+              "es": "Ellos no vieron la película.",
+              "pt": "Eles não assistiram ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I watch the film?",
+              "es": "¿Yo vi la película?",
+              "pt": "Eu assisti ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vi",
+              "pt": "assisti"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you watch the film?",
+              "es": "¿Tú viste la película?",
+              "pt": "Você assistiu ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "viste",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he watch the film?",
+              "es": "¿Él vio la película?",
+              "pt": "Ele assistiu ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she watch the film?",
+              "es": "¿Ella vio la película?",
+              "pt": "Ela assistiu ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it watch the film?",
+              "es": "¿Eso vio la película?",
+              "pt": "Isso assistiu ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vio",
+              "pt": "assistiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we watch the film?",
+              "es": "¿Nosotros vimos la película?",
+              "pt": "Nós assistimos ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vimos",
+              "pt": "assistimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you watch the film?",
+              "es": "¿Ustedes vieron la película?",
+              "pt": "Vocês assistiram ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they watch the film?",
+              "es": "¿Ellos vieron la película?",
+              "pt": "Eles assistiram ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "vieron",
+              "pt": "assistiram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will watch the film.",
+              "es": "Yo veré la película.",
+              "pt": "Eu assistirei ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veré",
+              "pt": "assistirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will watch the film.",
+              "es": "Tú verás la película.",
+              "pt": "Você assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verás",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will watch the film.",
+              "es": "Él verá la película.",
+              "pt": "Ele assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will watch the film.",
+              "es": "Ella verá la película.",
+              "pt": "Ela assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will watch the film.",
+              "es": "Eso verá la película.",
+              "pt": "Isso assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will watch the film.",
+              "es": "Nosotros veremos la película.",
+              "pt": "Nós assistiremos ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veremos",
+              "pt": "assistiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will watch the film.",
+              "es": "Ustedes verán la película.",
+              "pt": "Vocês assistirão ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will watch the film.",
+              "es": "Ellos verán la película.",
+              "pt": "Eles assistirão ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not watch the film.",
+              "es": "Yo no veré la película.",
+              "pt": "Eu não assistirei ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veré",
+              "pt": "assistirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not watch the film.",
+              "es": "Tú no verás la película.",
+              "pt": "Você não assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verás",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not watch the film.",
+              "es": "Él no verá la película.",
+              "pt": "Ele não assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not watch the film.",
+              "es": "Ella no verá la película.",
+              "pt": "Ela não assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not watch the film.",
+              "es": "Eso no verá la película.",
+              "pt": "Isso não assistirá ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not watch the film.",
+              "es": "Nosotros no veremos la película.",
+              "pt": "Nós não assistiremos ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veremos",
+              "pt": "assistiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not watch the film.",
+              "es": "Ustedes no verán la película.",
+              "pt": "Vocês não assistirão ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not watch the film.",
+              "es": "Ellos no verán la película.",
+              "pt": "Eles não assistirão ao filme."
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I watch the film?",
+              "es": "¿Yo veré la película?",
+              "pt": "Eu assistirei ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veré",
+              "pt": "assistirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you watch the film?",
+              "es": "¿Tú verás la película?",
+              "pt": "Você assistirá ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verás",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he watch the film?",
+              "es": "¿Él verá la película?",
+              "pt": "Ele assistirá ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she watch the film?",
+              "es": "¿Ella verá la película?",
+              "pt": "Ela assistirá ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it watch the film?",
+              "es": "¿Eso verá la película?",
+              "pt": "Isso assistirá ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verá",
+              "pt": "assistirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we watch the film?",
+              "es": "¿Nosotros veremos la película?",
+              "pt": "Nós assistiremos ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "veremos",
+              "pt": "assistiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you watch the film?",
+              "es": "¿Ustedes verán la película?",
+              "pt": "Vocês assistirão ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they watch the film?",
+              "es": "¿Ellos verán la película?",
+              "pt": "Eles assistirão ao filme?"
+            },
+            "targetWords": {
+              "en": "watch",
+              "es": "verán",
+              "pt": "assistirão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "see",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I see the mountains.",
+            "es": "Yo veo las montañas.",
+            "pt": "Eu vejo as montanhas."
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veo",
+            "pt": "vejo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not see the mountains.",
+            "es": "Yo no veo las montañas.",
+            "pt": "Eu não vejo as montanhas."
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veo",
+            "pt": "vejo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I see the mountains?",
+            "es": "¿Yo veo las montañas?",
+            "pt": "Eu vejo as montanhas?"
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veo",
+            "pt": "vejo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "see",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I saw the mountains.",
+            "es": "Yo vi las montañas.",
+            "pt": "Eu vi as montanhas."
+          },
+          "targetWords": {
+            "en": "saw",
+            "es": "vi",
+            "pt": "vi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not see the mountains.",
+            "es": "Yo no vi las montañas.",
+            "pt": "Eu não vi as montanhas."
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "vi",
+            "pt": "vi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I see the mountains?",
+            "es": "¿Yo vi las montañas?",
+            "pt": "Eu vi as montanhas?"
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "vi",
+            "pt": "vi"
+          }
+        }
+      }
+    },
+    {
+      "verb": "see",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will see the mountains.",
+            "es": "Yo veré las montañas.",
+            "pt": "Eu verei as montanhas."
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veré",
+            "pt": "verei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not see the mountains.",
+            "es": "Yo no veré las montañas.",
+            "pt": "Eu não verei as montanhas."
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veré",
+            "pt": "verei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I see the mountains?",
+            "es": "¿Yo veré las montañas?",
+            "pt": "Eu verei as montanhas?"
+          },
+          "targetWords": {
+            "en": "see",
+            "es": "veré",
+            "pt": "verei"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "have",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I have time to help.",
+            "es": "Yo tengo tiempo para ayudar.",
+            "pt": "Eu tenho tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tengo",
+            "pt": "tenho"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not have time to help.",
+            "es": "Yo no tengo tiempo para ayudar.",
+            "pt": "Eu não tenho tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tengo",
+            "pt": "tenho"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I have time to help?",
+            "es": "¿Yo tengo tiempo para ayudar?",
+            "pt": "Eu tenho tempo para ajudar?"
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tengo",
+            "pt": "tenho"
+          }
+        }
+      }
+    },
+    {
+      "verb": "have",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I had time to help.",
+            "es": "Yo tuve tiempo para ayudar.",
+            "pt": "Eu tive tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "had",
+            "es": "tuve",
+            "pt": "tive"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not have time to help.",
+            "es": "Yo no tuve tiempo para ayudar.",
+            "pt": "Eu não tive tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tuve",
+            "pt": "tive"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I have time to help?",
+            "es": "¿Yo tuve tiempo para ayudar?",
+            "pt": "Eu tive tempo para ajudar?"
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tuve",
+            "pt": "tive"
+          }
+        }
+      }
+    },
+    {
+      "verb": "have",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will have time to help.",
+            "es": "Yo tendré tiempo para ayudar.",
+            "pt": "Eu terei tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tendré",
+            "pt": "terei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not have time to help.",
+            "es": "Yo no tendré tiempo para ayudar.",
+            "pt": "Eu não terei tempo para ajudar."
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tendré",
+            "pt": "terei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I have time to help?",
+            "es": "¿Yo tendré tiempo para ayudar?",
+            "pt": "Eu terei tempo para ajudar?"
+          },
+          "targetWords": {
+            "en": "have",
+            "es": "tendré",
+            "pt": "terei"
+          }
+        }
+      }
+    }
+  ]
+}

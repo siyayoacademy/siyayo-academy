@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "take",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I take the bus.",
+            "es": "Yo tomo el autobús.",
+            "pt": "Eu pego o ônibus."
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomo",
+            "pt": "pego"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not take the bus.",
+            "es": "Yo no tomo el autobús.",
+            "pt": "Eu não pego o ônibus."
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomo",
+            "pt": "pego"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I take the bus?",
+            "es": "¿Yo tomo el autobús?",
+            "pt": "Eu pego o ônibus?"
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomo",
+            "pt": "pego"
+          }
+        }
+      }
+    },
+    {
+      "verb": "take",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I took the bus.",
+            "es": "Yo tomé el autobús.",
+            "pt": "Eu peguei o ônibus."
+          },
+          "targetWords": {
+            "en": "took",
+            "es": "tomé",
+            "pt": "peguei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not take the bus.",
+            "es": "Yo no tomé el autobús.",
+            "pt": "Eu não peguei o ônibus."
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomé",
+            "pt": "peguei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I take the bus?",
+            "es": "¿Yo tomé el autobús?",
+            "pt": "Eu peguei o ônibus?"
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomé",
+            "pt": "peguei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "take",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will take the bus.",
+            "es": "Yo tomaré el autobús.",
+            "pt": "Eu pegarei o ônibus."
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomaré",
+            "pt": "pegarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not take the bus.",
+            "es": "Yo no tomaré el autobús.",
+            "pt": "Eu não pegarei o ônibus."
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomaré",
+            "pt": "pegarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I take the bus?",
+            "es": "¿Yo tomaré el autobús?",
+            "pt": "Eu pegarei o ônibus?"
+          },
+          "targetWords": {
+            "en": "take",
+            "es": "tomaré",
+            "pt": "pegarei"
+          }
+        }
+      }
+    }
+  ]
+}

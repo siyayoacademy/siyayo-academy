@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "let",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I let the team choose.",
+              "es": "Yo dejo que el equipo elija.",
+              "pt": "Eu deixo a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejo",
+              "pt": "deixo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You let the team choose.",
+              "es": "Tú dejas que el equipo elija.",
+              "pt": "Você deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejas",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He lets the team choose.",
+              "es": "Él deja que el equipo elija.",
+              "pt": "Ele deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "lets",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She lets the team choose.",
+              "es": "Ella deja que el equipo elija.",
+              "pt": "Ela deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "lets",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It lets the team choose.",
+              "es": "Eso deja que el equipo elija.",
+              "pt": "Isso deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "lets",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We let the team choose.",
+              "es": "Nosotros dejamos que el equipo elija.",
+              "pt": "Nós deixamos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You let the team choose.",
+              "es": "Ustedes dejan que el equipo elija.",
+              "pt": "Vocês deixam a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They let the team choose.",
+              "es": "Ellos dejan que el equipo elija.",
+              "pt": "Eles deixam a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not let the team choose.",
+              "es": "Yo no dejo que el equipo elija.",
+              "pt": "Eu não deixo a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejo",
+              "pt": "deixo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not let the team choose.",
+              "es": "Tú no dejas que el equipo elija.",
+              "pt": "Você não deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejas",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not let the team choose.",
+              "es": "Él no deja que el equipo elija.",
+              "pt": "Ele não deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not let the team choose.",
+              "es": "Ella no deja que el equipo elija.",
+              "pt": "Ela não deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not let the team choose.",
+              "es": "Eso no deja que el equipo elija.",
+              "pt": "Isso não deixa a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not let the team choose.",
+              "es": "Nosotros no dejamos que el equipo elija.",
+              "pt": "Nós não deixamos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not let the team choose.",
+              "es": "Ustedes no dejan que el equipo elija.",
+              "pt": "Vocês não deixam a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not let the team choose.",
+              "es": "Ellos no dejan que el equipo elija.",
+              "pt": "Eles não deixam a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I let the team choose?",
+              "es": "¿Yo dejo que el equipo elija?",
+              "pt": "Eu deixo a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejo",
+              "pt": "deixo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you let the team choose?",
+              "es": "¿Tú dejas que el equipo elija?",
+              "pt": "Você deixa a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejas",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he let the team choose?",
+              "es": "¿Él deja que el equipo elija?",
+              "pt": "Ele deixa a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she let the team choose?",
+              "es": "¿Ella deja que el equipo elija?",
+              "pt": "Ela deixa a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it let the team choose?",
+              "es": "¿Eso deja que el equipo elija?",
+              "pt": "Isso deixa a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "deja",
+              "pt": "deixa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we let the team choose?",
+              "es": "¿Nosotros dejamos que el equipo elija?",
+              "pt": "Nós deixamos a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you let the team choose?",
+              "es": "¿Ustedes dejan que el equipo elija?",
+              "pt": "Vocês deixam a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they let the team choose?",
+              "es": "¿Ellos dejan que el equipo elija?",
+              "pt": "Eles deixam a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejan",
+              "pt": "deixam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I let the team choose.",
+              "es": "Yo dejé que el equipo eligiera.",
+              "pt": "Eu deixei a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejé",
+              "pt": "deixei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You let the team choose.",
+              "es": "Tú dejaste que el equipo eligiera.",
+              "pt": "Você deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaste",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He let the team choose.",
+              "es": "Él dejó que el equipo eligiera.",
+              "pt": "Ele deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She let the team choose.",
+              "es": "Ella dejó que el equipo eligiera.",
+              "pt": "Ela deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It let the team choose.",
+              "es": "Eso dejó que el equipo eligiera.",
+              "pt": "Isso deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We let the team choose.",
+              "es": "Nosotros dejamos que el equipo eligiera.",
+              "pt": "Nós deixamos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You let the team choose.",
+              "es": "Ustedes dejaron que el equipo eligiera.",
+              "pt": "Vocês deixaram a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They let the team choose.",
+              "es": "Ellos dejaron que el equipo eligiera.",
+              "pt": "Eles deixaram a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not let the team choose.",
+              "es": "Yo no dejé que el equipo eligiera.",
+              "pt": "Eu não deixei a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejé",
+              "pt": "deixei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not let the team choose.",
+              "es": "Tú no dejaste que el equipo eligiera.",
+              "pt": "Você não deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaste",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not let the team choose.",
+              "es": "Él no dejó que el equipo eligiera.",
+              "pt": "Ele não deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not let the team choose.",
+              "es": "Ella no dejó que el equipo eligiera.",
+              "pt": "Ela não deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not let the team choose.",
+              "es": "Eso no dejó que el equipo eligiera.",
+              "pt": "Isso não deixou a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not let the team choose.",
+              "es": "Nosotros no dejamos que el equipo eligiera.",
+              "pt": "Nós não deixamos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not let the team choose.",
+              "es": "Ustedes no dejaron que el equipo eligiera.",
+              "pt": "Vocês não deixaram a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not let the team choose.",
+              "es": "Ellos no dejaron que el equipo eligiera.",
+              "pt": "Eles não deixaram a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I let the team choose?",
+              "es": "¿Yo dejé que el equipo eligiera?",
+              "pt": "Eu deixei a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejé",
+              "pt": "deixei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you let the team choose?",
+              "es": "¿Tú dejaste que el equipo eligiera?",
+              "pt": "Você deixou a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaste",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he let the team choose?",
+              "es": "¿Él dejó que el equipo eligiera?",
+              "pt": "Ele deixou a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she let the team choose?",
+              "es": "¿Ella dejó que el equipo eligiera?",
+              "pt": "Ela deixou a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it let the team choose?",
+              "es": "¿Eso dejó que el equipo eligiera?",
+              "pt": "Isso deixou a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejó",
+              "pt": "deixou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we let the team choose?",
+              "es": "¿Nosotros dejamos que el equipo eligiera?",
+              "pt": "Nós deixamos a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejamos",
+              "pt": "deixamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you let the team choose?",
+              "es": "¿Ustedes dejaron que el equipo eligiera?",
+              "pt": "Vocês deixaram a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they let the team choose?",
+              "es": "¿Ellos dejaron que el equipo eligiera?",
+              "pt": "Eles deixaram a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaron",
+              "pt": "deixaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will let the team choose.",
+              "es": "Yo dejaré que el equipo elija.",
+              "pt": "Eu deixarei a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaré",
+              "pt": "deixarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will let the team choose.",
+              "es": "Tú dejarás que el equipo elija.",
+              "pt": "Você deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarás",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will let the team choose.",
+              "es": "Él dejará que el equipo elija.",
+              "pt": "Ele deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will let the team choose.",
+              "es": "Ella dejará que el equipo elija.",
+              "pt": "Ela deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will let the team choose.",
+              "es": "Eso dejará que el equipo elija.",
+              "pt": "Isso deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will let the team choose.",
+              "es": "Nosotros dejaremos que el equipo elija.",
+              "pt": "Nós deixaremos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaremos",
+              "pt": "deixaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will let the team choose.",
+              "es": "Ustedes dejarán que el equipo elija.",
+              "pt": "Vocês deixarão a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will let the team choose.",
+              "es": "Ellos dejarán que el equipo elija.",
+              "pt": "Eles deixarão a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not let the team choose.",
+              "es": "Yo no dejaré que el equipo elija.",
+              "pt": "Eu não deixarei a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaré",
+              "pt": "deixarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not let the team choose.",
+              "es": "Tú no dejarás que el equipo elija.",
+              "pt": "Você não deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarás",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not let the team choose.",
+              "es": "Él no dejará que el equipo elija.",
+              "pt": "Ele não deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not let the team choose.",
+              "es": "Ella no dejará que el equipo elija.",
+              "pt": "Ela não deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not let the team choose.",
+              "es": "Eso no dejará que el equipo elija.",
+              "pt": "Isso não deixará a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not let the team choose.",
+              "es": "Nosotros no dejaremos que el equipo elija.",
+              "pt": "Nós não deixaremos a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaremos",
+              "pt": "deixaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not let the team choose.",
+              "es": "Ustedes no dejarán que el equipo elija.",
+              "pt": "Vocês não deixarão a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not let the team choose.",
+              "es": "Ellos no dejarán que el equipo elija.",
+              "pt": "Eles não deixarão a equipe escolher."
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I let the team choose?",
+              "es": "¿Yo dejaré que el equipo elija?",
+              "pt": "Eu deixarei a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaré",
+              "pt": "deixarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you let the team choose?",
+              "es": "¿Tú dejarás que el equipo elija?",
+              "pt": "Você deixará a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarás",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he let the team choose?",
+              "es": "¿Él dejará que el equipo elija?",
+              "pt": "Ele deixará a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she let the team choose?",
+              "es": "¿Ella dejará que el equipo elija?",
+              "pt": "Ela deixará a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it let the team choose?",
+              "es": "¿Eso dejará que el equipo elija?",
+              "pt": "Isso deixará a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejará",
+              "pt": "deixará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we let the team choose?",
+              "es": "¿Nosotros dejaremos que el equipo elija?",
+              "pt": "Nós deixaremos a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejaremos",
+              "pt": "deixaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you let the team choose?",
+              "es": "¿Ustedes dejarán que el equipo elija?",
+              "pt": "Vocês deixarão a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they let the team choose?",
+              "es": "¿Ellos dejarán que el equipo elija?",
+              "pt": "Eles deixarão a equipe escolher?"
+            },
+            "targetWords": {
+              "en": "let",
+              "es": "dejarán",
+              "pt": "deixarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

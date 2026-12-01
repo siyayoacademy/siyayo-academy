@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "want",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I want more time.",
+              "es": "Yo quiero más tiempo.",
+              "pt": "Eu quero mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiero",
+              "pt": "quero"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You want more time.",
+              "es": "Tú quieres más tiempo.",
+              "pt": "Você quer mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieres",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He wants more time.",
+              "es": "Él quiere más tiempo.",
+              "pt": "Ele quer mais tempo."
+            },
+            "targetWords": {
+              "en": "wants",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She wants more time.",
+              "es": "Ella quiere más tiempo.",
+              "pt": "Ela quer mais tempo."
+            },
+            "targetWords": {
+              "en": "wants",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It wants more time.",
+              "es": "Eso quiere más tiempo.",
+              "pt": "Isso quer mais tempo."
+            },
+            "targetWords": {
+              "en": "wants",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We want more time.",
+              "es": "Nosotros queremos más tiempo.",
+              "pt": "Nós queremos mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "queremos",
+              "pt": "queremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You want more time.",
+              "es": "Ustedes quieren más tiempo.",
+              "pt": "Vocês querem mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They want more time.",
+              "es": "Ellos quieren más tiempo.",
+              "pt": "Eles querem mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not want more time.",
+              "es": "Yo no quiero más tiempo.",
+              "pt": "Eu não quero mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiero",
+              "pt": "quero"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not want more time.",
+              "es": "Tú no quieres más tiempo.",
+              "pt": "Você não quer mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieres",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not want more time.",
+              "es": "Él no quiere más tiempo.",
+              "pt": "Ele não quer mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not want more time.",
+              "es": "Ella no quiere más tiempo.",
+              "pt": "Ela não quer mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not want more time.",
+              "es": "Eso no quiere más tiempo.",
+              "pt": "Isso não quer mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not want more time.",
+              "es": "Nosotros no queremos más tiempo.",
+              "pt": "Nós não queremos mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "queremos",
+              "pt": "queremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not want more time.",
+              "es": "Ustedes no quieren más tiempo.",
+              "pt": "Vocês não querem mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not want more time.",
+              "es": "Ellos no quieren más tiempo.",
+              "pt": "Eles não querem mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I want more time?",
+              "es": "¿Yo quiero más tiempo?",
+              "pt": "Eu quero mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiero",
+              "pt": "quero"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you want more time?",
+              "es": "¿Tú quieres más tiempo?",
+              "pt": "Você quer mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieres",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he want more time?",
+              "es": "¿Él quiere más tiempo?",
+              "pt": "Ele quer mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she want more time?",
+              "es": "¿Ella quiere más tiempo?",
+              "pt": "Ela quer mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it want more time?",
+              "es": "¿Eso quiere más tiempo?",
+              "pt": "Isso quer mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiere",
+              "pt": "quer"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we want more time?",
+              "es": "¿Nosotros queremos más tiempo?",
+              "pt": "Nós queremos mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "queremos",
+              "pt": "queremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you want more time?",
+              "es": "¿Ustedes quieren más tiempo?",
+              "pt": "Vocês querem mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they want more time?",
+              "es": "¿Ellos quieren más tiempo?",
+              "pt": "Eles querem mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quieren",
+              "pt": "querem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I wanted more time.",
+              "es": "Yo quise más tiempo.",
+              "pt": "Eu quis mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quise",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You wanted more time.",
+              "es": "Tú quisiste más tiempo.",
+              "pt": "Você quis mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quisiste",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He wanted more time.",
+              "es": "Él quiso más tiempo.",
+              "pt": "Ele quis mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She wanted more time.",
+              "es": "Ella quiso más tiempo.",
+              "pt": "Ela quis mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It wanted more time.",
+              "es": "Eso quiso más tiempo.",
+              "pt": "Isso quis mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We wanted more time.",
+              "es": "Nosotros quisimos más tiempo.",
+              "pt": "Nós quisemos mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quisimos",
+              "pt": "quisemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You wanted more time.",
+              "es": "Ustedes quisieron más tiempo.",
+              "pt": "Vocês quiseram mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They wanted more time.",
+              "es": "Ellos quisieron más tiempo.",
+              "pt": "Eles quiseram mais tempo."
+            },
+            "targetWords": {
+              "en": "wanted",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not want more time.",
+              "es": "Yo no quise más tiempo.",
+              "pt": "Eu não quis mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quise",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not want more time.",
+              "es": "Tú no quisiste más tiempo.",
+              "pt": "Você não quis mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisiste",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not want more time.",
+              "es": "Él no quiso más tiempo.",
+              "pt": "Ele não quis mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not want more time.",
+              "es": "Ella no quiso más tiempo.",
+              "pt": "Ela não quis mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not want more time.",
+              "es": "Eso no quiso más tiempo.",
+              "pt": "Isso não quis mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not want more time.",
+              "es": "Nosotros no quisimos más tiempo.",
+              "pt": "Nós não quisemos mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisimos",
+              "pt": "quisemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not want more time.",
+              "es": "Ustedes no quisieron más tiempo.",
+              "pt": "Vocês não quiseram mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not want more time.",
+              "es": "Ellos no quisieron más tiempo.",
+              "pt": "Eles não quiseram mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I want more time?",
+              "es": "¿Yo quise más tiempo?",
+              "pt": "Eu quis mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quise",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you want more time?",
+              "es": "¿Tú quisiste más tiempo?",
+              "pt": "Você quis mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisiste",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he want more time?",
+              "es": "¿Él quiso más tiempo?",
+              "pt": "Ele quis mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she want more time?",
+              "es": "¿Ella quiso más tiempo?",
+              "pt": "Ela quis mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it want more time?",
+              "es": "¿Eso quiso más tiempo?",
+              "pt": "Isso quis mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quiso",
+              "pt": "quis"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we want more time?",
+              "es": "¿Nosotros quisimos más tiempo?",
+              "pt": "Nós quisemos mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisimos",
+              "pt": "quisemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you want more time?",
+              "es": "¿Ustedes quisieron más tiempo?",
+              "pt": "Vocês quiseram mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they want more time?",
+              "es": "¿Ellos quisieron más tiempo?",
+              "pt": "Eles quiseram mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "quisieron",
+              "pt": "quiseram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will want more time.",
+              "es": "Yo querré más tiempo.",
+              "pt": "Eu quererei mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querré",
+              "pt": "quererei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will want more time.",
+              "es": "Tú querrás más tiempo.",
+              "pt": "Você quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrás",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will want more time.",
+              "es": "Él querrá más tiempo.",
+              "pt": "Ele quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will want more time.",
+              "es": "Ella querrá más tiempo.",
+              "pt": "Ela quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will want more time.",
+              "es": "Eso querrá más tiempo.",
+              "pt": "Isso quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will want more time.",
+              "es": "Nosotros querremos más tiempo.",
+              "pt": "Nós quereremos mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querremos",
+              "pt": "quereremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will want more time.",
+              "es": "Ustedes querrán más tiempo.",
+              "pt": "Vocês quererão mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will want more time.",
+              "es": "Ellos querrán más tiempo.",
+              "pt": "Eles quererão mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not want more time.",
+              "es": "Yo no querré más tiempo.",
+              "pt": "Eu não quererei mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querré",
+              "pt": "quererei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not want more time.",
+              "es": "Tú no querrás más tiempo.",
+              "pt": "Você não quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrás",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not want more time.",
+              "es": "Él no querrá más tiempo.",
+              "pt": "Ele não quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not want more time.",
+              "es": "Ella no querrá más tiempo.",
+              "pt": "Ela não quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not want more time.",
+              "es": "Eso no querrá más tiempo.",
+              "pt": "Isso não quererá mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not want more time.",
+              "es": "Nosotros no querremos más tiempo.",
+              "pt": "Nós não quereremos mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querremos",
+              "pt": "quereremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not want more time.",
+              "es": "Ustedes no querrán más tiempo.",
+              "pt": "Vocês não quererão mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not want more time.",
+              "es": "Ellos no querrán más tiempo.",
+              "pt": "Eles não quererão mais tempo."
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I want more time?",
+              "es": "¿Yo querré más tiempo?",
+              "pt": "Eu quererei mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querré",
+              "pt": "quererei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you want more time?",
+              "es": "¿Tú querrás más tiempo?",
+              "pt": "Você quererá mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrás",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he want more time?",
+              "es": "¿Él querrá más tiempo?",
+              "pt": "Ele quererá mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she want more time?",
+              "es": "¿Ella querrá más tiempo?",
+              "pt": "Ela quererá mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it want more time?",
+              "es": "¿Eso querrá más tiempo?",
+              "pt": "Isso quererá mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrá",
+              "pt": "quererá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we want more time?",
+              "es": "¿Nosotros querremos más tiempo?",
+              "pt": "Nós quereremos mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querremos",
+              "pt": "quereremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you want more time?",
+              "es": "¿Ustedes querrán más tiempo?",
+              "pt": "Vocês quererão mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they want more time?",
+              "es": "¿Ellos querrán más tiempo?",
+              "pt": "Eles quererão mais tempo?"
+            },
+            "targetWords": {
+              "en": "want",
+              "es": "querrán",
+              "pt": "quererão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

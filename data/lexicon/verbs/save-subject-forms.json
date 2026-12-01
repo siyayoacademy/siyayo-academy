@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "save",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I save money.",
+              "es": "Yo ahorro dinero.",
+              "pt": "Eu economizo dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorro",
+              "pt": "economizo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You save money.",
+              "es": "Tú ahorras dinero.",
+              "pt": "Você economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorras",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He saves money.",
+              "es": "Él ahorra dinero.",
+              "pt": "Ele economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "saves",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She saves money.",
+              "es": "Ella ahorra dinero.",
+              "pt": "Ela economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "saves",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It saves money.",
+              "es": "Eso ahorra dinero.",
+              "pt": "Isso economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "saves",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We save money.",
+              "es": "Nosotros ahorramos dinero.",
+              "pt": "Nós economizamos dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You save money.",
+              "es": "Ustedes ahorran dinero.",
+              "pt": "Vocês economizam dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They save money.",
+              "es": "Ellos ahorran dinero.",
+              "pt": "Eles economizam dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not save money.",
+              "es": "Yo no ahorro dinero.",
+              "pt": "Eu não economizo dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorro",
+              "pt": "economizo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not save money.",
+              "es": "Tú no ahorras dinero.",
+              "pt": "Você não economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorras",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not save money.",
+              "es": "Él no ahorra dinero.",
+              "pt": "Ele não economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not save money.",
+              "es": "Ella no ahorra dinero.",
+              "pt": "Ela não economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not save money.",
+              "es": "Eso no ahorra dinero.",
+              "pt": "Isso não economiza dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not save money.",
+              "es": "Nosotros no ahorramos dinero.",
+              "pt": "Nós não economizamos dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not save money.",
+              "es": "Ustedes no ahorran dinero.",
+              "pt": "Vocês não economizam dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not save money.",
+              "es": "Ellos no ahorran dinero.",
+              "pt": "Eles não economizam dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I save money?",
+              "es": "¿Yo ahorro dinero?",
+              "pt": "Eu economizo dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorro",
+              "pt": "economizo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you save money?",
+              "es": "¿Tú ahorras dinero?",
+              "pt": "Você economiza dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorras",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he save money?",
+              "es": "¿Él ahorra dinero?",
+              "pt": "Ele economiza dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she save money?",
+              "es": "¿Ella ahorra dinero?",
+              "pt": "Ela economiza dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it save money?",
+              "es": "¿Eso ahorra dinero?",
+              "pt": "Isso economiza dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorra",
+              "pt": "economiza"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we save money?",
+              "es": "¿Nosotros ahorramos dinero?",
+              "pt": "Nós economizamos dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you save money?",
+              "es": "¿Ustedes ahorran dinero?",
+              "pt": "Vocês economizam dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they save money?",
+              "es": "¿Ellos ahorran dinero?",
+              "pt": "Eles economizam dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorran",
+              "pt": "economizam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I saved money.",
+              "es": "Yo ahorré dinero.",
+              "pt": "Eu economizei dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorré",
+              "pt": "economizei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You saved money.",
+              "es": "Tú ahorraste dinero.",
+              "pt": "Você economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorraste",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He saved money.",
+              "es": "Él ahorró dinero.",
+              "pt": "Ele economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She saved money.",
+              "es": "Ella ahorró dinero.",
+              "pt": "Ela economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It saved money.",
+              "es": "Eso ahorró dinero.",
+              "pt": "Isso economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We saved money.",
+              "es": "Nosotros ahorramos dinero.",
+              "pt": "Nós economizamos dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You saved money.",
+              "es": "Ustedes ahorraron dinero.",
+              "pt": "Vocês economizaram dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They saved money.",
+              "es": "Ellos ahorraron dinero.",
+              "pt": "Eles economizaram dinheiro."
+            },
+            "targetWords": {
+              "en": "saved",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not save money.",
+              "es": "Yo no ahorré dinero.",
+              "pt": "Eu não economizei dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorré",
+              "pt": "economizei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not save money.",
+              "es": "Tú no ahorraste dinero.",
+              "pt": "Você não economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraste",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not save money.",
+              "es": "Él no ahorró dinero.",
+              "pt": "Ele não economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not save money.",
+              "es": "Ella no ahorró dinero.",
+              "pt": "Ela não economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not save money.",
+              "es": "Eso no ahorró dinero.",
+              "pt": "Isso não economizou dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not save money.",
+              "es": "Nosotros no ahorramos dinero.",
+              "pt": "Nós não economizamos dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not save money.",
+              "es": "Ustedes no ahorraron dinero.",
+              "pt": "Vocês não economizaram dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not save money.",
+              "es": "Ellos no ahorraron dinero.",
+              "pt": "Eles não economizaram dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I save money?",
+              "es": "¿Yo ahorré dinero?",
+              "pt": "Eu economizei dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorré",
+              "pt": "economizei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you save money?",
+              "es": "¿Tú ahorraste dinero?",
+              "pt": "Você economizou dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraste",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he save money?",
+              "es": "¿Él ahorró dinero?",
+              "pt": "Ele economizou dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she save money?",
+              "es": "¿Ella ahorró dinero?",
+              "pt": "Ela economizou dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it save money?",
+              "es": "¿Eso ahorró dinero?",
+              "pt": "Isso economizou dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorró",
+              "pt": "economizou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we save money?",
+              "es": "¿Nosotros ahorramos dinero?",
+              "pt": "Nós economizamos dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorramos",
+              "pt": "economizamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you save money?",
+              "es": "¿Ustedes ahorraron dinero?",
+              "pt": "Vocês economizaram dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they save money?",
+              "es": "¿Ellos ahorraron dinero?",
+              "pt": "Eles economizaram dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraron",
+              "pt": "economizaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will save money.",
+              "es": "Yo ahorraré dinero.",
+              "pt": "Eu economizarei dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraré",
+              "pt": "economizarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will save money.",
+              "es": "Tú ahorrarás dinero.",
+              "pt": "Você economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarás",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will save money.",
+              "es": "Él ahorrará dinero.",
+              "pt": "Ele economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will save money.",
+              "es": "Ella ahorrará dinero.",
+              "pt": "Ela economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will save money.",
+              "es": "Eso ahorrará dinero.",
+              "pt": "Isso economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will save money.",
+              "es": "Nosotros ahorraremos dinero.",
+              "pt": "Nós economizaremos dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraremos",
+              "pt": "economizaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will save money.",
+              "es": "Ustedes ahorrarán dinero.",
+              "pt": "Vocês economizarão dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will save money.",
+              "es": "Ellos ahorrarán dinero.",
+              "pt": "Eles economizarão dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not save money.",
+              "es": "Yo no ahorraré dinero.",
+              "pt": "Eu não economizarei dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraré",
+              "pt": "economizarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not save money.",
+              "es": "Tú no ahorrarás dinero.",
+              "pt": "Você não economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarás",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not save money.",
+              "es": "Él no ahorrará dinero.",
+              "pt": "Ele não economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not save money.",
+              "es": "Ella no ahorrará dinero.",
+              "pt": "Ela não economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not save money.",
+              "es": "Eso no ahorrará dinero.",
+              "pt": "Isso não economizará dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not save money.",
+              "es": "Nosotros no ahorraremos dinero.",
+              "pt": "Nós não economizaremos dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraremos",
+              "pt": "economizaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not save money.",
+              "es": "Ustedes no ahorrarán dinero.",
+              "pt": "Vocês não economizarão dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not save money.",
+              "es": "Ellos no ahorrarán dinero.",
+              "pt": "Eles não economizarão dinheiro."
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I save money?",
+              "es": "¿Yo ahorraré dinero?",
+              "pt": "Eu economizarei dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraré",
+              "pt": "economizarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you save money?",
+              "es": "¿Tú ahorrarás dinero?",
+              "pt": "Você economizará dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarás",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he save money?",
+              "es": "¿Él ahorrará dinero?",
+              "pt": "Ele economizará dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she save money?",
+              "es": "¿Ella ahorrará dinero?",
+              "pt": "Ela economizará dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it save money?",
+              "es": "¿Eso ahorrará dinero?",
+              "pt": "Isso economizará dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrará",
+              "pt": "economizará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we save money?",
+              "es": "¿Nosotros ahorraremos dinero?",
+              "pt": "Nós economizaremos dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorraremos",
+              "pt": "economizaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you save money?",
+              "es": "¿Ustedes ahorrarán dinero?",
+              "pt": "Vocês economizarão dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they save money?",
+              "es": "¿Ellos ahorrarán dinero?",
+              "pt": "Eles economizarão dinheiro?"
+            },
+            "targetWords": {
+              "en": "save",
+              "es": "ahorrarán",
+              "pt": "economizarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

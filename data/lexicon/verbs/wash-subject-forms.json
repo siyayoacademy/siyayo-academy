@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "wash",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I wash the dishes.",
+              "es": "Yo lavo los platos.",
+              "pt": "Eu lavo a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavo",
+              "pt": "lavo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You wash the dishes.",
+              "es": "Tú lavas los platos.",
+              "pt": "Você lava a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavas",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He washes the dishes.",
+              "es": "Él lava los platos.",
+              "pt": "Ele lava a louça."
+            },
+            "targetWords": {
+              "en": "washes",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She washes the dishes.",
+              "es": "Ella lava los platos.",
+              "pt": "Ela lava a louça."
+            },
+            "targetWords": {
+              "en": "washes",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It washes the dishes.",
+              "es": "Eso lava los platos.",
+              "pt": "Isso lava a louça."
+            },
+            "targetWords": {
+              "en": "washes",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We wash the dishes.",
+              "es": "Nosotros lavamos los platos.",
+              "pt": "Nós lavamos a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You wash the dishes.",
+              "es": "Ustedes lavan los platos.",
+              "pt": "Vocês lavam a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They wash the dishes.",
+              "es": "Ellos lavan los platos.",
+              "pt": "Eles lavam a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not wash the dishes.",
+              "es": "Yo no lavo los platos.",
+              "pt": "Eu não lavo a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavo",
+              "pt": "lavo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not wash the dishes.",
+              "es": "Tú no lavas los platos.",
+              "pt": "Você não lava a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavas",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not wash the dishes.",
+              "es": "Él no lava los platos.",
+              "pt": "Ele não lava a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not wash the dishes.",
+              "es": "Ella no lava los platos.",
+              "pt": "Ela não lava a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not wash the dishes.",
+              "es": "Eso no lava los platos.",
+              "pt": "Isso não lava a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not wash the dishes.",
+              "es": "Nosotros no lavamos los platos.",
+              "pt": "Nós não lavamos a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not wash the dishes.",
+              "es": "Ustedes no lavan los platos.",
+              "pt": "Vocês não lavam a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not wash the dishes.",
+              "es": "Ellos no lavan los platos.",
+              "pt": "Eles não lavam a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I wash the dishes?",
+              "es": "¿Yo lavo los platos?",
+              "pt": "Eu lavo a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavo",
+              "pt": "lavo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you wash the dishes?",
+              "es": "¿Tú lavas los platos?",
+              "pt": "Você lava a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavas",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he wash the dishes?",
+              "es": "¿Él lava los platos?",
+              "pt": "Ele lava a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she wash the dishes?",
+              "es": "¿Ella lava los platos?",
+              "pt": "Ela lava a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it wash the dishes?",
+              "es": "¿Eso lava los platos?",
+              "pt": "Isso lava a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lava",
+              "pt": "lava"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we wash the dishes?",
+              "es": "¿Nosotros lavamos los platos?",
+              "pt": "Nós lavamos a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you wash the dishes?",
+              "es": "¿Ustedes lavan los platos?",
+              "pt": "Vocês lavam a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they wash the dishes?",
+              "es": "¿Ellos lavan los platos?",
+              "pt": "Eles lavam a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavan",
+              "pt": "lavam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I washed the dishes.",
+              "es": "Yo lavé los platos.",
+              "pt": "Eu lavei a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavé",
+              "pt": "lavei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You washed the dishes.",
+              "es": "Tú lavaste los platos.",
+              "pt": "Você lavou a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavaste",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He washed the dishes.",
+              "es": "Él lavó los platos.",
+              "pt": "Ele lavou a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She washed the dishes.",
+              "es": "Ella lavó los platos.",
+              "pt": "Ela lavou a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It washed the dishes.",
+              "es": "Eso lavó los platos.",
+              "pt": "Isso lavou a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We washed the dishes.",
+              "es": "Nosotros lavamos los platos.",
+              "pt": "Nós lavamos a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You washed the dishes.",
+              "es": "Ustedes lavaron los platos.",
+              "pt": "Vocês lavaram a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They washed the dishes.",
+              "es": "Ellos lavaron los platos.",
+              "pt": "Eles lavaram a louça."
+            },
+            "targetWords": {
+              "en": "washed",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not wash the dishes.",
+              "es": "Yo no lavé los platos.",
+              "pt": "Eu não lavei a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavé",
+              "pt": "lavei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not wash the dishes.",
+              "es": "Tú no lavaste los platos.",
+              "pt": "Você não lavou a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaste",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not wash the dishes.",
+              "es": "Él no lavó los platos.",
+              "pt": "Ele não lavou a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not wash the dishes.",
+              "es": "Ella no lavó los platos.",
+              "pt": "Ela não lavou a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not wash the dishes.",
+              "es": "Eso no lavó los platos.",
+              "pt": "Isso não lavou a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not wash the dishes.",
+              "es": "Nosotros no lavamos los platos.",
+              "pt": "Nós não lavamos a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not wash the dishes.",
+              "es": "Ustedes no lavaron los platos.",
+              "pt": "Vocês não lavaram a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not wash the dishes.",
+              "es": "Ellos no lavaron los platos.",
+              "pt": "Eles não lavaram a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I wash the dishes?",
+              "es": "¿Yo lavé los platos?",
+              "pt": "Eu lavei a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavé",
+              "pt": "lavei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you wash the dishes?",
+              "es": "¿Tú lavaste los platos?",
+              "pt": "Você lavou a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaste",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he wash the dishes?",
+              "es": "¿Él lavó los platos?",
+              "pt": "Ele lavou a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she wash the dishes?",
+              "es": "¿Ella lavó los platos?",
+              "pt": "Ela lavou a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it wash the dishes?",
+              "es": "¿Eso lavó los platos?",
+              "pt": "Isso lavou a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavó",
+              "pt": "lavou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we wash the dishes?",
+              "es": "¿Nosotros lavamos los platos?",
+              "pt": "Nós lavamos a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavamos",
+              "pt": "lavamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you wash the dishes?",
+              "es": "¿Ustedes lavaron los platos?",
+              "pt": "Vocês lavaram a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they wash the dishes?",
+              "es": "¿Ellos lavaron los platos?",
+              "pt": "Eles lavaram a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaron",
+              "pt": "lavaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will wash the dishes.",
+              "es": "Yo lavaré los platos.",
+              "pt": "Eu lavarei a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaré",
+              "pt": "lavarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will wash the dishes.",
+              "es": "Tú lavarás los platos.",
+              "pt": "Você lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarás",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will wash the dishes.",
+              "es": "Él lavará los platos.",
+              "pt": "Ele lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will wash the dishes.",
+              "es": "Ella lavará los platos.",
+              "pt": "Ela lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will wash the dishes.",
+              "es": "Eso lavará los platos.",
+              "pt": "Isso lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will wash the dishes.",
+              "es": "Nosotros lavaremos los platos.",
+              "pt": "Nós lavaremos a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaremos",
+              "pt": "lavaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will wash the dishes.",
+              "es": "Ustedes lavarán los platos.",
+              "pt": "Vocês lavarão a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will wash the dishes.",
+              "es": "Ellos lavarán los platos.",
+              "pt": "Eles lavarão a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not wash the dishes.",
+              "es": "Yo no lavaré los platos.",
+              "pt": "Eu não lavarei a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaré",
+              "pt": "lavarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not wash the dishes.",
+              "es": "Tú no lavarás los platos.",
+              "pt": "Você não lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarás",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not wash the dishes.",
+              "es": "Él no lavará los platos.",
+              "pt": "Ele não lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not wash the dishes.",
+              "es": "Ella no lavará los platos.",
+              "pt": "Ela não lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not wash the dishes.",
+              "es": "Eso no lavará los platos.",
+              "pt": "Isso não lavará a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not wash the dishes.",
+              "es": "Nosotros no lavaremos los platos.",
+              "pt": "Nós não lavaremos a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaremos",
+              "pt": "lavaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not wash the dishes.",
+              "es": "Ustedes no lavarán los platos.",
+              "pt": "Vocês não lavarão a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not wash the dishes.",
+              "es": "Ellos no lavarán los platos.",
+              "pt": "Eles não lavarão a louça."
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I wash the dishes?",
+              "es": "¿Yo lavaré los platos?",
+              "pt": "Eu lavarei a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaré",
+              "pt": "lavarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you wash the dishes?",
+              "es": "¿Tú lavarás los platos?",
+              "pt": "Você lavará a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarás",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he wash the dishes?",
+              "es": "¿Él lavará los platos?",
+              "pt": "Ele lavará a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she wash the dishes?",
+              "es": "¿Ella lavará los platos?",
+              "pt": "Ela lavará a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it wash the dishes?",
+              "es": "¿Eso lavará los platos?",
+              "pt": "Isso lavará a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavará",
+              "pt": "lavará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we wash the dishes?",
+              "es": "¿Nosotros lavaremos los platos?",
+              "pt": "Nós lavaremos a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavaremos",
+              "pt": "lavaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you wash the dishes?",
+              "es": "¿Ustedes lavarán los platos?",
+              "pt": "Vocês lavarão a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they wash the dishes?",
+              "es": "¿Ellos lavarán los platos?",
+              "pt": "Eles lavarão a louça?"
+            },
+            "targetWords": {
+              "en": "wash",
+              "es": "lavarán",
+              "pt": "lavarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

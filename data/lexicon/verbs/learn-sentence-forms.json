@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "learn",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I learn a new word.",
+            "es": "Yo aprendo una palabra nueva.",
+            "pt": "Eu aprendo uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprendo",
+            "pt": "aprendo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not learn a new word.",
+            "es": "Yo no aprendo una palabra nueva.",
+            "pt": "Eu não aprendo uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprendo",
+            "pt": "aprendo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I learn a new word?",
+            "es": "¿Yo aprendo una palabra nueva?",
+            "pt": "Eu aprendo uma palavra nova?"
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprendo",
+            "pt": "aprendo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "learn",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I learned a new word.",
+            "es": "Yo aprendí una palabra nueva.",
+            "pt": "Eu aprendi uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learned",
+            "es": "aprendí",
+            "pt": "aprendi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not learn a new word.",
+            "es": "Yo no aprendí una palabra nueva.",
+            "pt": "Eu não aprendi uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprendí",
+            "pt": "aprendi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I learn a new word?",
+            "es": "¿Yo aprendí una palabra nueva?",
+            "pt": "Eu aprendi uma palavra nova?"
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprendí",
+            "pt": "aprendi"
+          }
+        }
+      }
+    },
+    {
+      "verb": "learn",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will learn a new word.",
+            "es": "Yo aprenderé una palabra nueva.",
+            "pt": "Eu aprenderei uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprenderé",
+            "pt": "aprenderei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not learn a new word.",
+            "es": "Yo no aprenderé una palabra nueva.",
+            "pt": "Eu não aprenderei uma palavra nova."
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprenderé",
+            "pt": "aprenderei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I learn a new word?",
+            "es": "¿Yo aprenderé una palabra nueva?",
+            "pt": "Eu aprenderei uma palavra nova?"
+          },
+          "targetWords": {
+            "en": "learn",
+            "es": "aprenderé",
+            "pt": "aprenderei"
+          }
+        }
+      }
+    }
+  ]
+}

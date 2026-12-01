@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "forget",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I forget the address.",
+              "es": "Yo olvido la dirección.",
+              "pt": "Eu esqueço o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvido",
+              "pt": "esqueço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You forget the address.",
+              "es": "Tú olvidas la dirección.",
+              "pt": "Você esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidas",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He forgets the address.",
+              "es": "Él olvida la dirección.",
+              "pt": "Ele esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forgets",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She forgets the address.",
+              "es": "Ella olvida la dirección.",
+              "pt": "Ela esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forgets",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It forgets the address.",
+              "es": "Eso olvida la dirección.",
+              "pt": "Isso esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forgets",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We forget the address.",
+              "es": "Nosotros olvidamos la dirección.",
+              "pt": "Nós esquecemos o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You forget the address.",
+              "es": "Ustedes olvidan la dirección.",
+              "pt": "Vocês esquecem o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They forget the address.",
+              "es": "Ellos olvidan la dirección.",
+              "pt": "Eles esquecem o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not forget the address.",
+              "es": "Yo no olvido la dirección.",
+              "pt": "Eu não esqueço o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvido",
+              "pt": "esqueço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not forget the address.",
+              "es": "Tú no olvidas la dirección.",
+              "pt": "Você não esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidas",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not forget the address.",
+              "es": "Él no olvida la dirección.",
+              "pt": "Ele não esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not forget the address.",
+              "es": "Ella no olvida la dirección.",
+              "pt": "Ela não esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not forget the address.",
+              "es": "Eso no olvida la dirección.",
+              "pt": "Isso não esquece o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not forget the address.",
+              "es": "Nosotros no olvidamos la dirección.",
+              "pt": "Nós não esquecemos o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not forget the address.",
+              "es": "Ustedes no olvidan la dirección.",
+              "pt": "Vocês não esquecem o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not forget the address.",
+              "es": "Ellos no olvidan la dirección.",
+              "pt": "Eles não esquecem o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I forget the address?",
+              "es": "¿Yo olvido la dirección?",
+              "pt": "Eu esqueço o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvido",
+              "pt": "esqueço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you forget the address?",
+              "es": "¿Tú olvidas la dirección?",
+              "pt": "Você esquece o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidas",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he forget the address?",
+              "es": "¿Él olvida la dirección?",
+              "pt": "Ele esquece o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she forget the address?",
+              "es": "¿Ella olvida la dirección?",
+              "pt": "Ela esquece o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it forget the address?",
+              "es": "¿Eso olvida la dirección?",
+              "pt": "Isso esquece o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvida",
+              "pt": "esquece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we forget the address?",
+              "es": "¿Nosotros olvidamos la dirección?",
+              "pt": "Nós esquecemos o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you forget the address?",
+              "es": "¿Ustedes olvidan la dirección?",
+              "pt": "Vocês esquecem o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they forget the address?",
+              "es": "¿Ellos olvidan la dirección?",
+              "pt": "Eles esquecem o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidan",
+              "pt": "esquecem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I forgot the address.",
+              "es": "Yo olvidé la dirección.",
+              "pt": "Eu esqueci o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidé",
+              "pt": "esqueci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You forgot the address.",
+              "es": "Tú olvidaste la dirección.",
+              "pt": "Você esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidaste",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He forgot the address.",
+              "es": "Él olvidó la dirección.",
+              "pt": "Ele esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She forgot the address.",
+              "es": "Ella olvidó la dirección.",
+              "pt": "Ela esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It forgot the address.",
+              "es": "Eso olvidó la dirección.",
+              "pt": "Isso esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We forgot the address.",
+              "es": "Nosotros olvidamos la dirección.",
+              "pt": "Nós esquecemos o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You forgot the address.",
+              "es": "Ustedes olvidaron la dirección.",
+              "pt": "Vocês esqueceram o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They forgot the address.",
+              "es": "Ellos olvidaron la dirección.",
+              "pt": "Eles esqueceram o endereço."
+            },
+            "targetWords": {
+              "en": "forgot",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not forget the address.",
+              "es": "Yo no olvidé la dirección.",
+              "pt": "Eu não esqueci o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidé",
+              "pt": "esqueci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not forget the address.",
+              "es": "Tú no olvidaste la dirección.",
+              "pt": "Você não esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaste",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not forget the address.",
+              "es": "Él no olvidó la dirección.",
+              "pt": "Ele não esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not forget the address.",
+              "es": "Ella no olvidó la dirección.",
+              "pt": "Ela não esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not forget the address.",
+              "es": "Eso no olvidó la dirección.",
+              "pt": "Isso não esqueceu o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not forget the address.",
+              "es": "Nosotros no olvidamos la dirección.",
+              "pt": "Nós não esquecemos o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not forget the address.",
+              "es": "Ustedes no olvidaron la dirección.",
+              "pt": "Vocês não esqueceram o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not forget the address.",
+              "es": "Ellos no olvidaron la dirección.",
+              "pt": "Eles não esqueceram o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I forget the address?",
+              "es": "¿Yo olvidé la dirección?",
+              "pt": "Eu esqueci o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidé",
+              "pt": "esqueci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you forget the address?",
+              "es": "¿Tú olvidaste la dirección?",
+              "pt": "Você esqueceu o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaste",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he forget the address?",
+              "es": "¿Él olvidó la dirección?",
+              "pt": "Ele esqueceu o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she forget the address?",
+              "es": "¿Ella olvidó la dirección?",
+              "pt": "Ela esqueceu o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it forget the address?",
+              "es": "¿Eso olvidó la dirección?",
+              "pt": "Isso esqueceu o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidó",
+              "pt": "esqueceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we forget the address?",
+              "es": "¿Nosotros olvidamos la dirección?",
+              "pt": "Nós esquecemos o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidamos",
+              "pt": "esquecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you forget the address?",
+              "es": "¿Ustedes olvidaron la dirección?",
+              "pt": "Vocês esqueceram o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they forget the address?",
+              "es": "¿Ellos olvidaron la dirección?",
+              "pt": "Eles esqueceram o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaron",
+              "pt": "esqueceram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will forget the address.",
+              "es": "Yo olvidaré la dirección.",
+              "pt": "Eu esquecerei o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaré",
+              "pt": "esquecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will forget the address.",
+              "es": "Tú olvidarás la dirección.",
+              "pt": "Você esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarás",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will forget the address.",
+              "es": "Él olvidará la dirección.",
+              "pt": "Ele esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will forget the address.",
+              "es": "Ella olvidará la dirección.",
+              "pt": "Ela esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will forget the address.",
+              "es": "Eso olvidará la dirección.",
+              "pt": "Isso esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will forget the address.",
+              "es": "Nosotros olvidaremos la dirección.",
+              "pt": "Nós esqueceremos o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaremos",
+              "pt": "esqueceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will forget the address.",
+              "es": "Ustedes olvidarán la dirección.",
+              "pt": "Vocês esquecerão o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will forget the address.",
+              "es": "Ellos olvidarán la dirección.",
+              "pt": "Eles esquecerão o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not forget the address.",
+              "es": "Yo no olvidaré la dirección.",
+              "pt": "Eu não esquecerei o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaré",
+              "pt": "esquecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not forget the address.",
+              "es": "Tú no olvidarás la dirección.",
+              "pt": "Você não esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarás",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not forget the address.",
+              "es": "Él no olvidará la dirección.",
+              "pt": "Ele não esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not forget the address.",
+              "es": "Ella no olvidará la dirección.",
+              "pt": "Ela não esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not forget the address.",
+              "es": "Eso no olvidará la dirección.",
+              "pt": "Isso não esquecerá o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not forget the address.",
+              "es": "Nosotros no olvidaremos la dirección.",
+              "pt": "Nós não esqueceremos o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaremos",
+              "pt": "esqueceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not forget the address.",
+              "es": "Ustedes no olvidarán la dirección.",
+              "pt": "Vocês não esquecerão o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not forget the address.",
+              "es": "Ellos no olvidarán la dirección.",
+              "pt": "Eles não esquecerão o endereço."
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I forget the address?",
+              "es": "¿Yo olvidaré la dirección?",
+              "pt": "Eu esquecerei o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaré",
+              "pt": "esquecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you forget the address?",
+              "es": "¿Tú olvidarás la dirección?",
+              "pt": "Você esquecerá o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarás",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he forget the address?",
+              "es": "¿Él olvidará la dirección?",
+              "pt": "Ele esquecerá o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she forget the address?",
+              "es": "¿Ella olvidará la dirección?",
+              "pt": "Ela esquecerá o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it forget the address?",
+              "es": "¿Eso olvidará la dirección?",
+              "pt": "Isso esquecerá o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidará",
+              "pt": "esquecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we forget the address?",
+              "es": "¿Nosotros olvidaremos la dirección?",
+              "pt": "Nós esqueceremos o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidaremos",
+              "pt": "esqueceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you forget the address?",
+              "es": "¿Ustedes olvidarán la dirección?",
+              "pt": "Vocês esquecerão o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they forget the address?",
+              "es": "¿Ellos olvidarán la dirección?",
+              "pt": "Eles esquecerão o endereço?"
+            },
+            "targetWords": {
+              "en": "forget",
+              "es": "olvidarán",
+              "pt": "esquecerão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

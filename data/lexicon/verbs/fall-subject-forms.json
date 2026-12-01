@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "fall",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I fall into the water.",
+              "es": "Yo caigo al agua.",
+              "pt": "Eu caio na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caigo",
+              "pt": "caio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You fall into the water.",
+              "es": "Tú caes al agua.",
+              "pt": "Você cai na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caes",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He falls into the water.",
+              "es": "Él cae al agua.",
+              "pt": "Ele cai na água."
+            },
+            "targetWords": {
+              "en": "falls",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She falls into the water.",
+              "es": "Ella cae al agua.",
+              "pt": "Ela cai na água."
+            },
+            "targetWords": {
+              "en": "falls",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It falls into the water.",
+              "es": "Eso cae al agua.",
+              "pt": "Isso cai na água."
+            },
+            "targetWords": {
+              "en": "falls",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We fall into the water.",
+              "es": "Nosotros caemos al agua.",
+              "pt": "Nós caímos na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caemos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You fall into the water.",
+              "es": "Ustedes caen al agua.",
+              "pt": "Vocês caem na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They fall into the water.",
+              "es": "Ellos caen al agua.",
+              "pt": "Eles caem na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not fall into the water.",
+              "es": "Yo no caigo al agua.",
+              "pt": "Eu não caio na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caigo",
+              "pt": "caio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not fall into the water.",
+              "es": "Tú no caes al agua.",
+              "pt": "Você não cai na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caes",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not fall into the water.",
+              "es": "Él no cae al agua.",
+              "pt": "Ele não cai na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not fall into the water.",
+              "es": "Ella no cae al agua.",
+              "pt": "Ela não cai na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not fall into the water.",
+              "es": "Eso no cae al agua.",
+              "pt": "Isso não cai na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not fall into the water.",
+              "es": "Nosotros no caemos al agua.",
+              "pt": "Nós não caímos na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caemos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not fall into the water.",
+              "es": "Ustedes no caen al agua.",
+              "pt": "Vocês não caem na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not fall into the water.",
+              "es": "Ellos no caen al agua.",
+              "pt": "Eles não caem na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I fall into the water?",
+              "es": "¿Yo caigo al agua?",
+              "pt": "Eu caio na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caigo",
+              "pt": "caio"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you fall into the water?",
+              "es": "¿Tú caes al agua?",
+              "pt": "Você cai na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caes",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he fall into the water?",
+              "es": "¿Él cae al agua?",
+              "pt": "Ele cai na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she fall into the water?",
+              "es": "¿Ella cae al agua?",
+              "pt": "Ela cai na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it fall into the water?",
+              "es": "¿Eso cae al agua?",
+              "pt": "Isso cai na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cae",
+              "pt": "cai"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we fall into the water?",
+              "es": "¿Nosotros caemos al agua?",
+              "pt": "Nós caímos na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caemos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you fall into the water?",
+              "es": "¿Ustedes caen al agua?",
+              "pt": "Vocês caem na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they fall into the water?",
+              "es": "¿Ellos caen al agua?",
+              "pt": "Eles caem na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caen",
+              "pt": "caem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I fell into the water.",
+              "es": "Yo caí al agua.",
+              "pt": "Eu caí na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "caí",
+              "pt": "caí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You fell into the water.",
+              "es": "Tú caíste al agua.",
+              "pt": "Você caiu na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "caíste",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He fell into the water.",
+              "es": "Él cayó al agua.",
+              "pt": "Ele caiu na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She fell into the water.",
+              "es": "Ella cayó al agua.",
+              "pt": "Ela caiu na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It fell into the water.",
+              "es": "Eso cayó al agua.",
+              "pt": "Isso caiu na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We fell into the water.",
+              "es": "Nosotros caímos al agua.",
+              "pt": "Nós caímos na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "caímos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You fell into the water.",
+              "es": "Ustedes cayeron al agua.",
+              "pt": "Vocês caíram na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They fell into the water.",
+              "es": "Ellos cayeron al agua.",
+              "pt": "Eles caíram na água."
+            },
+            "targetWords": {
+              "en": "fell",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not fall into the water.",
+              "es": "Yo no caí al agua.",
+              "pt": "Eu não caí na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caí",
+              "pt": "caí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not fall into the water.",
+              "es": "Tú no caíste al agua.",
+              "pt": "Você não caiu na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caíste",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not fall into the water.",
+              "es": "Él no cayó al agua.",
+              "pt": "Ele não caiu na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not fall into the water.",
+              "es": "Ella no cayó al agua.",
+              "pt": "Ela não caiu na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not fall into the water.",
+              "es": "Eso no cayó al agua.",
+              "pt": "Isso não caiu na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not fall into the water.",
+              "es": "Nosotros no caímos al agua.",
+              "pt": "Nós não caímos na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caímos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not fall into the water.",
+              "es": "Ustedes no cayeron al agua.",
+              "pt": "Vocês não caíram na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not fall into the water.",
+              "es": "Ellos no cayeron al agua.",
+              "pt": "Eles não caíram na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I fall into the water?",
+              "es": "¿Yo caí al agua?",
+              "pt": "Eu caí na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caí",
+              "pt": "caí"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you fall into the water?",
+              "es": "¿Tú caíste al agua?",
+              "pt": "Você caiu na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caíste",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he fall into the water?",
+              "es": "¿Él cayó al agua?",
+              "pt": "Ele caiu na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she fall into the water?",
+              "es": "¿Ella cayó al agua?",
+              "pt": "Ela caiu na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it fall into the water?",
+              "es": "¿Eso cayó al agua?",
+              "pt": "Isso caiu na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayó",
+              "pt": "caiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we fall into the water?",
+              "es": "¿Nosotros caímos al agua?",
+              "pt": "Nós caímos na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caímos",
+              "pt": "caímos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you fall into the water?",
+              "es": "¿Ustedes cayeron al agua?",
+              "pt": "Vocês caíram na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they fall into the water?",
+              "es": "¿Ellos cayeron al agua?",
+              "pt": "Eles caíram na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "cayeron",
+              "pt": "caíram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will fall into the water.",
+              "es": "Yo caeré al agua.",
+              "pt": "Eu cairei na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeré",
+              "pt": "cairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will fall into the water.",
+              "es": "Tú caerás al agua.",
+              "pt": "Você cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerás",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will fall into the water.",
+              "es": "Él caerá al agua.",
+              "pt": "Ele cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will fall into the water.",
+              "es": "Ella caerá al agua.",
+              "pt": "Ela cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will fall into the water.",
+              "es": "Eso caerá al agua.",
+              "pt": "Isso cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will fall into the water.",
+              "es": "Nosotros caeremos al agua.",
+              "pt": "Nós cairemos na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeremos",
+              "pt": "cairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will fall into the water.",
+              "es": "Ustedes caerán al agua.",
+              "pt": "Vocês cairão na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will fall into the water.",
+              "es": "Ellos caerán al agua.",
+              "pt": "Eles cairão na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not fall into the water.",
+              "es": "Yo no caeré al agua.",
+              "pt": "Eu não cairei na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeré",
+              "pt": "cairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not fall into the water.",
+              "es": "Tú no caerás al agua.",
+              "pt": "Você não cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerás",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not fall into the water.",
+              "es": "Él no caerá al agua.",
+              "pt": "Ele não cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not fall into the water.",
+              "es": "Ella no caerá al agua.",
+              "pt": "Ela não cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not fall into the water.",
+              "es": "Eso no caerá al agua.",
+              "pt": "Isso não cairá na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not fall into the water.",
+              "es": "Nosotros no caeremos al agua.",
+              "pt": "Nós não cairemos na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeremos",
+              "pt": "cairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not fall into the water.",
+              "es": "Ustedes no caerán al agua.",
+              "pt": "Vocês não cairão na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not fall into the water.",
+              "es": "Ellos no caerán al agua.",
+              "pt": "Eles não cairão na água."
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I fall into the water?",
+              "es": "¿Yo caeré al agua?",
+              "pt": "Eu cairei na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeré",
+              "pt": "cairei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you fall into the water?",
+              "es": "¿Tú caerás al agua?",
+              "pt": "Você cairá na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerás",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he fall into the water?",
+              "es": "¿Él caerá al agua?",
+              "pt": "Ele cairá na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she fall into the water?",
+              "es": "¿Ella caerá al agua?",
+              "pt": "Ela cairá na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it fall into the water?",
+              "es": "¿Eso caerá al agua?",
+              "pt": "Isso cairá na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerá",
+              "pt": "cairá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we fall into the water?",
+              "es": "¿Nosotros caeremos al agua?",
+              "pt": "Nós cairemos na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caeremos",
+              "pt": "cairemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you fall into the water?",
+              "es": "¿Ustedes caerán al agua?",
+              "pt": "Vocês cairão na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they fall into the water?",
+              "es": "¿Ellos caerán al agua?",
+              "pt": "Eles cairão na água?"
+            },
+            "targetWords": {
+              "en": "fall",
+              "es": "caerán",
+              "pt": "cairão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

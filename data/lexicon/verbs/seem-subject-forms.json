@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "seem",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I seem different.",
+              "es": "Yo parezco diferente.",
+              "pt": "Eu pareço diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parezco",
+              "pt": "pareço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You seem different.",
+              "es": "Tú pareces diferente.",
+              "pt": "Você parece diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareces",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He seems different.",
+              "es": "Él parece diferente.",
+              "pt": "Ele parece diferente."
+            },
+            "targetWords": {
+              "en": "seems",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She seems different.",
+              "es": "Ella parece diferente.",
+              "pt": "Ela parece diferente."
+            },
+            "targetWords": {
+              "en": "seems",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It seems different.",
+              "es": "Eso parece diferente.",
+              "pt": "Isso parece diferente."
+            },
+            "targetWords": {
+              "en": "seems",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We seem different.",
+              "es": "Nosotros parecemos diferentes.",
+              "pt": "Nós parecemos diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecemos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You seem different.",
+              "es": "Ustedes parecen diferentes.",
+              "pt": "Vocês parecem diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They seem different.",
+              "es": "Ellos parecen diferentes.",
+              "pt": "Eles parecem diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not seem different.",
+              "es": "Yo no parezco diferente.",
+              "pt": "Eu não pareço diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parezco",
+              "pt": "pareço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not seem different.",
+              "es": "Tú no pareces diferente.",
+              "pt": "Você não parece diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareces",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not seem different.",
+              "es": "Él no parece diferente.",
+              "pt": "Ele não parece diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not seem different.",
+              "es": "Ella no parece diferente.",
+              "pt": "Ela não parece diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not seem different.",
+              "es": "Eso no parece diferente.",
+              "pt": "Isso não parece diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not seem different.",
+              "es": "Nosotros no parecemos diferentes.",
+              "pt": "Nós não parecemos diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecemos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not seem different.",
+              "es": "Ustedes no parecen diferentes.",
+              "pt": "Vocês não parecem diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not seem different.",
+              "es": "Ellos no parecen diferentes.",
+              "pt": "Eles não parecem diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I seem different?",
+              "es": "¿Yo parezco diferente?",
+              "pt": "Eu pareço diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parezco",
+              "pt": "pareço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you seem different?",
+              "es": "¿Tú pareces diferente?",
+              "pt": "Você parece diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareces",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he seem different?",
+              "es": "¿Él parece diferente?",
+              "pt": "Ele parece diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she seem different?",
+              "es": "¿Ella parece diferente?",
+              "pt": "Ela parece diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it seem different?",
+              "es": "¿Eso parece diferente?",
+              "pt": "Isso parece diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parece",
+              "pt": "parece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we seem different?",
+              "es": "¿Nosotros parecemos diferentes?",
+              "pt": "Nós parecemos diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecemos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you seem different?",
+              "es": "¿Ustedes parecen diferentes?",
+              "pt": "Vocês parecem diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they seem different?",
+              "es": "¿Ellos parecen diferentes?",
+              "pt": "Eles parecem diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecen",
+              "pt": "parecem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I seemed different.",
+              "es": "Yo parecí diferente.",
+              "pt": "Eu pareci diferente."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "parecí",
+              "pt": "pareci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You seemed different.",
+              "es": "Tú pareciste diferente.",
+              "pt": "Você pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "pareciste",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He seemed different.",
+              "es": "Él pareció diferente.",
+              "pt": "Ele pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She seemed different.",
+              "es": "Ella pareció diferente.",
+              "pt": "Ela pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It seemed different.",
+              "es": "Eso pareció diferente.",
+              "pt": "Isso pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We seemed different.",
+              "es": "Nosotros parecimos diferentes.",
+              "pt": "Nós parecemos diferentes."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "parecimos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You seemed different.",
+              "es": "Ustedes parecieron diferentes.",
+              "pt": "Vocês pareceram diferentes."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They seemed different.",
+              "es": "Ellos parecieron diferentes.",
+              "pt": "Eles pareceram diferentes."
+            },
+            "targetWords": {
+              "en": "seemed",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not seem different.",
+              "es": "Yo no parecí diferente.",
+              "pt": "Eu não pareci diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecí",
+              "pt": "pareci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not seem different.",
+              "es": "Tú no pareciste diferente.",
+              "pt": "Você não pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareciste",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not seem different.",
+              "es": "Él no pareció diferente.",
+              "pt": "Ele não pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not seem different.",
+              "es": "Ella no pareció diferente.",
+              "pt": "Ela não pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not seem different.",
+              "es": "Eso no pareció diferente.",
+              "pt": "Isso não pareceu diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not seem different.",
+              "es": "Nosotros no parecimos diferentes.",
+              "pt": "Nós não parecemos diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecimos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not seem different.",
+              "es": "Ustedes no parecieron diferentes.",
+              "pt": "Vocês não pareceram diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not seem different.",
+              "es": "Ellos no parecieron diferentes.",
+              "pt": "Eles não pareceram diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I seem different?",
+              "es": "¿Yo parecí diferente?",
+              "pt": "Eu pareci diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecí",
+              "pt": "pareci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you seem different?",
+              "es": "¿Tú pareciste diferente?",
+              "pt": "Você pareceu diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareciste",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he seem different?",
+              "es": "¿Él pareció diferente?",
+              "pt": "Ele pareceu diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she seem different?",
+              "es": "¿Ella pareció diferente?",
+              "pt": "Ela pareceu diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it seem different?",
+              "es": "¿Eso pareció diferente?",
+              "pt": "Isso pareceu diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareció",
+              "pt": "pareceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we seem different?",
+              "es": "¿Nosotros parecimos diferentes?",
+              "pt": "Nós parecemos diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecimos",
+              "pt": "parecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you seem different?",
+              "es": "¿Ustedes parecieron diferentes?",
+              "pt": "Vocês pareceram diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they seem different?",
+              "es": "¿Ellos parecieron diferentes?",
+              "pt": "Eles pareceram diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecieron",
+              "pt": "pareceram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will seem different.",
+              "es": "Yo pareceré diferente.",
+              "pt": "Eu parecerei diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceré",
+              "pt": "parecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will seem different.",
+              "es": "Tú parecerás diferente.",
+              "pt": "Você parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerás",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will seem different.",
+              "es": "Él parecerá diferente.",
+              "pt": "Ele parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will seem different.",
+              "es": "Ella parecerá diferente.",
+              "pt": "Ela parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will seem different.",
+              "es": "Eso parecerá diferente.",
+              "pt": "Isso parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will seem different.",
+              "es": "Nosotros pareceremos diferentes.",
+              "pt": "Nós pareceremos diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceremos",
+              "pt": "pareceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will seem different.",
+              "es": "Ustedes parecerán diferentes.",
+              "pt": "Vocês parecerão diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will seem different.",
+              "es": "Ellos parecerán diferentes.",
+              "pt": "Eles parecerão diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not seem different.",
+              "es": "Yo no pareceré diferente.",
+              "pt": "Eu não parecerei diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceré",
+              "pt": "parecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not seem different.",
+              "es": "Tú no parecerás diferente.",
+              "pt": "Você não parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerás",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not seem different.",
+              "es": "Él no parecerá diferente.",
+              "pt": "Ele não parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not seem different.",
+              "es": "Ella no parecerá diferente.",
+              "pt": "Ela não parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not seem different.",
+              "es": "Eso no parecerá diferente.",
+              "pt": "Isso não parecerá diferente."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not seem different.",
+              "es": "Nosotros no pareceremos diferentes.",
+              "pt": "Nós não pareceremos diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceremos",
+              "pt": "pareceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not seem different.",
+              "es": "Ustedes no parecerán diferentes.",
+              "pt": "Vocês não parecerão diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not seem different.",
+              "es": "Ellos no parecerán diferentes.",
+              "pt": "Eles não parecerão diferentes."
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I seem different?",
+              "es": "¿Yo pareceré diferente?",
+              "pt": "Eu parecerei diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceré",
+              "pt": "parecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you seem different?",
+              "es": "¿Tú parecerás diferente?",
+              "pt": "Você parecerá diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerás",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he seem different?",
+              "es": "¿Él parecerá diferente?",
+              "pt": "Ele parecerá diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she seem different?",
+              "es": "¿Ella parecerá diferente?",
+              "pt": "Ela parecerá diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it seem different?",
+              "es": "¿Eso parecerá diferente?",
+              "pt": "Isso parecerá diferente?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerá",
+              "pt": "parecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we seem different?",
+              "es": "¿Nosotros pareceremos diferentes?",
+              "pt": "Nós pareceremos diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "pareceremos",
+              "pt": "pareceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you seem different?",
+              "es": "¿Ustedes parecerán diferentes?",
+              "pt": "Vocês parecerão diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they seem different?",
+              "es": "¿Ellos parecerán diferentes?",
+              "pt": "Eles parecerão diferentes?"
+            },
+            "targetWords": {
+              "en": "seem",
+              "es": "parecerán",
+              "pt": "parecerão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

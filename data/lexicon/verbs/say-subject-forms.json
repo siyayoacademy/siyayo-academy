@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "say",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I say hello.",
+              "es": "Yo digo hola.",
+              "pt": "Eu digo olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "digo",
+              "pt": "digo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You say hello.",
+              "es": "Tú dices hola.",
+              "pt": "Você diz olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dices",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He says hello.",
+              "es": "Él dice hola.",
+              "pt": "Ele diz olá."
+            },
+            "targetWords": {
+              "en": "says",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She says hello.",
+              "es": "Ella dice hola.",
+              "pt": "Ela diz olá."
+            },
+            "targetWords": {
+              "en": "says",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It says hello.",
+              "es": "Eso dice hola.",
+              "pt": "Isso diz olá."
+            },
+            "targetWords": {
+              "en": "says",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We say hello.",
+              "es": "Nosotros decimos hola.",
+              "pt": "Nós dizemos olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "decimos",
+              "pt": "dizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You say hello.",
+              "es": "Ustedes dicen hola.",
+              "pt": "Vocês dizem olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They say hello.",
+              "es": "Ellos dicen hola.",
+              "pt": "Eles dizem olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not say hello.",
+              "es": "Yo no digo hola.",
+              "pt": "Eu não digo olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "digo",
+              "pt": "digo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not say hello.",
+              "es": "Tú no dices hola.",
+              "pt": "Você não diz olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dices",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not say hello.",
+              "es": "Él no dice hola.",
+              "pt": "Ele não diz olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not say hello.",
+              "es": "Ella no dice hola.",
+              "pt": "Ela não diz olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not say hello.",
+              "es": "Eso no dice hola.",
+              "pt": "Isso não diz olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not say hello.",
+              "es": "Nosotros no decimos hola.",
+              "pt": "Nós não dizemos olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "decimos",
+              "pt": "dizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not say hello.",
+              "es": "Ustedes no dicen hola.",
+              "pt": "Vocês não dizem olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not say hello.",
+              "es": "Ellos no dicen hola.",
+              "pt": "Eles não dizem olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I say hello?",
+              "es": "¿Yo digo hola?",
+              "pt": "Eu digo olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "digo",
+              "pt": "digo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you say hello?",
+              "es": "¿Tú dices hola?",
+              "pt": "Você diz olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dices",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he say hello?",
+              "es": "¿Él dice hola?",
+              "pt": "Ele diz olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she say hello?",
+              "es": "¿Ella dice hola?",
+              "pt": "Ela diz olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it say hello?",
+              "es": "¿Eso dice hola?",
+              "pt": "Isso diz olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dice",
+              "pt": "diz"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we say hello?",
+              "es": "¿Nosotros decimos hola?",
+              "pt": "Nós dizemos olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "decimos",
+              "pt": "dizemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you say hello?",
+              "es": "¿Ustedes dicen hola?",
+              "pt": "Vocês dizem olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they say hello?",
+              "es": "¿Ellos dicen hola?",
+              "pt": "Eles dizem olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dicen",
+              "pt": "dizem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I said hello.",
+              "es": "Yo dije hola.",
+              "pt": "Eu disse olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dije",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You said hello.",
+              "es": "Tú dijiste hola.",
+              "pt": "Você disse olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijiste",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He said hello.",
+              "es": "Él dijo hola.",
+              "pt": "Ele disse olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She said hello.",
+              "es": "Ella dijo hola.",
+              "pt": "Ela disse olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It said hello.",
+              "es": "Eso dijo hola.",
+              "pt": "Isso disse olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We said hello.",
+              "es": "Nosotros dijimos hola.",
+              "pt": "Nós dissemos olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijimos",
+              "pt": "dissemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You said hello.",
+              "es": "Ustedes dijeron hola.",
+              "pt": "Vocês disseram olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They said hello.",
+              "es": "Ellos dijeron hola.",
+              "pt": "Eles disseram olá."
+            },
+            "targetWords": {
+              "en": "said",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not say hello.",
+              "es": "Yo no dije hola.",
+              "pt": "Eu não disse olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dije",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not say hello.",
+              "es": "Tú no dijiste hola.",
+              "pt": "Você não disse olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijiste",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not say hello.",
+              "es": "Él no dijo hola.",
+              "pt": "Ele não disse olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not say hello.",
+              "es": "Ella no dijo hola.",
+              "pt": "Ela não disse olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not say hello.",
+              "es": "Eso no dijo hola.",
+              "pt": "Isso não disse olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not say hello.",
+              "es": "Nosotros no dijimos hola.",
+              "pt": "Nós não dissemos olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijimos",
+              "pt": "dissemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not say hello.",
+              "es": "Ustedes no dijeron hola.",
+              "pt": "Vocês não disseram olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not say hello.",
+              "es": "Ellos no dijeron hola.",
+              "pt": "Eles não disseram olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I say hello?",
+              "es": "¿Yo dije hola?",
+              "pt": "Eu disse olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dije",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you say hello?",
+              "es": "¿Tú dijiste hola?",
+              "pt": "Você disse olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijiste",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he say hello?",
+              "es": "¿Él dijo hola?",
+              "pt": "Ele disse olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she say hello?",
+              "es": "¿Ella dijo hola?",
+              "pt": "Ela disse olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it say hello?",
+              "es": "¿Eso dijo hola?",
+              "pt": "Isso disse olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijo",
+              "pt": "disse"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we say hello?",
+              "es": "¿Nosotros dijimos hola?",
+              "pt": "Nós dissemos olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijimos",
+              "pt": "dissemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you say hello?",
+              "es": "¿Ustedes dijeron hola?",
+              "pt": "Vocês disseram olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they say hello?",
+              "es": "¿Ellos dijeron hola?",
+              "pt": "Eles disseram olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dijeron",
+              "pt": "disseram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will say hello.",
+              "es": "Yo diré hola.",
+              "pt": "Eu direi olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diré",
+              "pt": "direi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will say hello.",
+              "es": "Tú dirás hola.",
+              "pt": "Você dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirás",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will say hello.",
+              "es": "Él dirá hola.",
+              "pt": "Ele dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will say hello.",
+              "es": "Ella dirá hola.",
+              "pt": "Ela dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will say hello.",
+              "es": "Eso dirá hola.",
+              "pt": "Isso dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will say hello.",
+              "es": "Nosotros diremos hola.",
+              "pt": "Nós diremos olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diremos",
+              "pt": "diremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will say hello.",
+              "es": "Ustedes dirán hola.",
+              "pt": "Vocês dirão olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will say hello.",
+              "es": "Ellos dirán hola.",
+              "pt": "Eles dirão olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not say hello.",
+              "es": "Yo no diré hola.",
+              "pt": "Eu não direi olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diré",
+              "pt": "direi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not say hello.",
+              "es": "Tú no dirás hola.",
+              "pt": "Você não dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirás",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not say hello.",
+              "es": "Él no dirá hola.",
+              "pt": "Ele não dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not say hello.",
+              "es": "Ella no dirá hola.",
+              "pt": "Ela não dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not say hello.",
+              "es": "Eso no dirá hola.",
+              "pt": "Isso não dirá olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not say hello.",
+              "es": "Nosotros no diremos hola.",
+              "pt": "Nós não diremos olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diremos",
+              "pt": "diremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not say hello.",
+              "es": "Ustedes no dirán hola.",
+              "pt": "Vocês não dirão olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not say hello.",
+              "es": "Ellos no dirán hola.",
+              "pt": "Eles não dirão olá."
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I say hello?",
+              "es": "¿Yo diré hola?",
+              "pt": "Eu direi olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diré",
+              "pt": "direi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you say hello?",
+              "es": "¿Tú dirás hola?",
+              "pt": "Você dirá olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirás",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he say hello?",
+              "es": "¿Él dirá hola?",
+              "pt": "Ele dirá olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she say hello?",
+              "es": "¿Ella dirá hola?",
+              "pt": "Ela dirá olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it say hello?",
+              "es": "¿Eso dirá hola?",
+              "pt": "Isso dirá olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirá",
+              "pt": "dirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we say hello?",
+              "es": "¿Nosotros diremos hola?",
+              "pt": "Nós diremos olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "diremos",
+              "pt": "diremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you say hello?",
+              "es": "¿Ustedes dirán hola?",
+              "pt": "Vocês dirão olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they say hello?",
+              "es": "¿Ellos dirán hola?",
+              "pt": "Eles dirão olá?"
+            },
+            "targetWords": {
+              "en": "say",
+              "es": "dirán",
+              "pt": "dirão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

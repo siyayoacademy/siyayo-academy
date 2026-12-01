@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "believe",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I believe in this idea.",
+              "es": "Yo creo en esta idea.",
+              "pt": "Eu acredito nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creo",
+              "pt": "acredito"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You believe in this idea.",
+              "es": "Tú crees en esta idea.",
+              "pt": "Você acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "crees",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He believes in this idea.",
+              "es": "Él cree en esta idea.",
+              "pt": "Ele acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believes",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She believes in this idea.",
+              "es": "Ella cree en esta idea.",
+              "pt": "Ela acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believes",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It believes in this idea.",
+              "es": "Eso cree en esta idea.",
+              "pt": "Isso acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believes",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We believe in this idea.",
+              "es": "Nosotros creemos en esta idea.",
+              "pt": "Nós acreditamos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creemos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You believe in this idea.",
+              "es": "Ustedes creen en esta idea.",
+              "pt": "Vocês acreditam nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They believe in this idea.",
+              "es": "Ellos creen en esta idea.",
+              "pt": "Eles acreditam nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not believe in this idea.",
+              "es": "Yo no creo en esta idea.",
+              "pt": "Eu não acredito nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creo",
+              "pt": "acredito"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not believe in this idea.",
+              "es": "Tú no crees en esta idea.",
+              "pt": "Você não acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "crees",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not believe in this idea.",
+              "es": "Él no cree en esta idea.",
+              "pt": "Ele não acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not believe in this idea.",
+              "es": "Ella no cree en esta idea.",
+              "pt": "Ela não acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not believe in this idea.",
+              "es": "Eso no cree en esta idea.",
+              "pt": "Isso não acredita nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not believe in this idea.",
+              "es": "Nosotros no creemos en esta idea.",
+              "pt": "Nós não acreditamos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creemos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not believe in this idea.",
+              "es": "Ustedes no creen en esta idea.",
+              "pt": "Vocês não acreditam nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not believe in this idea.",
+              "es": "Ellos no creen en esta idea.",
+              "pt": "Eles não acreditam nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I believe in this idea?",
+              "es": "¿Yo creo en esta idea?",
+              "pt": "Eu acredito nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creo",
+              "pt": "acredito"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you believe in this idea?",
+              "es": "¿Tú crees en esta idea?",
+              "pt": "Você acredita nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "crees",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he believe in this idea?",
+              "es": "¿Él cree en esta idea?",
+              "pt": "Ele acredita nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she believe in this idea?",
+              "es": "¿Ella cree en esta idea?",
+              "pt": "Ela acredita nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it believe in this idea?",
+              "es": "¿Eso cree en esta idea?",
+              "pt": "Isso acredita nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "cree",
+              "pt": "acredita"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we believe in this idea?",
+              "es": "¿Nosotros creemos en esta idea?",
+              "pt": "Nós acreditamos nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creemos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you believe in this idea?",
+              "es": "¿Ustedes creen en esta idea?",
+              "pt": "Vocês acreditam nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they believe in this idea?",
+              "es": "¿Ellos creen en esta idea?",
+              "pt": "Eles acreditam nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creen",
+              "pt": "acreditam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I believed in this idea.",
+              "es": "Yo creí en esta idea.",
+              "pt": "Eu acreditei nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creí",
+              "pt": "acreditei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You believed in this idea.",
+              "es": "Tú creíste en esta idea.",
+              "pt": "Você acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creíste",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He believed in this idea.",
+              "es": "Él creyó en esta idea.",
+              "pt": "Ele acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She believed in this idea.",
+              "es": "Ella creyó en esta idea.",
+              "pt": "Ela acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It believed in this idea.",
+              "es": "Eso creyó en esta idea.",
+              "pt": "Isso acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We believed in this idea.",
+              "es": "Nosotros creímos en esta idea.",
+              "pt": "Nós acreditamos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creímos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You believed in this idea.",
+              "es": "Ustedes creyeron en esta idea.",
+              "pt": "Vocês acreditaram nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They believed in this idea.",
+              "es": "Ellos creyeron en esta idea.",
+              "pt": "Eles acreditaram nesta ideia."
+            },
+            "targetWords": {
+              "en": "believed",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not believe in this idea.",
+              "es": "Yo no creí en esta idea.",
+              "pt": "Eu não acreditei nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creí",
+              "pt": "acreditei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not believe in this idea.",
+              "es": "Tú no creíste en esta idea.",
+              "pt": "Você não acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creíste",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not believe in this idea.",
+              "es": "Él no creyó en esta idea.",
+              "pt": "Ele não acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not believe in this idea.",
+              "es": "Ella no creyó en esta idea.",
+              "pt": "Ela não acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not believe in this idea.",
+              "es": "Eso no creyó en esta idea.",
+              "pt": "Isso não acreditou nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not believe in this idea.",
+              "es": "Nosotros no creímos en esta idea.",
+              "pt": "Nós não acreditamos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creímos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not believe in this idea.",
+              "es": "Ustedes no creyeron en esta idea.",
+              "pt": "Vocês não acreditaram nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not believe in this idea.",
+              "es": "Ellos no creyeron en esta idea.",
+              "pt": "Eles não acreditaram nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I believe in this idea?",
+              "es": "¿Yo creí en esta idea?",
+              "pt": "Eu acreditei nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creí",
+              "pt": "acreditei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you believe in this idea?",
+              "es": "¿Tú creíste en esta idea?",
+              "pt": "Você acreditou nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creíste",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he believe in this idea?",
+              "es": "¿Él creyó en esta idea?",
+              "pt": "Ele acreditou nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she believe in this idea?",
+              "es": "¿Ella creyó en esta idea?",
+              "pt": "Ela acreditou nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it believe in this idea?",
+              "es": "¿Eso creyó en esta idea?",
+              "pt": "Isso acreditou nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyó",
+              "pt": "acreditou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we believe in this idea?",
+              "es": "¿Nosotros creímos en esta idea?",
+              "pt": "Nós acreditamos nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creímos",
+              "pt": "acreditamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you believe in this idea?",
+              "es": "¿Ustedes creyeron en esta idea?",
+              "pt": "Vocês acreditaram nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they believe in this idea?",
+              "es": "¿Ellos creyeron en esta idea?",
+              "pt": "Eles acreditaram nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creyeron",
+              "pt": "acreditaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will believe in this idea.",
+              "es": "Yo creeré en esta idea.",
+              "pt": "Eu acreditarei nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeré",
+              "pt": "acreditarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will believe in this idea.",
+              "es": "Tú creerás en esta idea.",
+              "pt": "Você acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerás",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will believe in this idea.",
+              "es": "Él creerá en esta idea.",
+              "pt": "Ele acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will believe in this idea.",
+              "es": "Ella creerá en esta idea.",
+              "pt": "Ela acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will believe in this idea.",
+              "es": "Eso creerá en esta idea.",
+              "pt": "Isso acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will believe in this idea.",
+              "es": "Nosotros creeremos en esta idea.",
+              "pt": "Nós acreditaremos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeremos",
+              "pt": "acreditaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will believe in this idea.",
+              "es": "Ustedes creerán en esta idea.",
+              "pt": "Vocês acreditarão nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will believe in this idea.",
+              "es": "Ellos creerán en esta idea.",
+              "pt": "Eles acreditarão nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not believe in this idea.",
+              "es": "Yo no creeré en esta idea.",
+              "pt": "Eu não acreditarei nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeré",
+              "pt": "acreditarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not believe in this idea.",
+              "es": "Tú no creerás en esta idea.",
+              "pt": "Você não acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerás",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not believe in this idea.",
+              "es": "Él no creerá en esta idea.",
+              "pt": "Ele não acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not believe in this idea.",
+              "es": "Ella no creerá en esta idea.",
+              "pt": "Ela não acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not believe in this idea.",
+              "es": "Eso no creerá en esta idea.",
+              "pt": "Isso não acreditará nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not believe in this idea.",
+              "es": "Nosotros no creeremos en esta idea.",
+              "pt": "Nós não acreditaremos nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeremos",
+              "pt": "acreditaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not believe in this idea.",
+              "es": "Ustedes no creerán en esta idea.",
+              "pt": "Vocês não acreditarão nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not believe in this idea.",
+              "es": "Ellos no creerán en esta idea.",
+              "pt": "Eles não acreditarão nesta ideia."
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I believe in this idea?",
+              "es": "¿Yo creeré en esta idea?",
+              "pt": "Eu acreditarei nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeré",
+              "pt": "acreditarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you believe in this idea?",
+              "es": "¿Tú creerás en esta idea?",
+              "pt": "Você acreditará nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerás",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he believe in this idea?",
+              "es": "¿Él creerá en esta idea?",
+              "pt": "Ele acreditará nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she believe in this idea?",
+              "es": "¿Ella creerá en esta idea?",
+              "pt": "Ela acreditará nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it believe in this idea?",
+              "es": "¿Eso creerá en esta idea?",
+              "pt": "Isso acreditará nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerá",
+              "pt": "acreditará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we believe in this idea?",
+              "es": "¿Nosotros creeremos en esta idea?",
+              "pt": "Nós acreditaremos nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creeremos",
+              "pt": "acreditaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you believe in this idea?",
+              "es": "¿Ustedes creerán en esta idea?",
+              "pt": "Vocês acreditarão nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they believe in this idea?",
+              "es": "¿Ellos creerán en esta idea?",
+              "pt": "Eles acreditarão nesta ideia?"
+            },
+            "targetWords": {
+              "en": "believe",
+              "es": "creerán",
+              "pt": "acreditarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

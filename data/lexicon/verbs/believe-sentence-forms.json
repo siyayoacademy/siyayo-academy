@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "believe",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I believe in this idea.",
+            "es": "Yo creo en esta idea.",
+            "pt": "Eu acredito nesta ideia."
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creo",
+            "pt": "acredito"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not believe in this idea.",
+            "es": "Yo no creo en esta idea.",
+            "pt": "Eu não acredito nesta ideia."
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creo",
+            "pt": "acredito"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I believe in this idea?",
+            "es": "¿Yo creo en esta idea?",
+            "pt": "Eu acredito nesta ideia?"
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creo",
+            "pt": "acredito"
+          }
+        }
+      }
+    },
+    {
+      "verb": "believe",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I believed in this idea.",
+            "es": "Yo creí en esta idea.",
+            "pt": "Eu acreditei nesta ideia."
+          },
+          "targetWords": {
+            "en": "believed",
+            "es": "creí",
+            "pt": "acreditei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not believe in this idea.",
+            "es": "Yo no creí en esta idea.",
+            "pt": "Eu não acreditei nesta ideia."
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creí",
+            "pt": "acreditei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I believe in this idea?",
+            "es": "¿Yo creí en esta idea?",
+            "pt": "Eu acreditei nesta ideia?"
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creí",
+            "pt": "acreditei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "believe",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will believe in this idea.",
+            "es": "Yo creeré en esta idea.",
+            "pt": "Eu acreditarei nesta ideia."
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creeré",
+            "pt": "acreditarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not believe in this idea.",
+            "es": "Yo no creeré en esta idea.",
+            "pt": "Eu não acreditarei nesta ideia."
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creeré",
+            "pt": "acreditarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I believe in this idea?",
+            "es": "¿Yo creeré en esta idea?",
+            "pt": "Eu acreditarei nesta ideia?"
+          },
+          "targetWords": {
+            "en": "believe",
+            "es": "creeré",
+            "pt": "acreditarei"
+          }
+        }
+      }
+    }
+  ]
+}

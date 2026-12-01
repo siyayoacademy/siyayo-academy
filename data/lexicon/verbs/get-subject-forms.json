@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "get",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I get a message.",
+              "es": "Yo recibo un mensaje.",
+              "pt": "Eu recebo uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibo",
+              "pt": "recebo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You get a message.",
+              "es": "Tú recibes un mensaje.",
+              "pt": "Você recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibes",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He gets a message.",
+              "es": "Él recibe un mensaje.",
+              "pt": "Ele recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "gets",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She gets a message.",
+              "es": "Ella recibe un mensaje.",
+              "pt": "Ela recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "gets",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It gets a message.",
+              "es": "Eso recibe un mensaje.",
+              "pt": "Isso recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "gets",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We get a message.",
+              "es": "Nosotros recibimos un mensaje.",
+              "pt": "Nós recebemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You get a message.",
+              "es": "Ustedes reciben un mensaje.",
+              "pt": "Vocês recebem uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They get a message.",
+              "es": "Ellos reciben un mensaje.",
+              "pt": "Eles recebem uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not get a message.",
+              "es": "Yo no recibo un mensaje.",
+              "pt": "Eu não recebo uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibo",
+              "pt": "recebo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not get a message.",
+              "es": "Tú no recibes un mensaje.",
+              "pt": "Você não recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibes",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not get a message.",
+              "es": "Él no recibe un mensaje.",
+              "pt": "Ele não recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not get a message.",
+              "es": "Ella no recibe un mensaje.",
+              "pt": "Ela não recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not get a message.",
+              "es": "Eso no recibe un mensaje.",
+              "pt": "Isso não recebe uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not get a message.",
+              "es": "Nosotros no recibimos un mensaje.",
+              "pt": "Nós não recebemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not get a message.",
+              "es": "Ustedes no reciben un mensaje.",
+              "pt": "Vocês não recebem uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not get a message.",
+              "es": "Ellos no reciben un mensaje.",
+              "pt": "Eles não recebem uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I get a message?",
+              "es": "¿Yo recibo un mensaje?",
+              "pt": "Eu recebo uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibo",
+              "pt": "recebo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you get a message?",
+              "es": "¿Tú recibes un mensaje?",
+              "pt": "Você recebe uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibes",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he get a message?",
+              "es": "¿Él recibe un mensaje?",
+              "pt": "Ele recebe uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she get a message?",
+              "es": "¿Ella recibe un mensaje?",
+              "pt": "Ela recebe uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it get a message?",
+              "es": "¿Eso recibe un mensaje?",
+              "pt": "Isso recebe uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibe",
+              "pt": "recebe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we get a message?",
+              "es": "¿Nosotros recibimos un mensaje?",
+              "pt": "Nós recebemos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you get a message?",
+              "es": "¿Ustedes reciben un mensaje?",
+              "pt": "Vocês recebem uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they get a message?",
+              "es": "¿Ellos reciben un mensaje?",
+              "pt": "Eles recebem uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "reciben",
+              "pt": "recebem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I got a message.",
+              "es": "Yo recibí un mensaje.",
+              "pt": "Eu recebi uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibí",
+              "pt": "recebi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You got a message.",
+              "es": "Tú recibiste un mensaje.",
+              "pt": "Você recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibiste",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He got a message.",
+              "es": "Él recibió un mensaje.",
+              "pt": "Ele recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She got a message.",
+              "es": "Ella recibió un mensaje.",
+              "pt": "Ela recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It got a message.",
+              "es": "Eso recibió un mensaje.",
+              "pt": "Isso recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We got a message.",
+              "es": "Nosotros recibimos un mensaje.",
+              "pt": "Nós recebemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You got a message.",
+              "es": "Ustedes recibieron un mensaje.",
+              "pt": "Vocês receberam uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They got a message.",
+              "es": "Ellos recibieron un mensaje.",
+              "pt": "Eles receberam uma mensagem."
+            },
+            "targetWords": {
+              "en": "got",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not get a message.",
+              "es": "Yo no recibí un mensaje.",
+              "pt": "Eu não recebi uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibí",
+              "pt": "recebi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not get a message.",
+              "es": "Tú no recibiste un mensaje.",
+              "pt": "Você não recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiste",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not get a message.",
+              "es": "Él no recibió un mensaje.",
+              "pt": "Ele não recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not get a message.",
+              "es": "Ella no recibió un mensaje.",
+              "pt": "Ela não recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not get a message.",
+              "es": "Eso no recibió un mensaje.",
+              "pt": "Isso não recebeu uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not get a message.",
+              "es": "Nosotros no recibimos un mensaje.",
+              "pt": "Nós não recebemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not get a message.",
+              "es": "Ustedes no recibieron un mensaje.",
+              "pt": "Vocês não receberam uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not get a message.",
+              "es": "Ellos no recibieron un mensaje.",
+              "pt": "Eles não receberam uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I get a message?",
+              "es": "¿Yo recibí un mensaje?",
+              "pt": "Eu recebi uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibí",
+              "pt": "recebi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you get a message?",
+              "es": "¿Tú recibiste un mensaje?",
+              "pt": "Você recebeu uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiste",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he get a message?",
+              "es": "¿Él recibió un mensaje?",
+              "pt": "Ele recebeu uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she get a message?",
+              "es": "¿Ella recibió un mensaje?",
+              "pt": "Ela recebeu uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it get a message?",
+              "es": "¿Eso recibió un mensaje?",
+              "pt": "Isso recebeu uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibió",
+              "pt": "recebeu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we get a message?",
+              "es": "¿Nosotros recibimos un mensaje?",
+              "pt": "Nós recebemos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibimos",
+              "pt": "recebemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you get a message?",
+              "es": "¿Ustedes recibieron un mensaje?",
+              "pt": "Vocês receberam uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they get a message?",
+              "es": "¿Ellos recibieron un mensaje?",
+              "pt": "Eles receberam uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibieron",
+              "pt": "receberam"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will get a message.",
+              "es": "Yo recibiré un mensaje.",
+              "pt": "Eu receberei uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiré",
+              "pt": "receberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will get a message.",
+              "es": "Tú recibirás un mensaje.",
+              "pt": "Você receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirás",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will get a message.",
+              "es": "Él recibirá un mensaje.",
+              "pt": "Ele receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will get a message.",
+              "es": "Ella recibirá un mensaje.",
+              "pt": "Ela receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will get a message.",
+              "es": "Eso recibirá un mensaje.",
+              "pt": "Isso receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will get a message.",
+              "es": "Nosotros recibiremos un mensaje.",
+              "pt": "Nós receberemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiremos",
+              "pt": "receberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will get a message.",
+              "es": "Ustedes recibirán un mensaje.",
+              "pt": "Vocês receberão uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will get a message.",
+              "es": "Ellos recibirán un mensaje.",
+              "pt": "Eles receberão uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not get a message.",
+              "es": "Yo no recibiré un mensaje.",
+              "pt": "Eu não receberei uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiré",
+              "pt": "receberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not get a message.",
+              "es": "Tú no recibirás un mensaje.",
+              "pt": "Você não receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirás",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not get a message.",
+              "es": "Él no recibirá un mensaje.",
+              "pt": "Ele não receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not get a message.",
+              "es": "Ella no recibirá un mensaje.",
+              "pt": "Ela não receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not get a message.",
+              "es": "Eso no recibirá un mensaje.",
+              "pt": "Isso não receberá uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not get a message.",
+              "es": "Nosotros no recibiremos un mensaje.",
+              "pt": "Nós não receberemos uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiremos",
+              "pt": "receberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not get a message.",
+              "es": "Ustedes no recibirán un mensaje.",
+              "pt": "Vocês não receberão uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not get a message.",
+              "es": "Ellos no recibirán un mensaje.",
+              "pt": "Eles não receberão uma mensagem."
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I get a message?",
+              "es": "¿Yo recibiré un mensaje?",
+              "pt": "Eu receberei uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiré",
+              "pt": "receberei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you get a message?",
+              "es": "¿Tú recibirás un mensaje?",
+              "pt": "Você receberá uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirás",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he get a message?",
+              "es": "¿Él recibirá un mensaje?",
+              "pt": "Ele receberá uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she get a message?",
+              "es": "¿Ella recibirá un mensaje?",
+              "pt": "Ela receberá uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it get a message?",
+              "es": "¿Eso recibirá un mensaje?",
+              "pt": "Isso receberá uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirá",
+              "pt": "receberá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we get a message?",
+              "es": "¿Nosotros recibiremos un mensaje?",
+              "pt": "Nós receberemos uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibiremos",
+              "pt": "receberemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you get a message?",
+              "es": "¿Ustedes recibirán un mensaje?",
+              "pt": "Vocês receberão uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they get a message?",
+              "es": "¿Ellos recibirán un mensaje?",
+              "pt": "Eles receberão uma mensagem?"
+            },
+            "targetWords": {
+              "en": "get",
+              "es": "recibirán",
+              "pt": "receberão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

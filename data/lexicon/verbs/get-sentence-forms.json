@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "get",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I get a message.",
+            "es": "Yo recibo un mensaje.",
+            "pt": "Eu recebo uma mensagem."
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibo",
+            "pt": "recebo"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not get a message.",
+            "es": "Yo no recibo un mensaje.",
+            "pt": "Eu não recebo uma mensagem."
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibo",
+            "pt": "recebo"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I get a message?",
+            "es": "¿Yo recibo un mensaje?",
+            "pt": "Eu recebo uma mensagem?"
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibo",
+            "pt": "recebo"
+          }
+        }
+      }
+    },
+    {
+      "verb": "get",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I got a message.",
+            "es": "Yo recibí un mensaje.",
+            "pt": "Eu recebi uma mensagem."
+          },
+          "targetWords": {
+            "en": "got",
+            "es": "recibí",
+            "pt": "recebi"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not get a message.",
+            "es": "Yo no recibí un mensaje.",
+            "pt": "Eu não recebi uma mensagem."
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibí",
+            "pt": "recebi"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I get a message?",
+            "es": "¿Yo recibí un mensaje?",
+            "pt": "Eu recebi uma mensagem?"
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibí",
+            "pt": "recebi"
+          }
+        }
+      }
+    },
+    {
+      "verb": "get",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will get a message.",
+            "es": "Yo recibiré un mensaje.",
+            "pt": "Eu receberei uma mensagem."
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibiré",
+            "pt": "receberei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not get a message.",
+            "es": "Yo no recibiré un mensaje.",
+            "pt": "Eu não receberei uma mensagem."
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibiré",
+            "pt": "receberei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I get a message?",
+            "es": "¿Yo recibiré un mensaje?",
+            "pt": "Eu receberei uma mensagem?"
+          },
+          "targetWords": {
+            "en": "get",
+            "es": "recibiré",
+            "pt": "receberei"
+          }
+        }
+      }
+    }
+  ]
+}

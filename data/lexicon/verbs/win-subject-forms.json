@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "win",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I win the game.",
+              "es": "Yo gano el juego.",
+              "pt": "Eu ganho o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gano",
+              "pt": "ganho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You win the game.",
+              "es": "Tú ganas el juego.",
+              "pt": "Você ganha o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganas",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He wins the game.",
+              "es": "Él gana el juego.",
+              "pt": "Ele ganha o jogo."
+            },
+            "targetWords": {
+              "en": "wins",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She wins the game.",
+              "es": "Ella gana el juego.",
+              "pt": "Ela ganha o jogo."
+            },
+            "targetWords": {
+              "en": "wins",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It wins the game.",
+              "es": "Eso gana el juego.",
+              "pt": "Isso ganha o jogo."
+            },
+            "targetWords": {
+              "en": "wins",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We win the game.",
+              "es": "Nosotros ganamos el juego.",
+              "pt": "Nós ganhamos o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You win the game.",
+              "es": "Ustedes ganan el juego.",
+              "pt": "Vocês ganham o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They win the game.",
+              "es": "Ellos ganan el juego.",
+              "pt": "Eles ganham o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not win the game.",
+              "es": "Yo no gano el juego.",
+              "pt": "Eu não ganho o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gano",
+              "pt": "ganho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not win the game.",
+              "es": "Tú no ganas el juego.",
+              "pt": "Você não ganha o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganas",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not win the game.",
+              "es": "Él no gana el juego.",
+              "pt": "Ele não ganha o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not win the game.",
+              "es": "Ella no gana el juego.",
+              "pt": "Ela não ganha o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not win the game.",
+              "es": "Eso no gana el juego.",
+              "pt": "Isso não ganha o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not win the game.",
+              "es": "Nosotros no ganamos el juego.",
+              "pt": "Nós não ganhamos o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not win the game.",
+              "es": "Ustedes no ganan el juego.",
+              "pt": "Vocês não ganham o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not win the game.",
+              "es": "Ellos no ganan el juego.",
+              "pt": "Eles não ganham o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I win the game?",
+              "es": "¿Yo gano el juego?",
+              "pt": "Eu ganho o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gano",
+              "pt": "ganho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you win the game?",
+              "es": "¿Tú ganas el juego?",
+              "pt": "Você ganha o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganas",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he win the game?",
+              "es": "¿Él gana el juego?",
+              "pt": "Ele ganha o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she win the game?",
+              "es": "¿Ella gana el juego?",
+              "pt": "Ela ganha o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it win the game?",
+              "es": "¿Eso gana el juego?",
+              "pt": "Isso ganha o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gana",
+              "pt": "ganha"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we win the game?",
+              "es": "¿Nosotros ganamos el juego?",
+              "pt": "Nós ganhamos o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you win the game?",
+              "es": "¿Ustedes ganan el juego?",
+              "pt": "Vocês ganham o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they win the game?",
+              "es": "¿Ellos ganan el juego?",
+              "pt": "Eles ganham o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganan",
+              "pt": "ganham"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I won the game.",
+              "es": "Yo gané el juego.",
+              "pt": "Eu ganhei o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "gané",
+              "pt": "ganhei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You won the game.",
+              "es": "Tú ganaste el juego.",
+              "pt": "Você ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganaste",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He won the game.",
+              "es": "Él ganó el juego.",
+              "pt": "Ele ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She won the game.",
+              "es": "Ella ganó el juego.",
+              "pt": "Ela ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It won the game.",
+              "es": "Eso ganó el juego.",
+              "pt": "Isso ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We won the game.",
+              "es": "Nosotros ganamos el juego.",
+              "pt": "Nós ganhamos o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You won the game.",
+              "es": "Ustedes ganaron el juego.",
+              "pt": "Vocês ganharam o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They won the game.",
+              "es": "Ellos ganaron el juego.",
+              "pt": "Eles ganharam o jogo."
+            },
+            "targetWords": {
+              "en": "won",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not win the game.",
+              "es": "Yo no gané el juego.",
+              "pt": "Eu não ganhei o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gané",
+              "pt": "ganhei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not win the game.",
+              "es": "Tú no ganaste el juego.",
+              "pt": "Você não ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaste",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not win the game.",
+              "es": "Él no ganó el juego.",
+              "pt": "Ele não ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not win the game.",
+              "es": "Ella no ganó el juego.",
+              "pt": "Ela não ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not win the game.",
+              "es": "Eso no ganó el juego.",
+              "pt": "Isso não ganhou o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not win the game.",
+              "es": "Nosotros no ganamos el juego.",
+              "pt": "Nós não ganhamos o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not win the game.",
+              "es": "Ustedes no ganaron el juego.",
+              "pt": "Vocês não ganharam o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not win the game.",
+              "es": "Ellos no ganaron el juego.",
+              "pt": "Eles não ganharam o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I win the game?",
+              "es": "¿Yo gané el juego?",
+              "pt": "Eu ganhei o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "gané",
+              "pt": "ganhei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you win the game?",
+              "es": "¿Tú ganaste el juego?",
+              "pt": "Você ganhou o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaste",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he win the game?",
+              "es": "¿Él ganó el juego?",
+              "pt": "Ele ganhou o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she win the game?",
+              "es": "¿Ella ganó el juego?",
+              "pt": "Ela ganhou o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it win the game?",
+              "es": "¿Eso ganó el juego?",
+              "pt": "Isso ganhou o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganó",
+              "pt": "ganhou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we win the game?",
+              "es": "¿Nosotros ganamos el juego?",
+              "pt": "Nós ganhamos o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganamos",
+              "pt": "ganhamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you win the game?",
+              "es": "¿Ustedes ganaron el juego?",
+              "pt": "Vocês ganharam o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they win the game?",
+              "es": "¿Ellos ganaron el juego?",
+              "pt": "Eles ganharam o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaron",
+              "pt": "ganharam"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will win the game.",
+              "es": "Yo ganaré el juego.",
+              "pt": "Eu ganharei o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaré",
+              "pt": "ganharei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will win the game.",
+              "es": "Tú ganarás el juego.",
+              "pt": "Você ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarás",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will win the game.",
+              "es": "Él ganará el juego.",
+              "pt": "Ele ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will win the game.",
+              "es": "Ella ganará el juego.",
+              "pt": "Ela ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will win the game.",
+              "es": "Eso ganará el juego.",
+              "pt": "Isso ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will win the game.",
+              "es": "Nosotros ganaremos el juego.",
+              "pt": "Nós ganharemos o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaremos",
+              "pt": "ganharemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will win the game.",
+              "es": "Ustedes ganarán el juego.",
+              "pt": "Vocês ganharão o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will win the game.",
+              "es": "Ellos ganarán el juego.",
+              "pt": "Eles ganharão o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not win the game.",
+              "es": "Yo no ganaré el juego.",
+              "pt": "Eu não ganharei o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaré",
+              "pt": "ganharei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not win the game.",
+              "es": "Tú no ganarás el juego.",
+              "pt": "Você não ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarás",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not win the game.",
+              "es": "Él no ganará el juego.",
+              "pt": "Ele não ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not win the game.",
+              "es": "Ella no ganará el juego.",
+              "pt": "Ela não ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not win the game.",
+              "es": "Eso no ganará el juego.",
+              "pt": "Isso não ganhará o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not win the game.",
+              "es": "Nosotros no ganaremos el juego.",
+              "pt": "Nós não ganharemos o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaremos",
+              "pt": "ganharemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not win the game.",
+              "es": "Ustedes no ganarán el juego.",
+              "pt": "Vocês não ganharão o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not win the game.",
+              "es": "Ellos no ganarán el juego.",
+              "pt": "Eles não ganharão o jogo."
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I win the game?",
+              "es": "¿Yo ganaré el juego?",
+              "pt": "Eu ganharei o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaré",
+              "pt": "ganharei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you win the game?",
+              "es": "¿Tú ganarás el juego?",
+              "pt": "Você ganhará o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarás",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he win the game?",
+              "es": "¿Él ganará el juego?",
+              "pt": "Ele ganhará o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she win the game?",
+              "es": "¿Ella ganará el juego?",
+              "pt": "Ela ganhará o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it win the game?",
+              "es": "¿Eso ganará el juego?",
+              "pt": "Isso ganhará o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganará",
+              "pt": "ganhará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we win the game?",
+              "es": "¿Nosotros ganaremos el juego?",
+              "pt": "Nós ganharemos o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganaremos",
+              "pt": "ganharemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you win the game?",
+              "es": "¿Ustedes ganarán el juego?",
+              "pt": "Vocês ganharão o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they win the game?",
+              "es": "¿Ellos ganarán el juego?",
+              "pt": "Eles ganharão o jogo?"
+            },
+            "targetWords": {
+              "en": "win",
+              "es": "ganarán",
+              "pt": "ganharão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

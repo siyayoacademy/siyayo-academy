@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "pay",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I pay the bill.",
+            "es": "Yo pago la cuenta.",
+            "pt": "Eu pago a conta."
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pago",
+            "pt": "pago"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not pay the bill.",
+            "es": "Yo no pago la cuenta.",
+            "pt": "Eu não pago a conta."
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pago",
+            "pt": "pago"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I pay the bill?",
+            "es": "¿Yo pago la cuenta?",
+            "pt": "Eu pago a conta?"
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pago",
+            "pt": "pago"
+          }
+        }
+      }
+    },
+    {
+      "verb": "pay",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I paid the bill.",
+            "es": "Yo pagué la cuenta.",
+            "pt": "Eu paguei a conta."
+          },
+          "targetWords": {
+            "en": "paid",
+            "es": "pagué",
+            "pt": "paguei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not pay the bill.",
+            "es": "Yo no pagué la cuenta.",
+            "pt": "Eu não paguei a conta."
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pagué",
+            "pt": "paguei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I pay the bill?",
+            "es": "¿Yo pagué la cuenta?",
+            "pt": "Eu paguei a conta?"
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pagué",
+            "pt": "paguei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "pay",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will pay the bill.",
+            "es": "Yo pagaré la cuenta.",
+            "pt": "Eu pagarei a conta."
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pagaré",
+            "pt": "pagarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not pay the bill.",
+            "es": "Yo no pagaré la cuenta.",
+            "pt": "Eu não pagarei a conta."
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pagaré",
+            "pt": "pagarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I pay the bill?",
+            "es": "¿Yo pagaré la cuenta?",
+            "pt": "Eu pagarei a conta?"
+          },
+          "targetWords": {
+            "en": "pay",
+            "es": "pagaré",
+            "pt": "pagarei"
+          }
+        }
+      }
+    }
+  ]
+}

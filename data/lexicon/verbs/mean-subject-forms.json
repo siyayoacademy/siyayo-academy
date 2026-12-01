@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "mean",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I mean a lot to the team.",
+              "es": "Yo significo mucho para el equipo.",
+              "pt": "Eu significo muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significo",
+              "pt": "significo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You mean a lot to the team.",
+              "es": "Tú significas mucho para el equipo.",
+              "pt": "Você significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significas",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He means a lot to the team.",
+              "es": "Él significa mucho para el equipo.",
+              "pt": "Ele significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "means",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She means a lot to the team.",
+              "es": "Ella significa mucho para el equipo.",
+              "pt": "Ela significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "means",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It means a lot to the team.",
+              "es": "Eso significa mucho para el equipo.",
+              "pt": "Isso significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "means",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We mean a lot to the team.",
+              "es": "Nosotros significamos mucho para el equipo.",
+              "pt": "Nós significamos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You mean a lot to the team.",
+              "es": "Ustedes significan mucho para el equipo.",
+              "pt": "Vocês significam muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They mean a lot to the team.",
+              "es": "Ellos significan mucho para el equipo.",
+              "pt": "Eles significam muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not mean a lot to the team.",
+              "es": "Yo no significo mucho para el equipo.",
+              "pt": "Eu não significo muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significo",
+              "pt": "significo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not mean a lot to the team.",
+              "es": "Tú no significas mucho para el equipo.",
+              "pt": "Você não significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significas",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not mean a lot to the team.",
+              "es": "Él no significa mucho para el equipo.",
+              "pt": "Ele não significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not mean a lot to the team.",
+              "es": "Ella no significa mucho para el equipo.",
+              "pt": "Ela não significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not mean a lot to the team.",
+              "es": "Eso no significa mucho para el equipo.",
+              "pt": "Isso não significa muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not mean a lot to the team.",
+              "es": "Nosotros no significamos mucho para el equipo.",
+              "pt": "Nós não significamos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not mean a lot to the team.",
+              "es": "Ustedes no significan mucho para el equipo.",
+              "pt": "Vocês não significam muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not mean a lot to the team.",
+              "es": "Ellos no significan mucho para el equipo.",
+              "pt": "Eles não significam muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I mean a lot to the team?",
+              "es": "¿Yo significo mucho para el equipo?",
+              "pt": "Eu significo muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significo",
+              "pt": "significo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you mean a lot to the team?",
+              "es": "¿Tú significas mucho para el equipo?",
+              "pt": "Você significa muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significas",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he mean a lot to the team?",
+              "es": "¿Él significa mucho para el equipo?",
+              "pt": "Ele significa muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she mean a lot to the team?",
+              "es": "¿Ella significa mucho para el equipo?",
+              "pt": "Ela significa muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it mean a lot to the team?",
+              "es": "¿Eso significa mucho para el equipo?",
+              "pt": "Isso significa muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significa",
+              "pt": "significa"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we mean a lot to the team?",
+              "es": "¿Nosotros significamos mucho para el equipo?",
+              "pt": "Nós significamos muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you mean a lot to the team?",
+              "es": "¿Ustedes significan mucho para el equipo?",
+              "pt": "Vocês significam muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they mean a lot to the team?",
+              "es": "¿Ellos significan mucho para el equipo?",
+              "pt": "Eles significam muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significan",
+              "pt": "significam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I meant a lot to the team.",
+              "es": "Yo signifiqué mucho para el equipo.",
+              "pt": "Eu signifiquei muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "signifiqué",
+              "pt": "signifiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You meant a lot to the team.",
+              "es": "Tú significaste mucho para el equipo.",
+              "pt": "Você significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significaste",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He meant a lot to the team.",
+              "es": "Él significó mucho para el equipo.",
+              "pt": "Ele significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She meant a lot to the team.",
+              "es": "Ella significó mucho para el equipo.",
+              "pt": "Ela significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It meant a lot to the team.",
+              "es": "Eso significó mucho para el equipo.",
+              "pt": "Isso significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We meant a lot to the team.",
+              "es": "Nosotros significamos mucho para el equipo.",
+              "pt": "Nós significamos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You meant a lot to the team.",
+              "es": "Ustedes significaron mucho para el equipo.",
+              "pt": "Vocês significaram muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They meant a lot to the team.",
+              "es": "Ellos significaron mucho para el equipo.",
+              "pt": "Eles significaram muito para a equipe."
+            },
+            "targetWords": {
+              "en": "meant",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not mean a lot to the team.",
+              "es": "Yo no signifiqué mucho para el equipo.",
+              "pt": "Eu não signifiquei muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "signifiqué",
+              "pt": "signifiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not mean a lot to the team.",
+              "es": "Tú no significaste mucho para el equipo.",
+              "pt": "Você não significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaste",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not mean a lot to the team.",
+              "es": "Él no significó mucho para el equipo.",
+              "pt": "Ele não significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not mean a lot to the team.",
+              "es": "Ella no significó mucho para el equipo.",
+              "pt": "Ela não significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not mean a lot to the team.",
+              "es": "Eso no significó mucho para el equipo.",
+              "pt": "Isso não significou muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not mean a lot to the team.",
+              "es": "Nosotros no significamos mucho para el equipo.",
+              "pt": "Nós não significamos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not mean a lot to the team.",
+              "es": "Ustedes no significaron mucho para el equipo.",
+              "pt": "Vocês não significaram muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not mean a lot to the team.",
+              "es": "Ellos no significaron mucho para el equipo.",
+              "pt": "Eles não significaram muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I mean a lot to the team?",
+              "es": "¿Yo signifiqué mucho para el equipo?",
+              "pt": "Eu signifiquei muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "signifiqué",
+              "pt": "signifiquei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you mean a lot to the team?",
+              "es": "¿Tú significaste mucho para el equipo?",
+              "pt": "Você significou muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaste",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he mean a lot to the team?",
+              "es": "¿Él significó mucho para el equipo?",
+              "pt": "Ele significou muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she mean a lot to the team?",
+              "es": "¿Ella significó mucho para el equipo?",
+              "pt": "Ela significou muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it mean a lot to the team?",
+              "es": "¿Eso significó mucho para el equipo?",
+              "pt": "Isso significou muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significó",
+              "pt": "significou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we mean a lot to the team?",
+              "es": "¿Nosotros significamos mucho para el equipo?",
+              "pt": "Nós significamos muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significamos",
+              "pt": "significamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you mean a lot to the team?",
+              "es": "¿Ustedes significaron mucho para el equipo?",
+              "pt": "Vocês significaram muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they mean a lot to the team?",
+              "es": "¿Ellos significaron mucho para el equipo?",
+              "pt": "Eles significaram muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaron",
+              "pt": "significaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will mean a lot to the team.",
+              "es": "Yo significaré mucho para el equipo.",
+              "pt": "Eu significarei muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaré",
+              "pt": "significarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will mean a lot to the team.",
+              "es": "Tú significarás mucho para el equipo.",
+              "pt": "Você significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarás",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will mean a lot to the team.",
+              "es": "Él significará mucho para el equipo.",
+              "pt": "Ele significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will mean a lot to the team.",
+              "es": "Ella significará mucho para el equipo.",
+              "pt": "Ela significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will mean a lot to the team.",
+              "es": "Eso significará mucho para el equipo.",
+              "pt": "Isso significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will mean a lot to the team.",
+              "es": "Nosotros significaremos mucho para el equipo.",
+              "pt": "Nós significaremos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaremos",
+              "pt": "significaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will mean a lot to the team.",
+              "es": "Ustedes significarán mucho para el equipo.",
+              "pt": "Vocês significarão muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will mean a lot to the team.",
+              "es": "Ellos significarán mucho para el equipo.",
+              "pt": "Eles significarão muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not mean a lot to the team.",
+              "es": "Yo no significaré mucho para el equipo.",
+              "pt": "Eu não significarei muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaré",
+              "pt": "significarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not mean a lot to the team.",
+              "es": "Tú no significarás mucho para el equipo.",
+              "pt": "Você não significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarás",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not mean a lot to the team.",
+              "es": "Él no significará mucho para el equipo.",
+              "pt": "Ele não significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not mean a lot to the team.",
+              "es": "Ella no significará mucho para el equipo.",
+              "pt": "Ela não significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not mean a lot to the team.",
+              "es": "Eso no significará mucho para el equipo.",
+              "pt": "Isso não significará muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not mean a lot to the team.",
+              "es": "Nosotros no significaremos mucho para el equipo.",
+              "pt": "Nós não significaremos muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaremos",
+              "pt": "significaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not mean a lot to the team.",
+              "es": "Ustedes no significarán mucho para el equipo.",
+              "pt": "Vocês não significarão muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not mean a lot to the team.",
+              "es": "Ellos no significarán mucho para el equipo.",
+              "pt": "Eles não significarão muito para a equipe."
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I mean a lot to the team?",
+              "es": "¿Yo significaré mucho para el equipo?",
+              "pt": "Eu significarei muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaré",
+              "pt": "significarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you mean a lot to the team?",
+              "es": "¿Tú significarás mucho para el equipo?",
+              "pt": "Você significará muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarás",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he mean a lot to the team?",
+              "es": "¿Él significará mucho para el equipo?",
+              "pt": "Ele significará muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she mean a lot to the team?",
+              "es": "¿Ella significará mucho para el equipo?",
+              "pt": "Ela significará muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it mean a lot to the team?",
+              "es": "¿Eso significará mucho para el equipo?",
+              "pt": "Isso significará muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significará",
+              "pt": "significará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we mean a lot to the team?",
+              "es": "¿Nosotros significaremos mucho para el equipo?",
+              "pt": "Nós significaremos muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significaremos",
+              "pt": "significaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you mean a lot to the team?",
+              "es": "¿Ustedes significarán mucho para el equipo?",
+              "pt": "Vocês significarão muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they mean a lot to the team?",
+              "es": "¿Ellos significarán mucho para el equipo?",
+              "pt": "Eles significarão muito para a equipe?"
+            },
+            "targetWords": {
+              "en": "mean",
+              "es": "significarán",
+              "pt": "significarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

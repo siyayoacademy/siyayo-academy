@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "set",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I set the table.",
+              "es": "Yo pongo la mesa.",
+              "pt": "Eu ponho a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pongo",
+              "pt": "ponho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You set the table.",
+              "es": "Tú pones la mesa.",
+              "pt": "Você põe a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pones",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He sets the table.",
+              "es": "Él pone la mesa.",
+              "pt": "Ele põe a mesa."
+            },
+            "targetWords": {
+              "en": "sets",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She sets the table.",
+              "es": "Ella pone la mesa.",
+              "pt": "Ela põe a mesa."
+            },
+            "targetWords": {
+              "en": "sets",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It sets the table.",
+              "es": "Eso pone la mesa.",
+              "pt": "Isso põe a mesa."
+            },
+            "targetWords": {
+              "en": "sets",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We set the table.",
+              "es": "Nosotros ponemos la mesa.",
+              "pt": "Nós pomos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponemos",
+              "pt": "pomos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You set the table.",
+              "es": "Ustedes ponen la mesa.",
+              "pt": "Vocês põem a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They set the table.",
+              "es": "Ellos ponen la mesa.",
+              "pt": "Eles põem a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not set the table.",
+              "es": "Yo no pongo la mesa.",
+              "pt": "Eu não ponho a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pongo",
+              "pt": "ponho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not set the table.",
+              "es": "Tú no pones la mesa.",
+              "pt": "Você não põe a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pones",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not set the table.",
+              "es": "Él no pone la mesa.",
+              "pt": "Ele não põe a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not set the table.",
+              "es": "Ella no pone la mesa.",
+              "pt": "Ela não põe a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not set the table.",
+              "es": "Eso no pone la mesa.",
+              "pt": "Isso não põe a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not set the table.",
+              "es": "Nosotros no ponemos la mesa.",
+              "pt": "Nós não pomos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponemos",
+              "pt": "pomos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not set the table.",
+              "es": "Ustedes no ponen la mesa.",
+              "pt": "Vocês não põem a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not set the table.",
+              "es": "Ellos no ponen la mesa.",
+              "pt": "Eles não põem a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I set the table?",
+              "es": "¿Yo pongo la mesa?",
+              "pt": "Eu ponho a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pongo",
+              "pt": "ponho"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you set the table?",
+              "es": "¿Tú pones la mesa?",
+              "pt": "Você põe a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pones",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he set the table?",
+              "es": "¿Él pone la mesa?",
+              "pt": "Ele põe a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she set the table?",
+              "es": "¿Ella pone la mesa?",
+              "pt": "Ela põe a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it set the table?",
+              "es": "¿Eso pone la mesa?",
+              "pt": "Isso põe a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pone",
+              "pt": "põe"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we set the table?",
+              "es": "¿Nosotros ponemos la mesa?",
+              "pt": "Nós pomos a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponemos",
+              "pt": "pomos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you set the table?",
+              "es": "¿Ustedes ponen la mesa?",
+              "pt": "Vocês põem a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they set the table?",
+              "es": "¿Ellos ponen la mesa?",
+              "pt": "Eles põem a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "ponen",
+              "pt": "põem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I set the table.",
+              "es": "Yo puse la mesa.",
+              "pt": "Eu pus a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puse",
+              "pt": "pus"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You set the table.",
+              "es": "Tú pusiste la mesa.",
+              "pt": "Você pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusiste",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He set the table.",
+              "es": "Él puso la mesa.",
+              "pt": "Ele pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She set the table.",
+              "es": "Ella puso la mesa.",
+              "pt": "Ela pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It set the table.",
+              "es": "Eso puso la mesa.",
+              "pt": "Isso pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We set the table.",
+              "es": "Nosotros pusimos la mesa.",
+              "pt": "Nós pusemos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusimos",
+              "pt": "pusemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You set the table.",
+              "es": "Ustedes pusieron la mesa.",
+              "pt": "Vocês puseram a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They set the table.",
+              "es": "Ellos pusieron la mesa.",
+              "pt": "Eles puseram a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not set the table.",
+              "es": "Yo no puse la mesa.",
+              "pt": "Eu não pus a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puse",
+              "pt": "pus"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not set the table.",
+              "es": "Tú no pusiste la mesa.",
+              "pt": "Você não pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusiste",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not set the table.",
+              "es": "Él no puso la mesa.",
+              "pt": "Ele não pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not set the table.",
+              "es": "Ella no puso la mesa.",
+              "pt": "Ela não pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not set the table.",
+              "es": "Eso no puso la mesa.",
+              "pt": "Isso não pôs a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not set the table.",
+              "es": "Nosotros no pusimos la mesa.",
+              "pt": "Nós não pusemos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusimos",
+              "pt": "pusemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not set the table.",
+              "es": "Ustedes no pusieron la mesa.",
+              "pt": "Vocês não puseram a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not set the table.",
+              "es": "Ellos no pusieron la mesa.",
+              "pt": "Eles não puseram a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I set the table?",
+              "es": "¿Yo puse la mesa?",
+              "pt": "Eu pus a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puse",
+              "pt": "pus"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you set the table?",
+              "es": "¿Tú pusiste la mesa?",
+              "pt": "Você pôs a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusiste",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he set the table?",
+              "es": "¿Él puso la mesa?",
+              "pt": "Ele pôs a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she set the table?",
+              "es": "¿Ella puso la mesa?",
+              "pt": "Ela pôs a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it set the table?",
+              "es": "¿Eso puso la mesa?",
+              "pt": "Isso pôs a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "puso",
+              "pt": "pôs"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we set the table?",
+              "es": "¿Nosotros pusimos la mesa?",
+              "pt": "Nós pusemos a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusimos",
+              "pt": "pusemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you set the table?",
+              "es": "¿Ustedes pusieron la mesa?",
+              "pt": "Vocês puseram a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they set the table?",
+              "es": "¿Ellos pusieron la mesa?",
+              "pt": "Eles puseram a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pusieron",
+              "pt": "puseram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will set the table.",
+              "es": "Yo pondré la mesa.",
+              "pt": "Eu porei a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondré",
+              "pt": "porei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will set the table.",
+              "es": "Tú pondrás la mesa.",
+              "pt": "Você porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrás",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will set the table.",
+              "es": "Él pondrá la mesa.",
+              "pt": "Ele porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will set the table.",
+              "es": "Ella pondrá la mesa.",
+              "pt": "Ela porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will set the table.",
+              "es": "Eso pondrá la mesa.",
+              "pt": "Isso porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will set the table.",
+              "es": "Nosotros pondremos la mesa.",
+              "pt": "Nós poremos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondremos",
+              "pt": "poremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will set the table.",
+              "es": "Ustedes pondrán la mesa.",
+              "pt": "Vocês porão a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will set the table.",
+              "es": "Ellos pondrán la mesa.",
+              "pt": "Eles porão a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not set the table.",
+              "es": "Yo no pondré la mesa.",
+              "pt": "Eu não porei a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondré",
+              "pt": "porei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not set the table.",
+              "es": "Tú no pondrás la mesa.",
+              "pt": "Você não porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrás",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not set the table.",
+              "es": "Él no pondrá la mesa.",
+              "pt": "Ele não porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not set the table.",
+              "es": "Ella no pondrá la mesa.",
+              "pt": "Ela não porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not set the table.",
+              "es": "Eso no pondrá la mesa.",
+              "pt": "Isso não porá a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not set the table.",
+              "es": "Nosotros no pondremos la mesa.",
+              "pt": "Nós não poremos a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondremos",
+              "pt": "poremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not set the table.",
+              "es": "Ustedes no pondrán la mesa.",
+              "pt": "Vocês não porão a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not set the table.",
+              "es": "Ellos no pondrán la mesa.",
+              "pt": "Eles não porão a mesa."
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I set the table?",
+              "es": "¿Yo pondré la mesa?",
+              "pt": "Eu porei a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondré",
+              "pt": "porei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you set the table?",
+              "es": "¿Tú pondrás la mesa?",
+              "pt": "Você porá a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrás",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he set the table?",
+              "es": "¿Él pondrá la mesa?",
+              "pt": "Ele porá a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she set the table?",
+              "es": "¿Ella pondrá la mesa?",
+              "pt": "Ela porá a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it set the table?",
+              "es": "¿Eso pondrá la mesa?",
+              "pt": "Isso porá a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrá",
+              "pt": "porá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we set the table?",
+              "es": "¿Nosotros pondremos la mesa?",
+              "pt": "Nós poremos a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondremos",
+              "pt": "poremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you set the table?",
+              "es": "¿Ustedes pondrán la mesa?",
+              "pt": "Vocês porão a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they set the table?",
+              "es": "¿Ellos pondrán la mesa?",
+              "pt": "Eles porão a mesa?"
+            },
+            "targetWords": {
+              "en": "set",
+              "es": "pondrán",
+              "pt": "porão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

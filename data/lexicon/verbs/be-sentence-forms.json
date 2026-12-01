@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "be",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I am here.",
+            "es": "Yo estoy aquí.",
+            "pt": "Eu estou aqui."
+          },
+          "targetWords": {
+            "en": "am",
+            "es": "estoy",
+            "pt": "estou"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I am not here.",
+            "es": "Yo no estoy aquí.",
+            "pt": "Eu não estou aqui."
+          },
+          "targetWords": {
+            "en": "am",
+            "es": "estoy",
+            "pt": "estou"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Am I here?",
+            "es": "¿Yo estoy aquí?",
+            "pt": "Eu estou aqui?"
+          },
+          "targetWords": {
+            "en": "am",
+            "es": "estoy",
+            "pt": "estou"
+          }
+        }
+      }
+    },
+    {
+      "verb": "be",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I was here.",
+            "es": "Yo estuve aquí.",
+            "pt": "Eu estive aqui."
+          },
+          "targetWords": {
+            "en": "was",
+            "es": "estuve",
+            "pt": "estive"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I was not here.",
+            "es": "Yo no estuve aquí.",
+            "pt": "Eu não estive aqui."
+          },
+          "targetWords": {
+            "en": "was",
+            "es": "estuve",
+            "pt": "estive"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Was I here?",
+            "es": "¿Yo estuve aquí?",
+            "pt": "Eu estive aqui?"
+          },
+          "targetWords": {
+            "en": "was",
+            "es": "estuve",
+            "pt": "estive"
+          }
+        }
+      }
+    },
+    {
+      "verb": "be",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will be here.",
+            "es": "Yo estaré aquí.",
+            "pt": "Eu estarei aqui."
+          },
+          "targetWords": {
+            "en": "be",
+            "es": "estaré",
+            "pt": "estarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not be here.",
+            "es": "Yo no estaré aquí.",
+            "pt": "Eu não estarei aqui."
+          },
+          "targetWords": {
+            "en": "be",
+            "es": "estaré",
+            "pt": "estarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I be here?",
+            "es": "¿Yo estaré aquí?",
+            "pt": "Eu estarei aqui?"
+          },
+          "targetWords": {
+            "en": "be",
+            "es": "estaré",
+            "pt": "estarei"
+          }
+        }
+      }
+    }
+  ]
+}

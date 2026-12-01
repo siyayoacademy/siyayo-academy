@@ -1,0 +1,46 @@
+name: Verb DNA expansion
+on:
+  push:
+    branches: [main, upgrade/verbs-dna-101]
+    paths:
+      - 'data/lexicon/verbs/**'
+      - 'data/schemas/verb*'
+      - 'js/verb-dna-modules.js'
+      - 'js/verb-explorer.js'
+      - 'css/verb-dna-modules.css'
+      - 'verb-explorer.html'
+      - 'scripts/*dna*'
+      - 'scripts/validate-corpus.js'
+      - '.github/workflows/verb-dna-expansion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Schemas
+        run: |
+          npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/verb.schema.json -d data/lexicon/verbs/actions.json
+          npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/verb-subject-forms.schema.json -d 'data/lexicon/verbs/*-subject-forms.json'
+          npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/verb-sentence-forms.schema.json -d 'data/lexicon/verbs/*-sentence-forms.json'
+          npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/verb-example.schema.json -d data/lexicon/verbs/action-examples.json
+      - name: Corpus and language contracts
+        run: |
+          node --check js/verb-explorer.js
+          node --check js/verb-dna-modules.js
+          node scripts/validate-corpus.js
+          node scripts/test-dna-expansion.cjs
+          node scripts/test-verb-grid-semantics.js
+          node scripts/test-xespirito-diagnostics.js
+          node scripts/test-blue-verb-round-trip.js
+          node scripts/test-gear-study-corpus.cjs
+          node scripts/test-gear-lexical-agreement.cjs
+      - name: Reproducible authored expansion
+        run: |
+          node scripts/build-dna-expansion.cjs
+          git diff --exit-code -- data/lexicon/verbs js/verb-explorer.js

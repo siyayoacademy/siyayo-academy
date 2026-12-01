@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "meet",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I meet new people.",
+              "es": "Yo conozco a nuevas personas.",
+              "pt": "Eu conheço novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conozco",
+              "pt": "conheço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You meet new people.",
+              "es": "Tú conoces a nuevas personas.",
+              "pt": "Você conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoces",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He meets new people.",
+              "es": "Él conoce a nuevas personas.",
+              "pt": "Ele conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meets",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She meets new people.",
+              "es": "Ella conoce a nuevas personas.",
+              "pt": "Ela conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meets",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It meets new people.",
+              "es": "Eso conoce a nuevas personas.",
+              "pt": "Isso conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meets",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We meet new people.",
+              "es": "Nosotros conocemos a nuevas personas.",
+              "pt": "Nós conhecemos novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocemos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You meet new people.",
+              "es": "Ustedes conocen a nuevas personas.",
+              "pt": "Vocês conhecem novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They meet new people.",
+              "es": "Ellos conocen a nuevas personas.",
+              "pt": "Eles conhecem novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not meet new people.",
+              "es": "Yo no conozco a nuevas personas.",
+              "pt": "Eu não conheço novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conozco",
+              "pt": "conheço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not meet new people.",
+              "es": "Tú no conoces a nuevas personas.",
+              "pt": "Você não conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoces",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not meet new people.",
+              "es": "Él no conoce a nuevas personas.",
+              "pt": "Ele não conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not meet new people.",
+              "es": "Ella no conoce a nuevas personas.",
+              "pt": "Ela não conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not meet new people.",
+              "es": "Eso no conoce a nuevas personas.",
+              "pt": "Isso não conhece novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not meet new people.",
+              "es": "Nosotros no conocemos a nuevas personas.",
+              "pt": "Nós não conhecemos novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocemos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not meet new people.",
+              "es": "Ustedes no conocen a nuevas personas.",
+              "pt": "Vocês não conhecem novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not meet new people.",
+              "es": "Ellos no conocen a nuevas personas.",
+              "pt": "Eles não conhecem novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I meet new people?",
+              "es": "¿Yo conozco a nuevas personas?",
+              "pt": "Eu conheço novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conozco",
+              "pt": "conheço"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you meet new people?",
+              "es": "¿Tú conoces a nuevas personas?",
+              "pt": "Você conhece novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoces",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he meet new people?",
+              "es": "¿Él conoce a nuevas personas?",
+              "pt": "Ele conhece novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she meet new people?",
+              "es": "¿Ella conoce a nuevas personas?",
+              "pt": "Ela conhece novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it meet new people?",
+              "es": "¿Eso conoce a nuevas personas?",
+              "pt": "Isso conhece novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoce",
+              "pt": "conhece"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we meet new people?",
+              "es": "¿Nosotros conocemos a nuevas personas?",
+              "pt": "Nós conhecemos novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocemos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you meet new people?",
+              "es": "¿Ustedes conocen a nuevas personas?",
+              "pt": "Vocês conhecem novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they meet new people?",
+              "es": "¿Ellos conocen a nuevas personas?",
+              "pt": "Eles conhecem novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocen",
+              "pt": "conhecem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I met new people.",
+              "es": "Yo conocí a nuevas personas.",
+              "pt": "Eu conheci novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conocí",
+              "pt": "conheci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You met new people.",
+              "es": "Tú conociste a nuevas personas.",
+              "pt": "Você conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conociste",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He met new people.",
+              "es": "Él conoció a nuevas personas.",
+              "pt": "Ele conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She met new people.",
+              "es": "Ella conoció a nuevas personas.",
+              "pt": "Ela conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It met new people.",
+              "es": "Eso conoció a nuevas personas.",
+              "pt": "Isso conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We met new people.",
+              "es": "Nosotros conocimos a nuevas personas.",
+              "pt": "Nós conhecemos novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conocimos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You met new people.",
+              "es": "Ustedes conocieron a nuevas personas.",
+              "pt": "Vocês conheceram novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They met new people.",
+              "es": "Ellos conocieron a nuevas personas.",
+              "pt": "Eles conheceram novas pessoas."
+            },
+            "targetWords": {
+              "en": "met",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not meet new people.",
+              "es": "Yo no conocí a nuevas personas.",
+              "pt": "Eu não conheci novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocí",
+              "pt": "conheci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not meet new people.",
+              "es": "Tú no conociste a nuevas personas.",
+              "pt": "Você não conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conociste",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not meet new people.",
+              "es": "Él no conoció a nuevas personas.",
+              "pt": "Ele não conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not meet new people.",
+              "es": "Ella no conoció a nuevas personas.",
+              "pt": "Ela não conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not meet new people.",
+              "es": "Eso no conoció a nuevas personas.",
+              "pt": "Isso não conheceu novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not meet new people.",
+              "es": "Nosotros no conocimos a nuevas personas.",
+              "pt": "Nós não conhecemos novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocimos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not meet new people.",
+              "es": "Ustedes no conocieron a nuevas personas.",
+              "pt": "Vocês não conheceram novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not meet new people.",
+              "es": "Ellos no conocieron a nuevas personas.",
+              "pt": "Eles não conheceram novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I meet new people?",
+              "es": "¿Yo conocí a nuevas personas?",
+              "pt": "Eu conheci novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocí",
+              "pt": "conheci"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you meet new people?",
+              "es": "¿Tú conociste a nuevas personas?",
+              "pt": "Você conheceu novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conociste",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he meet new people?",
+              "es": "¿Él conoció a nuevas personas?",
+              "pt": "Ele conheceu novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she meet new people?",
+              "es": "¿Ella conoció a nuevas personas?",
+              "pt": "Ela conheceu novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it meet new people?",
+              "es": "¿Eso conoció a nuevas personas?",
+              "pt": "Isso conheceu novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoció",
+              "pt": "conheceu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we meet new people?",
+              "es": "¿Nosotros conocimos a nuevas personas?",
+              "pt": "Nós conhecemos novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocimos",
+              "pt": "conhecemos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you meet new people?",
+              "es": "¿Ustedes conocieron a nuevas personas?",
+              "pt": "Vocês conheceram novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they meet new people?",
+              "es": "¿Ellos conocieron a nuevas personas?",
+              "pt": "Eles conheceram novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocieron",
+              "pt": "conheceram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will meet new people.",
+              "es": "Yo conoceré a nuevas personas.",
+              "pt": "Eu conhecerei novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceré",
+              "pt": "conhecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will meet new people.",
+              "es": "Tú conocerás a nuevas personas.",
+              "pt": "Você conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerás",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will meet new people.",
+              "es": "Él conocerá a nuevas personas.",
+              "pt": "Ele conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will meet new people.",
+              "es": "Ella conocerá a nuevas personas.",
+              "pt": "Ela conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will meet new people.",
+              "es": "Eso conocerá a nuevas personas.",
+              "pt": "Isso conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will meet new people.",
+              "es": "Nosotros conoceremos a nuevas personas.",
+              "pt": "Nós conheceremos novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceremos",
+              "pt": "conheceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will meet new people.",
+              "es": "Ustedes conocerán a nuevas personas.",
+              "pt": "Vocês conhecerão novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will meet new people.",
+              "es": "Ellos conocerán a nuevas personas.",
+              "pt": "Eles conhecerão novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not meet new people.",
+              "es": "Yo no conoceré a nuevas personas.",
+              "pt": "Eu não conhecerei novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceré",
+              "pt": "conhecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not meet new people.",
+              "es": "Tú no conocerás a nuevas personas.",
+              "pt": "Você não conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerás",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not meet new people.",
+              "es": "Él no conocerá a nuevas personas.",
+              "pt": "Ele não conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not meet new people.",
+              "es": "Ella no conocerá a nuevas personas.",
+              "pt": "Ela não conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not meet new people.",
+              "es": "Eso no conocerá a nuevas personas.",
+              "pt": "Isso não conhecerá novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not meet new people.",
+              "es": "Nosotros no conoceremos a nuevas personas.",
+              "pt": "Nós não conheceremos novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceremos",
+              "pt": "conheceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not meet new people.",
+              "es": "Ustedes no conocerán a nuevas personas.",
+              "pt": "Vocês não conhecerão novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not meet new people.",
+              "es": "Ellos no conocerán a nuevas personas.",
+              "pt": "Eles não conhecerão novas pessoas."
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I meet new people?",
+              "es": "¿Yo conoceré a nuevas personas?",
+              "pt": "Eu conhecerei novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceré",
+              "pt": "conhecerei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you meet new people?",
+              "es": "¿Tú conocerás a nuevas personas?",
+              "pt": "Você conhecerá novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerás",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he meet new people?",
+              "es": "¿Él conocerá a nuevas personas?",
+              "pt": "Ele conhecerá novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she meet new people?",
+              "es": "¿Ella conocerá a nuevas personas?",
+              "pt": "Ela conhecerá novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it meet new people?",
+              "es": "¿Eso conocerá a nuevas personas?",
+              "pt": "Isso conhecerá novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerá",
+              "pt": "conhecerá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we meet new people?",
+              "es": "¿Nosotros conoceremos a nuevas personas?",
+              "pt": "Nós conheceremos novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conoceremos",
+              "pt": "conheceremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you meet new people?",
+              "es": "¿Ustedes conocerán a nuevas personas?",
+              "pt": "Vocês conhecerão novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they meet new people?",
+              "es": "¿Ellos conocerán a nuevas personas?",
+              "pt": "Eles conhecerão novas pessoas?"
+            },
+            "targetWords": {
+              "en": "meet",
+              "es": "conocerán",
+              "pt": "conhecerão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

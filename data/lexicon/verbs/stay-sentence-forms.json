@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "stay",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I stay at home.",
+            "es": "Yo me quedo en casa.",
+            "pt": "Eu fico em casa."
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedo",
+            "pt": "fico"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not stay at home.",
+            "es": "Yo no me quedo en casa.",
+            "pt": "Eu não fico em casa."
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedo",
+            "pt": "fico"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I stay at home?",
+            "es": "¿Yo me quedo en casa?",
+            "pt": "Eu fico em casa?"
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedo",
+            "pt": "fico"
+          }
+        }
+      }
+    },
+    {
+      "verb": "stay",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I stayed at home.",
+            "es": "Yo me quedé en casa.",
+            "pt": "Eu fiquei em casa."
+          },
+          "targetWords": {
+            "en": "stayed",
+            "es": "quedé",
+            "pt": "fiquei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not stay at home.",
+            "es": "Yo no me quedé en casa.",
+            "pt": "Eu não fiquei em casa."
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedé",
+            "pt": "fiquei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I stay at home?",
+            "es": "¿Yo me quedé en casa?",
+            "pt": "Eu fiquei em casa?"
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedé",
+            "pt": "fiquei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "stay",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will stay at home.",
+            "es": "Yo me quedaré en casa.",
+            "pt": "Eu ficarei em casa."
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedaré",
+            "pt": "ficarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not stay at home.",
+            "es": "Yo no me quedaré en casa.",
+            "pt": "Eu não ficarei em casa."
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedaré",
+            "pt": "ficarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I stay at home?",
+            "es": "¿Yo me quedaré en casa?",
+            "pt": "Eu ficarei em casa?"
+          },
+          "targetWords": {
+            "en": "stay",
+            "es": "quedaré",
+            "pt": "ficarei"
+          }
+        }
+      }
+    }
+  ]
+}

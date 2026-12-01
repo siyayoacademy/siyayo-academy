@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "prefer",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I prefer tea.",
+              "es": "Yo prefiero el té.",
+              "pt": "Eu prefiro chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiero",
+              "pt": "prefiro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You prefer tea.",
+              "es": "Tú prefieres el té.",
+              "pt": "Você prefere chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieres",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He prefers tea.",
+              "es": "Él prefiere el té.",
+              "pt": "Ele prefere chá."
+            },
+            "targetWords": {
+              "en": "prefers",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She prefers tea.",
+              "es": "Ella prefiere el té.",
+              "pt": "Ela prefere chá."
+            },
+            "targetWords": {
+              "en": "prefers",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It prefers tea.",
+              "es": "Eso prefiere el té.",
+              "pt": "Isso prefere chá."
+            },
+            "targetWords": {
+              "en": "prefers",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We prefer tea.",
+              "es": "Nosotros preferimos el té.",
+              "pt": "Nós preferimos chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You prefer tea.",
+              "es": "Ustedes prefieren el té.",
+              "pt": "Vocês preferem chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They prefer tea.",
+              "es": "Ellos prefieren el té.",
+              "pt": "Eles preferem chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not prefer tea.",
+              "es": "Yo no prefiero el té.",
+              "pt": "Eu não prefiro chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiero",
+              "pt": "prefiro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not prefer tea.",
+              "es": "Tú no prefieres el té.",
+              "pt": "Você não prefere chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieres",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not prefer tea.",
+              "es": "Él no prefiere el té.",
+              "pt": "Ele não prefere chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not prefer tea.",
+              "es": "Ella no prefiere el té.",
+              "pt": "Ela não prefere chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not prefer tea.",
+              "es": "Eso no prefiere el té.",
+              "pt": "Isso não prefere chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not prefer tea.",
+              "es": "Nosotros no preferimos el té.",
+              "pt": "Nós não preferimos chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not prefer tea.",
+              "es": "Ustedes no prefieren el té.",
+              "pt": "Vocês não preferem chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not prefer tea.",
+              "es": "Ellos no prefieren el té.",
+              "pt": "Eles não preferem chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I prefer tea?",
+              "es": "¿Yo prefiero el té?",
+              "pt": "Eu prefiro chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiero",
+              "pt": "prefiro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you prefer tea?",
+              "es": "¿Tú prefieres el té?",
+              "pt": "Você prefere chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieres",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he prefer tea?",
+              "es": "¿Él prefiere el té?",
+              "pt": "Ele prefere chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she prefer tea?",
+              "es": "¿Ella prefiere el té?",
+              "pt": "Ela prefere chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it prefer tea?",
+              "es": "¿Eso prefiere el té?",
+              "pt": "Isso prefere chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefiere",
+              "pt": "prefere"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we prefer tea?",
+              "es": "¿Nosotros preferimos el té?",
+              "pt": "Nós preferimos chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you prefer tea?",
+              "es": "¿Ustedes prefieren el té?",
+              "pt": "Vocês preferem chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they prefer tea?",
+              "es": "¿Ellos prefieren el té?",
+              "pt": "Eles preferem chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefieren",
+              "pt": "preferem"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I preferred tea.",
+              "es": "Yo preferí el té.",
+              "pt": "Eu preferi chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "preferí",
+              "pt": "preferi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You preferred tea.",
+              "es": "Tú preferiste el té.",
+              "pt": "Você preferiu chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "preferiste",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He preferred tea.",
+              "es": "Él prefirió el té.",
+              "pt": "Ele preferiu chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She preferred tea.",
+              "es": "Ella prefirió el té.",
+              "pt": "Ela preferiu chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It preferred tea.",
+              "es": "Eso prefirió el té.",
+              "pt": "Isso preferiu chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We preferred tea.",
+              "es": "Nosotros preferimos el té.",
+              "pt": "Nós preferimos chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You preferred tea.",
+              "es": "Ustedes prefirieron el té.",
+              "pt": "Vocês preferiram chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They preferred tea.",
+              "es": "Ellos prefirieron el té.",
+              "pt": "Eles preferiram chá."
+            },
+            "targetWords": {
+              "en": "preferred",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not prefer tea.",
+              "es": "Yo no preferí el té.",
+              "pt": "Eu não preferi chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferí",
+              "pt": "preferi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not prefer tea.",
+              "es": "Tú no preferiste el té.",
+              "pt": "Você não preferiu chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiste",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not prefer tea.",
+              "es": "Él no prefirió el té.",
+              "pt": "Ele não preferiu chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not prefer tea.",
+              "es": "Ella no prefirió el té.",
+              "pt": "Ela não preferiu chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not prefer tea.",
+              "es": "Eso no prefirió el té.",
+              "pt": "Isso não preferiu chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not prefer tea.",
+              "es": "Nosotros no preferimos el té.",
+              "pt": "Nós não preferimos chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not prefer tea.",
+              "es": "Ustedes no prefirieron el té.",
+              "pt": "Vocês não preferiram chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not prefer tea.",
+              "es": "Ellos no prefirieron el té.",
+              "pt": "Eles não preferiram chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I prefer tea?",
+              "es": "¿Yo preferí el té?",
+              "pt": "Eu preferi chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferí",
+              "pt": "preferi"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you prefer tea?",
+              "es": "¿Tú preferiste el té?",
+              "pt": "Você preferiu chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiste",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he prefer tea?",
+              "es": "¿Él prefirió el té?",
+              "pt": "Ele preferiu chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she prefer tea?",
+              "es": "¿Ella prefirió el té?",
+              "pt": "Ela preferiu chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it prefer tea?",
+              "es": "¿Eso prefirió el té?",
+              "pt": "Isso preferiu chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirió",
+              "pt": "preferiu"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we prefer tea?",
+              "es": "¿Nosotros preferimos el té?",
+              "pt": "Nós preferimos chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferimos",
+              "pt": "preferimos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you prefer tea?",
+              "es": "¿Ustedes prefirieron el té?",
+              "pt": "Vocês preferiram chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they prefer tea?",
+              "es": "¿Ellos prefirieron el té?",
+              "pt": "Eles preferiram chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "prefirieron",
+              "pt": "preferiram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will prefer tea.",
+              "es": "Yo preferiré el té.",
+              "pt": "Eu preferirei chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiré",
+              "pt": "preferirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will prefer tea.",
+              "es": "Tú preferirás el té.",
+              "pt": "Você preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirás",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will prefer tea.",
+              "es": "Él preferirá el té.",
+              "pt": "Ele preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will prefer tea.",
+              "es": "Ella preferirá el té.",
+              "pt": "Ela preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will prefer tea.",
+              "es": "Eso preferirá el té.",
+              "pt": "Isso preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will prefer tea.",
+              "es": "Nosotros preferiremos el té.",
+              "pt": "Nós preferiremos chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiremos",
+              "pt": "preferiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will prefer tea.",
+              "es": "Ustedes preferirán el té.",
+              "pt": "Vocês preferirão chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will prefer tea.",
+              "es": "Ellos preferirán el té.",
+              "pt": "Eles preferirão chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not prefer tea.",
+              "es": "Yo no preferiré el té.",
+              "pt": "Eu não preferirei chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiré",
+              "pt": "preferirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not prefer tea.",
+              "es": "Tú no preferirás el té.",
+              "pt": "Você não preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirás",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not prefer tea.",
+              "es": "Él no preferirá el té.",
+              "pt": "Ele não preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not prefer tea.",
+              "es": "Ella no preferirá el té.",
+              "pt": "Ela não preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not prefer tea.",
+              "es": "Eso no preferirá el té.",
+              "pt": "Isso não preferirá chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not prefer tea.",
+              "es": "Nosotros no preferiremos el té.",
+              "pt": "Nós não preferiremos chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiremos",
+              "pt": "preferiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not prefer tea.",
+              "es": "Ustedes no preferirán el té.",
+              "pt": "Vocês não preferirão chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not prefer tea.",
+              "es": "Ellos no preferirán el té.",
+              "pt": "Eles não preferirão chá."
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I prefer tea?",
+              "es": "¿Yo preferiré el té?",
+              "pt": "Eu preferirei chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiré",
+              "pt": "preferirei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you prefer tea?",
+              "es": "¿Tú preferirás el té?",
+              "pt": "Você preferirá chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirás",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he prefer tea?",
+              "es": "¿Él preferirá el té?",
+              "pt": "Ele preferirá chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she prefer tea?",
+              "es": "¿Ella preferirá el té?",
+              "pt": "Ela preferirá chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it prefer tea?",
+              "es": "¿Eso preferirá el té?",
+              "pt": "Isso preferirá chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirá",
+              "pt": "preferirá"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we prefer tea?",
+              "es": "¿Nosotros preferiremos el té?",
+              "pt": "Nós preferiremos chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferiremos",
+              "pt": "preferiremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you prefer tea?",
+              "es": "¿Ustedes preferirán el té?",
+              "pt": "Vocês preferirão chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they prefer tea?",
+              "es": "¿Ellos preferirán el té?",
+              "pt": "Eles preferirão chá?"
+            },
+            "targetWords": {
+              "en": "prefer",
+              "es": "preferirán",
+              "pt": "preferirão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

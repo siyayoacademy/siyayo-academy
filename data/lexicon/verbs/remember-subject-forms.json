@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "remember",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I remember the story.",
+              "es": "Yo recuerdo la historia.",
+              "pt": "Eu lembro a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdo",
+              "pt": "lembro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You remember the story.",
+              "es": "Tú recuerdas la historia.",
+              "pt": "Você lembra a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdas",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He remembers the story.",
+              "es": "Él recuerda la historia.",
+              "pt": "Ele lembra a história."
+            },
+            "targetWords": {
+              "en": "remembers",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She remembers the story.",
+              "es": "Ella recuerda la historia.",
+              "pt": "Ela lembra a história."
+            },
+            "targetWords": {
+              "en": "remembers",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It remembers the story.",
+              "es": "Eso recuerda la historia.",
+              "pt": "Isso lembra a história."
+            },
+            "targetWords": {
+              "en": "remembers",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We remember the story.",
+              "es": "Nosotros recordamos la historia.",
+              "pt": "Nós lembramos a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You remember the story.",
+              "es": "Ustedes recuerdan la historia.",
+              "pt": "Vocês lembram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They remember the story.",
+              "es": "Ellos recuerdan la historia.",
+              "pt": "Eles lembram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not remember the story.",
+              "es": "Yo no recuerdo la historia.",
+              "pt": "Eu não lembro a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdo",
+              "pt": "lembro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not remember the story.",
+              "es": "Tú no recuerdas la historia.",
+              "pt": "Você não lembra a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdas",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not remember the story.",
+              "es": "Él no recuerda la historia.",
+              "pt": "Ele não lembra a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not remember the story.",
+              "es": "Ella no recuerda la historia.",
+              "pt": "Ela não lembra a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not remember the story.",
+              "es": "Eso no recuerda la historia.",
+              "pt": "Isso não lembra a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not remember the story.",
+              "es": "Nosotros no recordamos la historia.",
+              "pt": "Nós não lembramos a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not remember the story.",
+              "es": "Ustedes no recuerdan la historia.",
+              "pt": "Vocês não lembram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not remember the story.",
+              "es": "Ellos no recuerdan la historia.",
+              "pt": "Eles não lembram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I remember the story?",
+              "es": "¿Yo recuerdo la historia?",
+              "pt": "Eu lembro a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdo",
+              "pt": "lembro"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you remember the story?",
+              "es": "¿Tú recuerdas la historia?",
+              "pt": "Você lembra a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdas",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he remember the story?",
+              "es": "¿Él recuerda la historia?",
+              "pt": "Ele lembra a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she remember the story?",
+              "es": "¿Ella recuerda la historia?",
+              "pt": "Ela lembra a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it remember the story?",
+              "es": "¿Eso recuerda la historia?",
+              "pt": "Isso lembra a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerda",
+              "pt": "lembra"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we remember the story?",
+              "es": "¿Nosotros recordamos la historia?",
+              "pt": "Nós lembramos a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you remember the story?",
+              "es": "¿Ustedes recuerdan la historia?",
+              "pt": "Vocês lembram a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they remember the story?",
+              "es": "¿Ellos recuerdan la historia?",
+              "pt": "Eles lembram a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recuerdan",
+              "pt": "lembram"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I remembered the story.",
+              "es": "Yo recordé la historia.",
+              "pt": "Eu lembrei a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordé",
+              "pt": "lembrei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You remembered the story.",
+              "es": "Tú recordaste la historia.",
+              "pt": "Você lembrou a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordaste",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He remembered the story.",
+              "es": "Él recordó la historia.",
+              "pt": "Ele lembrou a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She remembered the story.",
+              "es": "Ella recordó la historia.",
+              "pt": "Ela lembrou a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It remembered the story.",
+              "es": "Eso recordó la historia.",
+              "pt": "Isso lembrou a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We remembered the story.",
+              "es": "Nosotros recordamos la historia.",
+              "pt": "Nós lembramos a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You remembered the story.",
+              "es": "Ustedes recordaron la historia.",
+              "pt": "Vocês lembraram a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They remembered the story.",
+              "es": "Ellos recordaron la historia.",
+              "pt": "Eles lembraram a história."
+            },
+            "targetWords": {
+              "en": "remembered",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not remember the story.",
+              "es": "Yo no recordé la historia.",
+              "pt": "Eu não lembrei a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordé",
+              "pt": "lembrei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not remember the story.",
+              "es": "Tú no recordaste la historia.",
+              "pt": "Você não lembrou a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaste",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not remember the story.",
+              "es": "Él no recordó la historia.",
+              "pt": "Ele não lembrou a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not remember the story.",
+              "es": "Ella no recordó la historia.",
+              "pt": "Ela não lembrou a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not remember the story.",
+              "es": "Eso no recordó la historia.",
+              "pt": "Isso não lembrou a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not remember the story.",
+              "es": "Nosotros no recordamos la historia.",
+              "pt": "Nós não lembramos a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not remember the story.",
+              "es": "Ustedes no recordaron la historia.",
+              "pt": "Vocês não lembraram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not remember the story.",
+              "es": "Ellos no recordaron la historia.",
+              "pt": "Eles não lembraram a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I remember the story?",
+              "es": "¿Yo recordé la historia?",
+              "pt": "Eu lembrei a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordé",
+              "pt": "lembrei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you remember the story?",
+              "es": "¿Tú recordaste la historia?",
+              "pt": "Você lembrou a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaste",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he remember the story?",
+              "es": "¿Él recordó la historia?",
+              "pt": "Ele lembrou a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she remember the story?",
+              "es": "¿Ella recordó la historia?",
+              "pt": "Ela lembrou a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it remember the story?",
+              "es": "¿Eso recordó la historia?",
+              "pt": "Isso lembrou a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordó",
+              "pt": "lembrou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we remember the story?",
+              "es": "¿Nosotros recordamos la historia?",
+              "pt": "Nós lembramos a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordamos",
+              "pt": "lembramos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you remember the story?",
+              "es": "¿Ustedes recordaron la historia?",
+              "pt": "Vocês lembraram a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they remember the story?",
+              "es": "¿Ellos recordaron la historia?",
+              "pt": "Eles lembraram a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaron",
+              "pt": "lembraram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will remember the story.",
+              "es": "Yo recordaré la historia.",
+              "pt": "Eu lembrarei a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaré",
+              "pt": "lembrarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will remember the story.",
+              "es": "Tú recordarás la historia.",
+              "pt": "Você lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarás",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will remember the story.",
+              "es": "Él recordará la historia.",
+              "pt": "Ele lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will remember the story.",
+              "es": "Ella recordará la historia.",
+              "pt": "Ela lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will remember the story.",
+              "es": "Eso recordará la historia.",
+              "pt": "Isso lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will remember the story.",
+              "es": "Nosotros recordaremos la historia.",
+              "pt": "Nós lembraremos a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaremos",
+              "pt": "lembraremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will remember the story.",
+              "es": "Ustedes recordarán la historia.",
+              "pt": "Vocês lembrarão a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will remember the story.",
+              "es": "Ellos recordarán la historia.",
+              "pt": "Eles lembrarão a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not remember the story.",
+              "es": "Yo no recordaré la historia.",
+              "pt": "Eu não lembrarei a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaré",
+              "pt": "lembrarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not remember the story.",
+              "es": "Tú no recordarás la historia.",
+              "pt": "Você não lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarás",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not remember the story.",
+              "es": "Él no recordará la historia.",
+              "pt": "Ele não lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not remember the story.",
+              "es": "Ella no recordará la historia.",
+              "pt": "Ela não lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not remember the story.",
+              "es": "Eso no recordará la historia.",
+              "pt": "Isso não lembrará a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not remember the story.",
+              "es": "Nosotros no recordaremos la historia.",
+              "pt": "Nós não lembraremos a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaremos",
+              "pt": "lembraremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not remember the story.",
+              "es": "Ustedes no recordarán la historia.",
+              "pt": "Vocês não lembrarão a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not remember the story.",
+              "es": "Ellos no recordarán la historia.",
+              "pt": "Eles não lembrarão a história."
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I remember the story?",
+              "es": "¿Yo recordaré la historia?",
+              "pt": "Eu lembrarei a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaré",
+              "pt": "lembrarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you remember the story?",
+              "es": "¿Tú recordarás la historia?",
+              "pt": "Você lembrará a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarás",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he remember the story?",
+              "es": "¿Él recordará la historia?",
+              "pt": "Ele lembrará a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she remember the story?",
+              "es": "¿Ella recordará la historia?",
+              "pt": "Ela lembrará a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it remember the story?",
+              "es": "¿Eso recordará la historia?",
+              "pt": "Isso lembrará a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordará",
+              "pt": "lembrará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we remember the story?",
+              "es": "¿Nosotros recordaremos la historia?",
+              "pt": "Nós lembraremos a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordaremos",
+              "pt": "lembraremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you remember the story?",
+              "es": "¿Ustedes recordarán la historia?",
+              "pt": "Vocês lembrarão a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they remember the story?",
+              "es": "¿Ellos recordarán la historia?",
+              "pt": "Eles lembrarão a história?"
+            },
+            "targetWords": {
+              "en": "remember",
+              "es": "recordarán",
+              "pt": "lembrarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

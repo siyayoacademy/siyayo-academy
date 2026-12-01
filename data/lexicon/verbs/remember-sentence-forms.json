@@ -1,0 +1,131 @@
+{
+  "$schema": "../../schemas/verb-sentence-forms.schema.json",
+  "items": [
+    {
+      "verb": "remember",
+      "tense": "present",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I remember the story.",
+            "es": "Yo recuerdo la historia.",
+            "pt": "Eu lembro a história."
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recuerdo",
+            "pt": "lembro"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I do not remember the story.",
+            "es": "Yo no recuerdo la historia.",
+            "pt": "Eu não lembro a história."
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recuerdo",
+            "pt": "lembro"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Do I remember the story?",
+            "es": "¿Yo recuerdo la historia?",
+            "pt": "Eu lembro a história?"
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recuerdo",
+            "pt": "lembro"
+          }
+        }
+      }
+    },
+    {
+      "verb": "remember",
+      "tense": "past",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I remembered the story.",
+            "es": "Yo recordé la historia.",
+            "pt": "Eu lembrei a história."
+          },
+          "targetWords": {
+            "en": "remembered",
+            "es": "recordé",
+            "pt": "lembrei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I did not remember the story.",
+            "es": "Yo no recordé la historia.",
+            "pt": "Eu não lembrei a história."
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recordé",
+            "pt": "lembrei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Did I remember the story?",
+            "es": "¿Yo recordé la historia?",
+            "pt": "Eu lembrei a história?"
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recordé",
+            "pt": "lembrei"
+          }
+        }
+      }
+    },
+    {
+      "verb": "remember",
+      "tense": "future",
+      "forms": {
+        "affirmative": {
+          "sentences": {
+            "en": "I will remember the story.",
+            "es": "Yo recordaré la historia.",
+            "pt": "Eu lembrarei a história."
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recordaré",
+            "pt": "lembrarei"
+          }
+        },
+        "negative": {
+          "sentences": {
+            "en": "I will not remember the story.",
+            "es": "Yo no recordaré la historia.",
+            "pt": "Eu não lembrarei a história."
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recordaré",
+            "pt": "lembrarei"
+          }
+        },
+        "interrogative": {
+          "sentences": {
+            "en": "Will I remember the story?",
+            "es": "¿Yo recordaré la historia?",
+            "pt": "Eu lembrarei a história?"
+          },
+          "targetWords": {
+            "en": "remember",
+            "es": "recordaré",
+            "pt": "lembrarei"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "$schema": "../../schemas/verb-subject-forms.schema.json",
+  "version": "1.0.0",
+  "verb": "travel",
+  "tenses": {
+    "present": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I travel by train.",
+              "es": "Yo viajo en tren.",
+              "pt": "Eu viajo de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajo",
+              "pt": "viajo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You travel by train.",
+              "es": "Tú viajas en tren.",
+              "pt": "Você viaja de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajas",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He travels by train.",
+              "es": "Él viaja en tren.",
+              "pt": "Ele viaja de trem."
+            },
+            "targetWords": {
+              "en": "travels",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She travels by train.",
+              "es": "Ella viaja en tren.",
+              "pt": "Ela viaja de trem."
+            },
+            "targetWords": {
+              "en": "travels",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It travels by train.",
+              "es": "Eso viaja en tren.",
+              "pt": "Isso viaja de trem."
+            },
+            "targetWords": {
+              "en": "travels",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We travel by train.",
+              "es": "Nosotros viajamos en tren.",
+              "pt": "Nós viajamos de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You travel by train.",
+              "es": "Ustedes viajan en tren.",
+              "pt": "Vocês viajam de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They travel by train.",
+              "es": "Ellos viajan en tren.",
+              "pt": "Eles viajam de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I do not travel by train.",
+              "es": "Yo no viajo en tren.",
+              "pt": "Eu não viajo de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajo",
+              "pt": "viajo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You do not travel by train.",
+              "es": "Tú no viajas en tren.",
+              "pt": "Você não viaja de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajas",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He does not travel by train.",
+              "es": "Él no viaja en tren.",
+              "pt": "Ele não viaja de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She does not travel by train.",
+              "es": "Ella no viaja en tren.",
+              "pt": "Ela não viaja de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It does not travel by train.",
+              "es": "Eso no viaja en tren.",
+              "pt": "Isso não viaja de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We do not travel by train.",
+              "es": "Nosotros no viajamos en tren.",
+              "pt": "Nós não viajamos de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You do not travel by train.",
+              "es": "Ustedes no viajan en tren.",
+              "pt": "Vocês não viajam de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They do not travel by train.",
+              "es": "Ellos no viajan en tren.",
+              "pt": "Eles não viajam de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Do I travel by train?",
+              "es": "¿Yo viajo en tren?",
+              "pt": "Eu viajo de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajo",
+              "pt": "viajo"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Do you travel by train?",
+              "es": "¿Tú viajas en tren?",
+              "pt": "Você viaja de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajas",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Does he travel by train?",
+              "es": "¿Él viaja en tren?",
+              "pt": "Ele viaja de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Does she travel by train?",
+              "es": "¿Ella viaja en tren?",
+              "pt": "Ela viaja de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Does it travel by train?",
+              "es": "¿Eso viaja en tren?",
+              "pt": "Isso viaja de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viaja",
+              "pt": "viaja"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Do we travel by train?",
+              "es": "¿Nosotros viajamos en tren?",
+              "pt": "Nós viajamos de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Do you travel by train?",
+              "es": "¿Ustedes viajan en tren?",
+              "pt": "Vocês viajam de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Do they travel by train?",
+              "es": "¿Ellos viajan en tren?",
+              "pt": "Eles viajam de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajan",
+              "pt": "viajam"
+            }
+          }
+        ]
+      }
+    },
+    "past": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I traveled by train.",
+              "es": "Yo viajé en tren.",
+              "pt": "Eu viajei de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajé",
+              "pt": "viajei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You traveled by train.",
+              "es": "Tú viajaste en tren.",
+              "pt": "Você viajou de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajaste",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He traveled by train.",
+              "es": "Él viajó en tren.",
+              "pt": "Ele viajou de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She traveled by train.",
+              "es": "Ella viajó en tren.",
+              "pt": "Ela viajou de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It traveled by train.",
+              "es": "Eso viajó en tren.",
+              "pt": "Isso viajou de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We traveled by train.",
+              "es": "Nosotros viajamos en tren.",
+              "pt": "Nós viajamos de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You traveled by train.",
+              "es": "Ustedes viajaron en tren.",
+              "pt": "Vocês viajaram de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They traveled by train.",
+              "es": "Ellos viajaron en tren.",
+              "pt": "Eles viajaram de trem."
+            },
+            "targetWords": {
+              "en": "traveled",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I did not travel by train.",
+              "es": "Yo no viajé en tren.",
+              "pt": "Eu não viajei de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajé",
+              "pt": "viajei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You did not travel by train.",
+              "es": "Tú no viajaste en tren.",
+              "pt": "Você não viajou de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaste",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He did not travel by train.",
+              "es": "Él no viajó en tren.",
+              "pt": "Ele não viajou de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She did not travel by train.",
+              "es": "Ella no viajó en tren.",
+              "pt": "Ela não viajou de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It did not travel by train.",
+              "es": "Eso no viajó en tren.",
+              "pt": "Isso não viajou de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We did not travel by train.",
+              "es": "Nosotros no viajamos en tren.",
+              "pt": "Nós não viajamos de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You did not travel by train.",
+              "es": "Ustedes no viajaron en tren.",
+              "pt": "Vocês não viajaram de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They did not travel by train.",
+              "es": "Ellos no viajaron en tren.",
+              "pt": "Eles não viajaram de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Did I travel by train?",
+              "es": "¿Yo viajé en tren?",
+              "pt": "Eu viajei de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajé",
+              "pt": "viajei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Did you travel by train?",
+              "es": "¿Tú viajaste en tren?",
+              "pt": "Você viajou de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaste",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Did he travel by train?",
+              "es": "¿Él viajó en tren?",
+              "pt": "Ele viajou de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Did she travel by train?",
+              "es": "¿Ella viajó en tren?",
+              "pt": "Ela viajou de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Did it travel by train?",
+              "es": "¿Eso viajó en tren?",
+              "pt": "Isso viajou de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajó",
+              "pt": "viajou"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Did we travel by train?",
+              "es": "¿Nosotros viajamos en tren?",
+              "pt": "Nós viajamos de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajamos",
+              "pt": "viajamos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Did you travel by train?",
+              "es": "¿Ustedes viajaron en tren?",
+              "pt": "Vocês viajaram de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Did they travel by train?",
+              "es": "¿Ellos viajaron en tren?",
+              "pt": "Eles viajaram de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaron",
+              "pt": "viajaram"
+            }
+          }
+        ]
+      }
+    },
+    "future": {
+      "forms": {
+        "affirmative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will travel by train.",
+              "es": "Yo viajaré en tren.",
+              "pt": "Eu viajarei de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaré",
+              "pt": "viajarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will travel by train.",
+              "es": "Tú viajarás en tren.",
+              "pt": "Você viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarás",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will travel by train.",
+              "es": "Él viajará en tren.",
+              "pt": "Ele viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will travel by train.",
+              "es": "Ella viajará en tren.",
+              "pt": "Ela viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will travel by train.",
+              "es": "Eso viajará en tren.",
+              "pt": "Isso viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will travel by train.",
+              "es": "Nosotros viajaremos en tren.",
+              "pt": "Nós viajaremos de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaremos",
+              "pt": "viajaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will travel by train.",
+              "es": "Ustedes viajarán en tren.",
+              "pt": "Vocês viajarão de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will travel by train.",
+              "es": "Ellos viajarán en tren.",
+              "pt": "Eles viajarão de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          }
+        ],
+        "negative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "I will not travel by train.",
+              "es": "Yo no viajaré en tren.",
+              "pt": "Eu não viajarei de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaré",
+              "pt": "viajarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "You will not travel by train.",
+              "es": "Tú no viajarás en tren.",
+              "pt": "Você não viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarás",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "He will not travel by train.",
+              "es": "Él no viajará en tren.",
+              "pt": "Ele não viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "She will not travel by train.",
+              "es": "Ella no viajará en tren.",
+              "pt": "Ela não viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "It will not travel by train.",
+              "es": "Eso no viajará en tren.",
+              "pt": "Isso não viajará de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "We will not travel by train.",
+              "es": "Nosotros no viajaremos en tren.",
+              "pt": "Nós não viajaremos de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaremos",
+              "pt": "viajaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "You will not travel by train.",
+              "es": "Ustedes no viajarán en tren.",
+              "pt": "Vocês não viajarão de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "They will not travel by train.",
+              "es": "Ellos no viajarán en tren.",
+              "pt": "Eles não viajarão de trem."
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          }
+        ],
+        "interrogative": [
+          {
+            "subject": "first-singular",
+            "sentences": {
+              "en": "Will I travel by train?",
+              "es": "¿Yo viajaré en tren?",
+              "pt": "Eu viajarei de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaré",
+              "pt": "viajarei"
+            }
+          },
+          {
+            "subject": "second-singular",
+            "sentences": {
+              "en": "Will you travel by train?",
+              "es": "¿Tú viajarás en tren?",
+              "pt": "Você viajará de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarás",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-masculine",
+            "sentences": {
+              "en": "Will he travel by train?",
+              "es": "¿Él viajará en tren?",
+              "pt": "Ele viajará de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-feminine",
+            "sentences": {
+              "en": "Will she travel by train?",
+              "es": "¿Ella viajará en tren?",
+              "pt": "Ela viajará de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "third-singular-neuter",
+            "sentences": {
+              "en": "Will it travel by train?",
+              "es": "¿Eso viajará en tren?",
+              "pt": "Isso viajará de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajará",
+              "pt": "viajará"
+            }
+          },
+          {
+            "subject": "first-plural",
+            "sentences": {
+              "en": "Will we travel by train?",
+              "es": "¿Nosotros viajaremos en tren?",
+              "pt": "Nós viajaremos de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajaremos",
+              "pt": "viajaremos"
+            }
+          },
+          {
+            "subject": "second-plural",
+            "sentences": {
+              "en": "Will you travel by train?",
+              "es": "¿Ustedes viajarán en tren?",
+              "pt": "Vocês viajarão de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          },
+          {
+            "subject": "third-plural",
+            "sentences": {
+              "en": "Will they travel by train?",
+              "es": "¿Ellos viajarán en tren?",
+              "pt": "Eles viajarão de trem?"
+            },
+            "targetWords": {
+              "en": "travel",
+              "es": "viajarán",
+              "pt": "viajarão"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
