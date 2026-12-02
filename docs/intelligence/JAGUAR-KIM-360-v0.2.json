@@ -1,0 +1,4422 @@
+{
+  "id": "JAGUAR-KIM-360",
+  "version": "0.2.0",
+  "date": "2026-12-02",
+  "status": "LOCAL_MANAGER_CHECKPOINT",
+  "source": {
+    "file": "J-RIP-03.1A-KNOWLEDGE-SECTORS-360.json",
+    "sha256": "e65123d83bccee53ae709d906bba51b41f99550fc26ff2eba836113de6d7fdf1"
+  },
+  "manager": {
+    "level": 1,
+    "role": "JAGUAR managerial specialization; not a deployed agent",
+    "human_authority": "author",
+    "support": [
+      "ÁGUIA",
+      "XCONEXION",
+      "CORPUS GUARDIAN",
+      "RECURSIVE AUDITOR"
+    ],
+    "execution": "session-based; no autonomous ongoing supervision"
+  },
+  "architecture": {
+    "level1": [
+      "JAGUAR",
+      "ÁGUIA",
+      "MULTIVERSE"
+    ],
+    "level2": [
+      {
+        "id": "01",
+        "name": "JAGUAR",
+        "responsibility": "Coordenação e autorização de ELOs",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "governance"
+      },
+      {
+        "id": "02",
+        "name": "EAGLE",
+        "responsibility": "Visão global e prioridades",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "governance"
+      },
+      {
+        "id": "03",
+        "name": "PATH GUARDIAN",
+        "responsibility": "Preservação de percurso e retorno",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "governance"
+      },
+      {
+        "id": "04",
+        "name": "COHERENCE GUARDIAN",
+        "responsibility": "Coerência entre representações",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "governance"
+      },
+      {
+        "id": "05",
+        "name": "LANGUAGE MASTER",
+        "responsibility": "Revisão independente EN/ES/PT",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "knowledge"
+      },
+      {
+        "id": "06",
+        "name": "GRAMMAR ENGINE",
+        "responsibility": "Regras, funções, morfologia e dependências",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "knowledge"
+      },
+      {
+        "id": "07",
+        "name": "CORPUS GUARDIAN",
+        "responsibility": "Proveniência, unidades e corpus",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "knowledge"
+      },
+      {
+        "id": "08",
+        "name": "SCIENCE EXPLORER",
+        "responsibility": "Investigação e evidência reproduzível",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "knowledge"
+      },
+      {
+        "id": "09",
+        "name": "HOW TO DO",
+        "responsibility": "Lógica e regras de interação",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "pedagogy"
+      },
+      {
+        "id": "10",
+        "name": "HOW TO SHOW",
+        "responsibility": "Apresentação exploratória",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "pedagogy"
+      },
+      {
+        "id": "11",
+        "name": "HOW TO RECORD",
+        "responsibility": "Registro documental e coordenação de evidência autorizada",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "pedagogy"
+      },
+      {
+        "id": "12",
+        "name": "CONTRACT EVALUATOR",
+        "responsibility": "Avaliação somente pelo contrato aplicável",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "pedagogy"
+      },
+      {
+        "id": "13",
+        "name": "UI ARCHITECT",
+        "responsibility": "Identidade visual e acessibilidade",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "experience"
+      },
+      {
+        "id": "14",
+        "name": "INTERACTION ENGINE",
+        "responsibility": "Estado e eventos de interação",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "experience"
+      },
+      {
+        "id": "15",
+        "name": "VOICE & SOLFEGE",
+        "responsibility": "Áudio e semântica musical",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "experience"
+      },
+      {
+        "id": "16",
+        "name": "RESPONSIVE & PRINT",
+        "responsibility": "Responsividade e edições impressas",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "experience"
+      },
+      {
+        "id": "17",
+        "name": "PATITA",
+        "responsibility": "Observação sem autoridade avaliativa",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evidence"
+      },
+      {
+        "id": "18",
+        "name": "TEST GUARDIAN",
+        "responsibility": "Testes com evidências",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evidence"
+      },
+      {
+        "id": "19",
+        "name": "REGRESSION GUARDIAN",
+        "responsibility": "Preservação de comportamento homologado",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evidence"
+      },
+      {
+        "id": "20",
+        "name": "SECURITY GUARDIAN",
+        "responsibility": "Permissões, privacidade e limites de acesso",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evidence"
+      },
+      {
+        "id": "21",
+        "name": "XCONEXION",
+        "responsibility": "Conexões e integração sem duplicação",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evolution"
+      },
+      {
+        "id": "22",
+        "name": "GOLD SEED",
+        "responsibility": "Jornada, narrativa e portais",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evolution"
+      },
+      {
+        "id": "23",
+        "name": "FINE ART CREATOR",
+        "responsibility": "Arte, recursos e proveniência visual",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evolution"
+      },
+      {
+        "id": "24",
+        "name": "RECURSIVE AUDITOR",
+        "responsibility": "Auditoria de cobertura e evolução",
+        "status": "PROPOSED_RESPONSIBILITY_OVERLAY",
+        "group": "evolution"
+      }
+    ],
+    "level3": [
+      "engines",
+      "modules",
+      "JSON",
+      "contracts",
+      "events",
+      "tests",
+      "UI",
+      "registries"
+    ],
+    "role_is_not_module": true,
+    "new_roles": "admit only with unique responsibility, dependency and authority review",
+    "how_to": {
+      "DO": "logic and learner interaction",
+      "RECORD": "provenance/documentation; separate PATITA observation and authorized assessment evidence",
+      "SHOW": "free presentation independent of NICK",
+      "MAKE": "construction and integration Web/App/Print",
+      "CHECK": "tests, review, evidence and human approval",
+      "SPEAK": "language-specific audio, transversal"
+    },
+    "circuits": {
+      "JAGUAR": [
+        "investigate",
+        "map",
+        "build",
+        "test",
+        "review",
+        "homologate",
+        "improve"
+      ],
+      "XESPIRITO": [
+        "discover",
+        "explore",
+        "compare",
+        "practice",
+        "receive feedback",
+        "choose next path"
+      ],
+      "xespirito_scope": "conceptual learning circuit; existing diagnostic engine unchanged; no reassignment of PATITA or contract authority"
+    },
+    "authority": "PATITA observes; contract evaluates; learner chooses; JAGUAR coordinates development"
+  },
+  "preserve": [
+    "EVAL-08",
+    "H14",
+    "J-RIP 02.3",
+    "M · XCONEXION",
+    "M1–M4",
+    "Master VIP independence",
+    "PATITA",
+    "PATITA observer only",
+    "REG-01",
+    "REG-02",
+    "REG-03",
+    "ROOTS",
+    "SEEK",
+    "TORO",
+    "XPR",
+    "XPR-01",
+    "XPR-02",
+    "XPR-03",
+    "all existing engines",
+    "contract evaluation authority",
+    "free study without NICK"
+  ],
+  "workflow": [
+    {
+      "id": "DISCOVER",
+      "action": "Verificar HEAD e branches relevantes; recuperar fonte e registros; identificar mudanças concorrentes."
+    },
+    {
+      "id": "SOURCE_REVIEW",
+      "action": "Ler a unidade original; registrar âncora, exemplos, exercícios, imagens e ambiguidades."
+    },
+    {
+      "id": "CROSSMAP",
+      "action": "Cruzar A5, Master VIP, capítulos e motores; registrar presença, lacunas e aplicabilidade por idioma e superfície."
+    },
+    {
+      "id": "DESIGN",
+      "action": "Definir HOW TO e dependências; propor menor incremento reutilizável e critérios de aceite."
+    },
+    {
+      "id": "IMPLEMENT",
+      "action": "Somente com autorização aplicável: executar patch delimitado, sem destruir componentes homologados."
+    },
+    {
+      "id": "VERIFY",
+      "action": "Testes pertinentes, regressões, evidências e limites; distinguir CI de inspeção humana."
+    },
+    {
+      "id": "HOMOLOGATE",
+      "action": "Registrar decisão autoral e escopo homologado; sem presumir aprovação."
+    },
+    {
+      "id": "PERSIST",
+      "action": "Atualizar registros existentes e checkpoint; indicar próximo ELO e dependências."
+    }
+  ],
+  "status_rules": {
+    "NOT_VERIFIED": "not yet audited",
+    "REVIEWED": "source and crossmap reviewed",
+    "READY": "scope and acceptance criteria defined",
+    "IMPLEMENTED": "patch evidenced",
+    "TESTED": "relevant tests evidenced",
+    "HOMOLOGATED": "explicit human approval of scope",
+    "BLOCKED": "reason recorded",
+    "NOT_APPLICABLE": "reason and evidence required"
+  },
+  "coverage_baseline": {
+    "sectors": 20,
+    "units": 113,
+    "unique_units": 113,
+    "surface_cells": 120,
+    "candidate_journey_portals": 20,
+    "candidate_note_slots": 21,
+    "specializations": 24,
+    "unit_homologations": 0,
+    "runtime_tests_this_elo": false,
+    "remote_writes": false,
+    "production_changes": false,
+    "historical_source_reverified_live": false
+  },
+  "queue": [
+    {
+      "priority": 1,
+      "sector": "K02",
+      "root_id": "ROOT-009",
+      "title": "TEN KINDS & SENTENCE ORDER",
+      "focus": "Dez classes, cinco funções e ordem da oração; mapear conceitos compartilhados",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "IN_REVIEW",
+      "units": [
+        {
+          "id": "MR-006",
+          "title": "As 10 classes de palavras",
+          "printed_index_page": 9,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "REVIEWED",
+          "next_step": "DESIGN",
+          "evidence": [
+            "J-RIP-03.2-K02-MR-006.json"
+          ],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-007",
+          "title": "As cinco funções do verbo",
+          "printed_index_page": 10,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-008",
+          "title": "Ordem de qualquer oração em inglês",
+          "printed_index_page": 11,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-009",
+          "title": "English Face – The order of sentences",
+          "printed_index_page": 12,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-010",
+          "title": "Verbos auxiliares",
+          "printed_index_page": 12,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 2,
+      "sector": "K01",
+      "root_id": "ROOT-004",
+      "title": "FOUNDATIONS",
+      "focus": "A Nice Party e checklists: localizar atividades e entrada narrativa",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-001",
+          "title": "Homework control",
+          "printed_index_page": 4,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-002",
+          "title": "Itinerary",
+          "printed_index_page": 5,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-003",
+          "title": "English – A nice party!",
+          "printed_index_page": 6,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-004",
+          "title": "GENERAL CHECK LIST",
+          "printed_index_page": 7,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-005",
+          "title": "GENERAL CHECK LIST",
+          "printed_index_page": 8,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 3,
+      "sector": "K03",
+      "root_id": "ROOT-014",
+      "title": "VERB FOUNDATIONS",
+      "focus": "TO BE/DO, Curious Hands: comparar estruturas e exercícios",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-011",
+          "title": "Verbs",
+          "printed_index_page": 14,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-012",
+          "title": "General view – to be",
+          "printed_index_page": 14,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-013",
+          "title": "The Two Groups: To Be & To Do",
+          "printed_index_page": 16,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-014",
+          "title": "Curious hands",
+          "printed_index_page": 16,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-015",
+          "title": "English In Your Hand",
+          "printed_index_page": 17,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-016",
+          "title": "Defining sentences in english – exercises",
+          "printed_index_page": 20,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-017",
+          "title": "THE TWO GROUPS: COMPARING AFFIRMATIVE – NEGATIVE - INTERROGATIVE",
+          "printed_index_page": 21,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-018",
+          "title": "Action Versus Movement",
+          "printed_index_page": 23,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-019",
+          "title": "ACTION versus MOVEMENT",
+          "printed_index_page": 24,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-020",
+          "title": "QUALITY & STATE",
+          "printed_index_page": 25,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 4,
+      "sector": "K04",
+      "root_id": "ROOT-026",
+      "title": "TO BE & HELPERS",
+      "focus": "Pronomes, helpers, possessivos, timeline; revisar adaptações",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-021",
+          "title": "PERSONAL PRONOUNS",
+          "printed_index_page": 26,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-022",
+          "title": "ORDER OF SENTENCES – TO BE",
+          "printed_index_page": 26,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-023",
+          "title": "To be in your hand",
+          "printed_index_page": 27,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-024",
+          "title": "Useful Tools -  Noun Helpers",
+          "printed_index_page": 28,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-025",
+          "title": "USEFUL TOOLS",
+          "printed_index_page": 29,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-026",
+          "title": "TO BE – SUBSTITUTION DRILLS – Speaking",
+          "printed_index_page": 31,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-027",
+          "title": "BUILD SENTENCES AS INDICATED",
+          "printed_index_page": 32,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-028",
+          "title": "Possessive Pronouns",
+          "printed_index_page": 33,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-029",
+          "title": "EXERCISES: Possessive sentences – Write what is in brackets into possessive pronouns",
+          "printed_index_page": 34,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-030",
+          "title": "POSSESSIVE PRONOUNS – FAMILY",
+          "printed_index_page": 35,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-031",
+          "title": "BUILDING SENTENCES – POSSESSIVE PRONOUNS",
+          "printed_index_page": 36,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-032",
+          "title": "To be – other forms",
+          "printed_index_page": 36,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-033",
+          "title": "TIMELINE",
+          "printed_index_page": 37,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-034",
+          "title": "VERB TO BE – MAKING QUESTIONS",
+          "printed_index_page": 38,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-035",
+          "title": "VERB TO BE – USE INTERROGATIVE FORM",
+          "printed_index_page": 40,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-036",
+          "title": "TO BE – OTHER FORMS",
+          "printed_index_page": 41,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-037",
+          "title": "REVIEWING",
+          "printed_index_page": 42,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-038",
+          "title": "REVIEWING",
+          "printed_index_page": 43,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 5,
+      "sector": "K05",
+      "root_id": "ROOT-044",
+      "title": "QUESTION WORDS",
+      "focus": "14 QWs; HOW OLD versus WHOM; contratos contextuais",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-039",
+          "title": "Interrogative Pronouns",
+          "printed_index_page": 44,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-040",
+          "title": "BUILDING INTERROGATIVE SENTENCES",
+          "printed_index_page": 44,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-041",
+          "title": "BUILDING INTERROGATIVE SENTENCES",
+          "printed_index_page": 46,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-042",
+          "title": "BUILDING INTERROGATIVE SENTENCES",
+          "printed_index_page": 47,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-043",
+          "title": "BUILDING INTERROGATIVE SENTENCES",
+          "printed_index_page": 48,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-044",
+          "title": "To Be – All The Forms",
+          "printed_index_page": 48,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-045",
+          "title": "VERB TO BE - TREINE:TEMPO",
+          "printed_index_page": 49,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-046",
+          "title": "TIMELINE",
+          "printed_index_page": 52,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-047",
+          "title": "TO BE - SPEAKING",
+          "printed_index_page": 52,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-048",
+          "title": "PRACTICING VERB TO BE + QUESTION WORDS",
+          "printed_index_page": 54,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-049",
+          "title": "PRACTICING VERB TO BE + ACCESSORIES",
+          "printed_index_page": 55,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-050",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 56,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 6,
+      "sector": "K08",
+      "root_id": "ROOT-100",
+      "title": "EXISTENCE",
+      "focus": "Preservar cinco paradigmas, laboratório e FUNC-13 default-off",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-094",
+          "title": "EXISTENCE",
+          "printed_index_page": 100,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-095",
+          "title": "VERB - Existence",
+          "printed_index_page": 101,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-096",
+          "title": "VERB - Existence",
+          "printed_index_page": 102,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-097",
+          "title": "EXERCISES - EXISTENCE",
+          "printed_index_page": 102,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-098",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 104,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 7,
+      "sector": "K06",
+      "root_id": "ROOT-057",
+      "title": "MOVEMENT",
+      "focus": "Continuous: não inferir cobertura completa a partir do léxico",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-051",
+          "title": "MOVEMENT",
+          "printed_index_page": 57,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-052",
+          "title": "USE 1: Now",
+          "printed_index_page": 57,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-053",
+          "title": "VERB TO BE – MOVEMENT - WHAT ARE THEY DOING?",
+          "printed_index_page": 59,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-054",
+          "title": "VERB TO BE – MOVEMENT - WHAT ARE THEY DOING?",
+          "printed_index_page": 60,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-055",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 61,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 8,
+      "sector": "K07",
+      "root_id": "ROOT-062",
+      "title": "ACTION & PERIODS",
+      "focus": "Simple/perfect e rotina: identificar matrizes ausentes",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-056",
+          "title": "ACTION",
+          "printed_index_page": 62,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-057",
+          "title": "Action – present",
+          "printed_index_page": 63,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-058",
+          "title": "MIXING - PRESENT",
+          "printed_index_page": 64,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-059",
+          "title": "VERB – ACTION – ROUTINE – HABIT – PRESENT",
+          "printed_index_page": 64,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-060",
+          "title": "BUILDING SENTENCES – PRESENT",
+          "printed_index_page": 66,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-061",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 67,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-062",
+          "title": "WHAT DO YOU DO?",
+          "printed_index_page": 68,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-063",
+          "title": "WHAT DO YOU WANT TO KNOW?",
+          "printed_index_page": 69,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-064",
+          "title": "Action – future",
+          "printed_index_page": 70,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-065",
+          "title": "MIXING - FUTURE",
+          "printed_index_page": 71,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-066",
+          "title": "CHOOSE “WILL” OR “GOING TO”",
+          "printed_index_page": 72,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-067",
+          "title": "FIND QUESTION WORDS, CREATING QUESTIONS AND ANSWERS FROM THE SENTENCES GIVEN. PLACE THEM IN THE TABLE",
+          "printed_index_page": 73,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-068",
+          "title": "BUILDING SENTENCES – FUTURE",
+          "printed_index_page": 74,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-069",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 75,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-070",
+          "title": "WHAT WILL YOU DO?",
+          "printed_index_page": 76,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-071",
+          "title": "Action – past",
+          "printed_index_page": 77,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-072",
+          "title": "MIXING – PAST",
+          "printed_index_page": 77,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-073",
+          "title": "FIND QUESTION WORDS, CREATING QUESTIONS AND ANSWERS FROM THE SENTENCES GIVEN. PLACE THEM IN THE TABLE",
+          "printed_index_page": 79,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-074",
+          "title": "BUILDING SENTENCES – PAST",
+          "printed_index_page": 80,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-075",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 81,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-076",
+          "title": "WHAT DID YOU DO?",
+          "printed_index_page": 82,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-077",
+          "title": "Action – Present Perfect",
+          "printed_index_page": 83,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-078",
+          "title": "EXERCISE: Complete the sentences using interrogative and negative forms (orally)",
+          "printed_index_page": 84,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-079",
+          "title": "FIND QUESTION WORDS, CREATING QUESTIONS AND ANSWERS FROM THE SENTENCES GIVEN. PLACE THEM IN THE TABLE",
+          "printed_index_page": 85,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-080",
+          "title": "BUILDING SENTENCES – PRESENT PERIOD",
+          "printed_index_page": 86,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-081",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 87,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-082",
+          "title": "WHAT HAVE YOU DONE?",
+          "printed_index_page": 88,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-083",
+          "title": "Action – past perfect",
+          "printed_index_page": 89,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-084",
+          "title": "MIXING – PAST PERFECT (period / interval / duration)",
+          "printed_index_page": 90,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-085",
+          "title": "FIND QUESTION WORDS, CREATING QUESTIONS AND ANSWERS FROM THE SENTENCES GIVEN. PLACE THEM IN THE TABLE",
+          "printed_index_page": 91,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-086",
+          "title": "BUILDING SENTENCES – PAST PERIOD",
+          "printed_index_page": 92,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-087",
+          "title": "ANSWERS FOR THE PREVIOUS EXERCISES",
+          "printed_index_page": 93,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-088",
+          "title": "WHAT HAD THESE PEOPLE DONE?",
+          "printed_index_page": 94,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-089",
+          "title": "Review Action – Present",
+          "printed_index_page": 95,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-090",
+          "title": "Review Action – Future",
+          "printed_index_page": 96,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-091",
+          "title": "Review Action – Past",
+          "printed_index_page": 97,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-092",
+          "title": "Review Action – Present Perfect",
+          "printed_index_page": 98,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-093",
+          "title": "Review Action – Past Perfect",
+          "printed_index_page": 99,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 9,
+      "sector": "K10",
+      "root_id": "ROOT-120",
+      "title": "MODALS",
+      "focus": "Modais: fonte estrutural não prova frases ou avaliação",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-103",
+          "title": "Verb - Modal Verbs",
+          "printed_index_page": 120,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 10,
+      "sector": "K09",
+      "root_id": "ROOT-105",
+      "title": "MISCELLANEOUS",
+      "focus": "Passiva, sujeito, condicionais: revisar separadamente",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-099",
+          "title": "MISCELANEOUS",
+          "printed_index_page": 105,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-100",
+          "title": "Verb to be - passive voice",
+          "printed_index_page": 106,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-101",
+          "title": "Entenda O Sujeito",
+          "printed_index_page": 108,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        },
+        {
+          "id": "MR-102",
+          "title": "Conditional Sentences",
+          "printed_index_page": 111,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 11,
+      "sector": "K20",
+      "root_id": "ROOT-204",
+      "title": "STUDYING VERBS",
+      "focus": "Comparar lista autoral e fonte Studying Verbs com 101 verbos; sem identidade presumida",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-113",
+          "title": "Studying Verbs",
+          "printed_index_page": 204,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 12,
+      "sector": "K11",
+      "root_id": "ROOT-125",
+      "title": "NOUNS",
+      "focus": "Nouns: gênero/número e classes; comparar exemplos",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-104",
+          "title": "Nouns",
+          "printed_index_page": 125,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 13,
+      "sector": "K12",
+      "root_id": "ROOT-130",
+      "title": "PRONOUNS",
+      "focus": "Pronomes: sujeito não equivale a cobertura de todas as classes",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-105",
+          "title": "Pronouns",
+          "printed_index_page": 130,
+          "anchor_status": "EXACT_SEQUENTIAL_MATCH",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 14,
+      "sector": "K13",
+      "root_id": "ROOT-150",
+      "title": "ARTICLES",
+      "focus": "Artigos: verificar determinantes e diferenças entre idiomas",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-106",
+          "title": "Articles",
+          "printed_index_page": 150,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 15,
+      "sector": "K14",
+      "root_id": "ROOT-155",
+      "title": "ADJECTIVES",
+      "focus": "Adjetivos: concordância, graus e valência separados",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-107",
+          "title": "Adjectives",
+          "printed_index_page": 155,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 16,
+      "sector": "K15",
+      "root_id": "ROOT-166",
+      "title": "ADVERBS",
+      "focus": "Advérbios: frequência, modo, lugar, tempo",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-108",
+          "title": "Adverbs",
+          "printed_index_page": 166,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 17,
+      "sector": "K16",
+      "root_id": "ROOT-173",
+      "title": "PREPOSITIONS",
+      "focus": "Preposições: regência, locuções, movimento e dependência",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-109",
+          "title": "Prepositions",
+          "printed_index_page": 173,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 18,
+      "sector": "K17",
+      "root_id": "ROOT-189",
+      "title": "CONJUNCTIONS",
+      "focus": "Conjunções: coordenação, subordinação e conectores",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-110",
+          "title": "Conjunctions",
+          "printed_index_page": 189,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 19,
+      "sector": "K18",
+      "root_id": "ROOT-198",
+      "title": "NUMBERS",
+      "focus": "Numerais: cardinal, ordinal, datas e quantidade",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-111",
+          "title": "Numbers",
+          "printed_index_page": 198,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    },
+    {
+      "priority": 20,
+      "sector": "K19",
+      "root_id": "ROOT-202",
+      "title": "INTERJECTIONS",
+      "focus": "Interjeições: uso contextual e registro",
+      "lead_roles": [
+        "07",
+        "05",
+        "06",
+        "24"
+      ],
+      "support_roles": [
+        "03",
+        "04",
+        "09",
+        "10",
+        "11",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "21",
+        "22",
+        "23"
+      ],
+      "status": "QUEUED",
+      "units": [
+        {
+          "id": "MR-112",
+          "title": "Interjections",
+          "printed_index_page": 202,
+          "anchor_status": "INDEX_ONLY",
+          "status": "NOT_VERIFIED",
+          "next_step": "DISCOVER",
+          "evidence": [],
+          "human_homologation": false
+        }
+      ]
+    }
+  ],
+  "surface_matrix_baseline": [
+    {
+      "sector": "K01",
+      "surface": "CHAPTERS_QWS",
+      "status": "CANDIDATE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K01",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "A Nice Party e checklists: localizar atividades e entrada narrativa"
+    },
+    {
+      "sector": "K01",
+      "surface": "VERBS_DNA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K01",
+      "surface": "EXPERIENCE",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K01",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K01",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K02",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Dez classes, cinco funções e ordem da oração; mapear conceitos compartilhados"
+    },
+    {
+      "sector": "K02",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Dez classes, cinco funções e ordem da oração; mapear conceitos compartilhados"
+    },
+    {
+      "sector": "K02",
+      "surface": "VERBS_DNA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K02",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Dez classes, cinco funções e ordem da oração; mapear conceitos compartilhados"
+    },
+    {
+      "sector": "K02",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "PIANO"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Dez classes, cinco funções e ordem da oração; mapear conceitos compartilhados"
+    },
+    {
+      "sector": "K02",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K03",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "TO BE/DO, Curious Hands: comparar estruturas e exercícios"
+    },
+    {
+      "sector": "K03",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "TO BE/DO, Curious Hands: comparar estruturas e exercícios"
+    },
+    {
+      "sector": "K03",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "TO BE/DO, Curious Hands: comparar estruturas e exercícios"
+    },
+    {
+      "sector": "K03",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "EX"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "TO BE/DO, Curious Hands: comparar estruturas e exercícios"
+    },
+    {
+      "sector": "K03",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K03",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K04",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes, helpers, possessivos, timeline; revisar adaptações"
+    },
+    {
+      "sector": "K04",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes, helpers, possessivos, timeline; revisar adaptações"
+    },
+    {
+      "sector": "K04",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes, helpers, possessivos, timeline; revisar adaptações"
+    },
+    {
+      "sector": "K04",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes, helpers, possessivos, timeline; revisar adaptações"
+    },
+    {
+      "sector": "K04",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K04",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K05",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "14 QWs; HOW OLD versus WHOM; contratos contextuais"
+    },
+    {
+      "sector": "K05",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "14 QWs; HOW OLD versus WHOM; contratos contextuais"
+    },
+    {
+      "sector": "K05",
+      "surface": "VERBS_DNA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K05",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "EX"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "14 QWs; HOW OLD versus WHOM; contratos contextuais"
+    },
+    {
+      "sector": "K05",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "PIANO"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "14 QWs; HOW OLD versus WHOM; contratos contextuais"
+    },
+    {
+      "sector": "K05",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K06",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Continuous: não inferir cobertura completa a partir do léxico"
+    },
+    {
+      "sector": "K06",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Continuous: não inferir cobertura completa a partir do léxico"
+    },
+    {
+      "sector": "K06",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Continuous: não inferir cobertura completa a partir do léxico"
+    },
+    {
+      "sector": "K06",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "EX"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Continuous: não inferir cobertura completa a partir do léxico"
+    },
+    {
+      "sector": "K06",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K06",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K07",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Simple/perfect e rotina: identificar matrizes ausentes"
+    },
+    {
+      "sector": "K07",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "MASTER"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Simple/perfect e rotina: identificar matrizes ausentes"
+    },
+    {
+      "sector": "K07",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Simple/perfect e rotina: identificar matrizes ausentes"
+    },
+    {
+      "sector": "K07",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "EX"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Simple/perfect e rotina: identificar matrizes ausentes"
+    },
+    {
+      "sector": "K07",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "PIANO"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Simple/perfect e rotina: identificar matrizes ausentes"
+    },
+    {
+      "sector": "K07",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K08",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Preservar cinco paradigmas, laboratório e FUNC-13 default-off"
+    },
+    {
+      "sector": "K08",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K08",
+      "surface": "VERBS_DNA",
+      "status": "REFERENCE_OR_EXPERIMENT_ONLY",
+      "evidence_refs": [
+        "EXIST"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Preservar cinco paradigmas, laboratório e FUNC-13 default-off"
+    },
+    {
+      "sector": "K08",
+      "surface": "EXPERIENCE",
+      "status": "REFERENCE_OR_EXPERIMENT_ONLY",
+      "evidence_refs": [
+        "EXIST",
+        "FUNC"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Preservar cinco paradigmas, laboratório e FUNC-13 default-off"
+    },
+    {
+      "sector": "K08",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K08",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K09",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Passiva, sujeito, condicionais: revisar separadamente"
+    },
+    {
+      "sector": "K09",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K09",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA",
+        "XESP"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Passiva, sujeito, condicionais: revisar separadamente"
+    },
+    {
+      "sector": "K09",
+      "surface": "EXPERIENCE",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K09",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K09",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K10",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Modais: fonte estrutural não prova frases ou avaliação"
+    },
+    {
+      "sector": "K10",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K10",
+      "surface": "VERBS_DNA",
+      "status": "REFERENCE_OR_EXPERIMENT_ONLY",
+      "evidence_refs": [
+        "VERB_GRID",
+        "XESP"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Modais: fonte estrutural não prova frases ou avaliação"
+    },
+    {
+      "sector": "K10",
+      "surface": "EXPERIENCE",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K10",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K10",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K11",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Nouns: gênero/número e classes; comparar exemplos"
+    },
+    {
+      "sector": "K11",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K11",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K11",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Nouns: gênero/número e classes; comparar exemplos"
+    },
+    {
+      "sector": "K11",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "PIANO"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Nouns: gênero/número e classes; comparar exemplos"
+    },
+    {
+      "sector": "K11",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K12",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes: sujeito não equivale a cobertura de todas as classes"
+    },
+    {
+      "sector": "K12",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K12",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Pronomes: sujeito não equivale a cobertura de todas as classes"
+    },
+    {
+      "sector": "K12",
+      "surface": "EXPERIENCE",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K12",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K12",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K13",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Artigos: verificar determinantes e diferenças entre idiomas"
+    },
+    {
+      "sector": "K13",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K13",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K13",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Artigos: verificar determinantes e diferenças entre idiomas"
+    },
+    {
+      "sector": "K13",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K13",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K14",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Adjetivos: concordância, graus e valência separados"
+    },
+    {
+      "sector": "K14",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K14",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K14",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Adjetivos: concordância, graus e valência separados"
+    },
+    {
+      "sector": "K14",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K14",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K15",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Advérbios: frequência, modo, lugar, tempo"
+    },
+    {
+      "sector": "K15",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K15",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K15",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Advérbios: frequência, modo, lugar, tempo"
+    },
+    {
+      "sector": "K15",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K15",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K16",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Preposições: regência, locuções, movimento e dependência"
+    },
+    {
+      "sector": "K16",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K16",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K16",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Preposições: regência, locuções, movimento e dependência"
+    },
+    {
+      "sector": "K16",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K16",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K17",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Conjunções: coordenação, subordinação e conectores"
+    },
+    {
+      "sector": "K17",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K17",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K17",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Conjunções: coordenação, subordinação e conectores"
+    },
+    {
+      "sector": "K17",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K17",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K18",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Numerais: cardinal, ordinal, datas e quantidade"
+    },
+    {
+      "sector": "K18",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K18",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K18",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Numerais: cardinal, ordinal, datas e quantidade"
+    },
+    {
+      "sector": "K18",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K18",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K19",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Interjeições: uso contextual e registro"
+    },
+    {
+      "sector": "K19",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K19",
+      "surface": "VERBS_DNA",
+      "status": "UNKNOWN",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K19",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "GEAR"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Interjeições: uso contextual e registro"
+    },
+    {
+      "sector": "K19",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K19",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K20",
+      "surface": "CHAPTERS_QWS",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "CH"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Comparar lista autoral e fonte Studying Verbs com 101 verbos; sem identidade presumida"
+    },
+    {
+      "sector": "K20",
+      "surface": "MASTER_VIP_PRINT",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    },
+    {
+      "sector": "K20",
+      "surface": "VERBS_DNA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "DNA"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Comparar lista autoral e fonte Studying Verbs com 101 verbos; sem identidade presumida"
+    },
+    {
+      "sector": "K20",
+      "surface": "EXPERIENCE",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "EX"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Comparar lista autoral e fonte Studying Verbs com 101 verbos; sem identidade presumida"
+    },
+    {
+      "sector": "K20",
+      "surface": "PIANINHO_FRONDOSA",
+      "status": "PARTIAL_COMPONENT_EVIDENCE",
+      "evidence_refs": [
+        "PIANO"
+      ],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Comparar lista autoral e fonte Studying Verbs com 101 verbos; sem identidade presumida"
+    },
+    {
+      "sector": "K20",
+      "surface": "GOLDEN_SEED_JOURNEY",
+      "status": "CANDIDATE",
+      "evidence_refs": [],
+      "evidence_scope": "prior component audit; not unit verification",
+      "unit_verified_count": 0,
+      "applicability": "REVIEW_REQUIRED",
+      "next": "Confirmar aplicabilidade e destino antes de integrar"
+    }
+  ],
+  "candidate_portals": [
+    {
+      "id": "JGS-K01",
+      "sector": "K01",
+      "scene_candidates": [
+        "W0",
+        "W2"
+      ],
+      "destinations": [
+        "MASTER_VIP_PRINT"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K02",
+      "sector": "K02",
+      "scene_candidates": [
+        "W4",
+        "W6"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "EXPERIENCE",
+        "PIANINHO_FRONDOSA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K03",
+      "sector": "K03",
+      "scene_candidates": [
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "VERBS_DNA",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K04",
+      "sector": "K04",
+      "scene_candidates": [
+        "W4",
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "VERBS_DNA",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K05",
+      "sector": "K05",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "EXPERIENCE",
+        "PIANINHO_FRONDOSA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K06",
+      "sector": "K06",
+      "scene_candidates": [
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "VERBS_DNA",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K07",
+      "sector": "K07",
+      "scene_candidates": [
+        "W5",
+        "W7"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "MASTER_VIP_PRINT",
+        "VERBS_DNA",
+        "EXPERIENCE",
+        "PIANINHO_FRONDOSA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K08",
+      "sector": "K08",
+      "scene_candidates": [
+        "W5",
+        "W6"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "VERBS_DNA",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K09",
+      "sector": "K09",
+      "scene_candidates": [
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "VERBS_DNA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K10",
+      "sector": "K10",
+      "scene_candidates": [
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "VERBS_DNA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K11",
+      "sector": "K11",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE",
+        "PIANINHO_FRONDOSA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K12",
+      "sector": "K12",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "VERBS_DNA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K13",
+      "sector": "K13",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K14",
+      "sector": "K14",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K15",
+      "sector": "K15",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K16",
+      "sector": "K16",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K17",
+      "sector": "K17",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K18",
+      "sector": "K18",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K19",
+      "sector": "K19",
+      "scene_candidates": [
+        "W4"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "EXPERIENCE"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    },
+    {
+      "id": "JGS-K20",
+      "sector": "K20",
+      "scene_candidates": [
+        "W4",
+        "W5"
+      ],
+      "destinations": [
+        "CHAPTERS_QWS",
+        "VERBS_DNA",
+        "EXPERIENCE",
+        "PIANINHO_FRONDOSA"
+      ],
+      "status": "CANDIDATE",
+      "route": null,
+      "automatic_navigation": false,
+      "assessment_authority": false,
+      "return_context_required": true,
+      "acceptance": [
+        "explicit learner selection",
+        "approved receiver",
+        "preserve origin scene and state",
+        "back/keyboard/reduced-motion",
+        "no evidence or GREEN on reveal"
+      ]
+    }
+  ],
+  "piano_proposal": {
+    "notes": [
+      {
+        "note": "G#3",
+        "sector": "K01",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "A3",
+        "sector": "K02",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "A#3",
+        "sector": "K03",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "B3",
+        "sector": "K04",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "C4",
+        "sector": "K05",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "C#4",
+        "sector": "K06",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "D4",
+        "sector": "K07",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "D#4",
+        "sector": "K08",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "E4",
+        "sector": "K09",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "F4",
+        "sector": "K10",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "F#4",
+        "sector": "K11",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "G4",
+        "sector": "K12",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "G#4",
+        "sector": "K13",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "A4",
+        "sector": "K14",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "A#4",
+        "sector": "K15",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "B4",
+        "sector": "K16",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "C5",
+        "sector": "K17",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "C#5",
+        "sector": "K18",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "D5",
+        "sector": "K19",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "D#5",
+        "sector": "K20",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      },
+      {
+        "note": "E5",
+        "sector": null,
+        "destination": "M · XCONEXION / global view",
+        "status": "CANDIDATE_ONLY",
+        "mode": "KNOWLEDGE_MODE_PROPOSED",
+        "legacy_mapping_changed": false
+      }
+    ],
+    "range": "G#3–E5",
+    "anchor": "C4–C5",
+    "constraints": [
+      "No alteration to existing sound/solfege/EN/ES/PT/Tripiano or note mappings",
+      "Outer notes remain musical only in existing modes",
+      "Knowledge mode requires separate explicit authorization and event namespace",
+      "No assessment or GREEN from note selection",
+      "Verify actual Hybrid default and M1–M4 identities",
+      "No forced navigation"
+    ],
+    "sources": [
+      "MIRROR",
+      "MIRROR_JS"
+    ]
+  },
+  "next_elo": {
+    "id": "MR006-I01",
+    "scope": "MR-006 overview/association map, reuse academy manifest and existing chapter navigation; verify whether presentation already exists before patch",
+    "acceptance": [
+      "Exactly ten unique class IDs from existing manifest; QWS extra not class",
+      "Preserve original chapter order and source order as separate metadata",
+      "Show VERB and nine ACCESSORIES as pedagogical organization, not absolute linguistic rule; preserve language-specific differences",
+      "Reuse existing chapter stack/content engine; no duplicate corpus or routes",
+      "Explicit learner-selected navigation and return to context; no NICK prerequisite",
+      "No attempt, evidence, Green Pass, assessment or PATITA authority change",
+      "EN/ES/PT labels and audio language verified independently; responsive keyboard/mobile tests",
+      "Regression of chapter navigation and EXPERIENCE/DNA; relevant CI plus human review before production"
+    ]
+  },
+  "persistence_proposal": {
+    "directory": "docs/intelligence/",
+    "files": [
+      "JAGUAR-KIM-360.md",
+      "JAGUAR-KIM-360.json"
+    ],
+    "mode": "proposed docs-only governance addition after review; no remote write performed"
+  },
+  "validation": {
+    "sectors": 20,
+    "units": 113,
+    "unique_units": 113,
+    "remote_writes": false,
+    "runtime_changes": false,
+    "new_unit_audits": 0,
+    "unit_reviews": 1,
+    "remaining_not_verified": 112,
+    "remote_modified": false,
+    "runtime_modified": false
+  },
+  "prior_checkpoint": {
+    "file": "JAGUAR-KIM-360.json",
+    "sha256": "591d5d3d637f93f9b89d5c09d1cb139dd77d69d1f63224def132a88a6dfc66be"
+  },
+  "unit_review": {
+    "id": "J-RIP-03.2-K02-MR-006",
+    "date": "2026-12-02",
+    "status": "REVIEWED",
+    "implementation_status": "NOT_IMPLEMENTED",
+    "human_homologation": false,
+    "source": {
+      "file": "STRUCTURE-KIND OF WORDS.docx",
+      "sha256": "99c63e41b4bb3ad74133dbf8a272993494fcef1cd4cd398b8f0ed2256aaf553c",
+      "editorial_page": 9,
+      "paragraph_0based": [
+        177,
+        203
+      ],
+      "next_anchor": 204,
+      "table": "TBL-004",
+      "table_index_0based": 3,
+      "findings": [
+        "Ten classes; VERBS central in method; nine ACCESSORIES studied in relation to verbs",
+        "Completion prompts for class examples; original table divides VERBS and ACCESSORIES",
+        "VERBS table groups Quality & State, Movement, Action, Existence and simple/perfect periods; MR-007 handles five functions in depth"
+      ],
+      "source_order": [
+        "verb",
+        "noun",
+        "article",
+        "pronoun",
+        "adjective",
+        "adverb",
+        "preposition",
+        "conjunction",
+        "numeral",
+        "interjection"
+      ]
+    },
+    "branches": {
+      "main": "e6a2340f11c8f54e185269108423895099da3a32",
+      "upgrade/verbs-dna-101": "e6a2340f11c8f54e185269108423895099da3a32",
+      "jaguar/piano-stage-v0.1": "8ff1949f2cd09fdb076de4ca9d66d2577e0f6199",
+      "journey-v51-network-preview": "cedee034aab79bc5b6fa40708aea8206f3147369",
+      "jaguar/animated-siyayo-journey-v0.1": "6d0b63837264bd12490609fe67ab281eebb15638",
+      "jaguar/master-vip-modular-site-print-20261026": "eb987a744066a78d64756db5e785cc9cd700d3c8",
+      "jaguar/cross-project-registry-xpr03-h14-supervision-20261025": "39b81289f1a05479701343325640b31bc7ded02b"
+    },
+    "chapter_crossmap": [
+      {
+        "kind": "noun",
+        "chapter": 1,
+        "slug": "nouns",
+        "title": "NOUN",
+        "sector": "K11",
+        "toro_links": 4,
+        "blob_sha": "c64d2bc0f537c13dfc323a6cfadb621786e2f519",
+        "path": "chapters/01-nouns/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "pronoun",
+        "chapter": 2,
+        "slug": "pronouns",
+        "title": "PRONOUN",
+        "sector": "K12",
+        "toro_links": 5,
+        "blob_sha": "753f374a85d7250ef199fcdefa72918a8abdc548",
+        "path": "chapters/02-pronouns/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "verb",
+        "chapter": 3,
+        "slug": "verbs",
+        "title": "VERB",
+        "sector": "K03–K10; K20",
+        "toro_links": 7,
+        "blob_sha": "a2c1e30944904cc50a75cc33b3222bb6d9e41d0b",
+        "path": "chapters/03-verbs/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "adjective",
+        "chapter": 4,
+        "slug": "adjectives",
+        "title": "ADJECTIVE",
+        "sector": "K14",
+        "toro_links": 8,
+        "blob_sha": "e0bdfa52c9e2c44e47d43092101117acbe990f36",
+        "path": "chapters/04-adjectives/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "adverb",
+        "chapter": 5,
+        "slug": "adverbs",
+        "title": "ADVERB",
+        "sector": "K15",
+        "toro_links": 8,
+        "blob_sha": "116f48d5962c55e528dae7a152dd157e3b25e404",
+        "path": "chapters/05-adverbs/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "article",
+        "chapter": 6,
+        "slug": "articles",
+        "title": "ARTICLE",
+        "sector": "K13",
+        "toro_links": 7,
+        "blob_sha": "3876108c254caf7b4dfb720c6135f19a6fb74af7",
+        "path": "chapters/06-articles/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "preposition",
+        "chapter": 7,
+        "slug": "prepositions",
+        "title": "PREPOSITION",
+        "sector": "K16",
+        "toro_links": 7,
+        "blob_sha": "b42e61dbbc32b62c2aea573781712fefdafdd224",
+        "path": "chapters/07-prepositions/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "conjunction",
+        "chapter": 8,
+        "slug": "conjunctions",
+        "title": "CONJUNCTION",
+        "sector": "K17",
+        "toro_links": 9,
+        "blob_sha": "a5b099828e428f88a1603be1fdca20cb1c7fc4d6",
+        "path": "chapters/08-conjunctions/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "interjection",
+        "chapter": 9,
+        "slug": "interjections",
+        "title": "INTERJECTION",
+        "sector": "K19",
+        "toro_links": 7,
+        "blob_sha": "e8574df24d8754161023368cc6a1fda99e636c42",
+        "path": "chapters/09-interjections/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "numeral",
+        "chapter": 10,
+        "slug": "numerals",
+        "title": "NUMERAL",
+        "sector": "K18",
+        "toro_links": 4,
+        "blob_sha": "ef9709e9166977395144d39c4d7a1d575e50a45d",
+        "path": "chapters/10-numerals/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "qw",
+        "chapter": 11,
+        "slug": "interrogative-words",
+        "title": "QWS",
+        "sector": "K05",
+        "toro_links": 5,
+        "blob_sha": "99b0a76d4c9a4a32494a85f2a60afd5fbbc8e3f1",
+        "path": "chapters/11-interrogative-words/chapter.json",
+        "sections": 10,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      }
+    ],
+    "components": [
+      {
+        "path": "data/academy.json",
+        "blob_sha": "e9dd3c3bb79377a3fe837f8a79a808598a95b750",
+        "observation": "10 chapters + QW extra; en/es/pt order"
+      },
+      {
+        "path": "data/navigation.json",
+        "blob_sha": "e243dc3708fccdf17a704d29ddabccc809035c64",
+        "observation": "Existing ROOTS/VERBS/WORDS/QUESTIONS ring; concept navigation"
+      },
+      {
+        "path": "js/app.js",
+        "blob_sha": "b3886f6d0336e5a71459a9cd83f940901c12eb9b",
+        "observation": "Existing chapter stack and loadChapter; reuse rather than clone"
+      },
+      {
+        "path": "js/verb-explorer-gear-study.js",
+        "blob_sha": "0ce2ad585e6e11cd99b3fee9e8cf1dbef736d97d",
+        "observation": "Ten-class study adapter; does not submit evidence"
+      },
+      {
+        "path": "data/learning/references/master-vip-verb-functions-v0.1.json",
+        "blob_sha": "f334d4f16a5ef10d87092077c1abd892c8e1c788",
+        "observation": "Five functions source reference; no assessment authority"
+      }
+    ],
+    "gaps": [
+      {
+        "id": "MR006-G01",
+        "status": "OPEN",
+        "detail": "Verify actual chapter navigation and presence of explicit VERBS/ACCESSORIES overview in browser; absence not established by partial app.js inspection."
+      },
+      {
+        "id": "MR006-G02",
+        "status": "OPEN",
+        "detail": "Original completion activities require authored EN/ES/PT examples and independent review; do not assume equivalent exercises absent or present in GEAR."
+      },
+      {
+        "id": "MR006-G03",
+        "status": "OPEN",
+        "detail": "Separate studied language, explanation language, example language and speech locale; grammarSpeech pt is intentional possibility, not automatic bug."
+      },
+      {
+        "id": "MR006-G04",
+        "status": "OPEN",
+        "detail": "Master print/A5 semantic and editorial fidelity, share/print and exact route not verified this turn."
+      },
+      {
+        "id": "MR006-G05",
+        "status": "OPEN",
+        "detail": "Journey/Pianinho receivers and return state untested; no automatic navigation or reassignment of notes."
+      },
+      {
+        "id": "MR006-G06",
+        "status": "OPEN",
+        "detail": "Visual and runtime regression tests not executed; preserve prior Corpus Integrity schema issue."
+      }
+    ],
+    "increment": {
+      "id": "MR006-I01",
+      "status": "READY_FOR_DESIGN_REVIEW",
+      "scope": "MR-006 overview/association map, reuse academy manifest and existing chapter navigation; verify whether presentation already exists before patch",
+      "candidate_files": [
+        "data/academy.json",
+        "js/app.js"
+      ],
+      "no_patch_if_already_satisfied": true,
+      "acceptance": [
+        "Exactly ten unique class IDs from existing manifest; QWS extra not class",
+        "Preserve original chapter order and source order as separate metadata",
+        "Show VERB and nine ACCESSORIES as pedagogical organization, not absolute linguistic rule; preserve language-specific differences",
+        "Reuse existing chapter stack/content engine; no duplicate corpus or routes",
+        "Explicit learner-selected navigation and return to context; no NICK prerequisite",
+        "No attempt, evidence, Green Pass, assessment or PATITA authority change",
+        "EN/ES/PT labels and audio language verified independently; responsive keyboard/mobile tests",
+        "Regression of chapter navigation and EXPERIENCE/DNA; relevant CI plus human review before production"
+      ],
+      "runtime_authorized": false
+    },
+    "portal_candidates": [
+      {
+        "surface": "Golden Seed Journey",
+        "scene": "W4",
+        "destination": "CHAPTERS_QWS",
+        "status": "CANDIDATE",
+        "return_required": true
+      },
+      {
+        "surface": "Pianinho/Frondosa",
+        "destination": "K02 overview",
+        "status": "CANDIDATE",
+        "musical_mapping_changed": false
+      }
+    ],
+    "responsibilities": {
+      "lead": [
+        "07 CORPUS GUARDIAN",
+        "05 LANGUAGE MASTER",
+        "06 GRAMMAR ENGINE"
+      ],
+      "integration": [
+        "21 XCONEXION",
+        "13 UI ARCHITECT",
+        "14 INTERACTION ENGINE"
+      ],
+      "verification": [
+        "04 COHERENCE GUARDIAN",
+        "18 TEST GUARDIAN",
+        "19 REGRESSION GUARDIAN",
+        "24 RECURSIVE AUDITOR"
+      ],
+      "manager": "JAGUAR KIM-360",
+      "learning_authority": "XESPIRITO diagnostic and learner choice; no contract authority change"
+    },
+    "remote_modified": false,
+    "runtime_modified": false,
+    "tests": {
+      "documentary": "PASS",
+      "browser": "NOT_RUN",
+      "CI": "NOT_RUN"
+    },
+    "persistence": {
+      "mode": "prepare only",
+      "proposed_branch": "jaguar/kim360-governance-20261202",
+      "base": "review current governance ancestry before selecting base; do not merge stale branch into main",
+      "directory": "docs/intelligence/",
+      "required_review": "check collisions and source hashes; no private source or full corpus upload",
+      "remote_write": false
+    }
+  }
+}
