@@ -1,0 +1,130 @@
+{
+  "id": "KIM-ARCHITECTURAL-EVOLUTION-GATE",
+  "version": "1.0.0",
+  "date": "2026-12-02",
+  "status": "AUTHOR_APPROVED_DOCUMENTARY_ONLY",
+  "authorization": {
+    "scope": "create governance documentation only",
+    "branch": "jaguar/kim360-governance-20261202",
+    "allowed_paths": [
+      "docs/intelligence/KIM-ARCHITECTURAL-EVOLUTION-GATE.json",
+      "docs/intelligence/KIM-ARCHITECTURAL-EVOLUTION-GATE.md",
+      "docs/intelligence/J-RIP-03.2-K02-MR-006.md",
+      "docs/intelligence/J-RIP-03.2-K02-MR-006.json"
+    ],
+    "main_write": false,
+    "runtime_write": false,
+    "merge": false,
+    "production_deployment": false,
+    "private_source_upload": false,
+    "previous_denial": "Historical write was denied; fresh explicit user authorization now covers contextualized documentary records only; tool-level approvals still required."
+  },
+  "baseline": {
+    "governance": "f7dc634c96826e03d72bbaad70b8d6bedc45d8a4",
+    "main": "e6a2340f11c8f54e185269108423895099da3a32",
+    "xpr03": "39b81289f1a05479701343325640b31bc7ded02b",
+    "ancestry": "diverged; no automatic merge"
+  },
+  "preserve": [
+    "ROOTS",
+    "REG-01",
+    "REG-02",
+    "REG-03",
+    "XPR",
+    "SEEK",
+    "TORO",
+    "24+ specialized responsibilities",
+    "all motors and contracts",
+    "PATITA observation",
+    "learner choice",
+    "JAGUAR system evolution",
+    "XESPIRITO learning evolution",
+    "HOW TO DO",
+    "HOW TO RECORD",
+    "HOW TO SHOW",
+    "HOW TO MAKE",
+    "HOW TO CHECK",
+    "HOW TO SPEAK"
+  ],
+  "directives": [
+    {
+      "id": "KIM-GOV-01",
+      "status": "HOMOLOGATED",
+      "rule": "Separate historical facts/restrictions from current explicit authorization, exact branch/path scope, permanent safeguards and actual evidence. Historical remote_modified=false means no remote modification in that historical session; it does not prohibit a later authorized archival write. Preserve original record; label historical fields; never override current refusal or tool approval."
+    },
+    {
+      "id": "KIM-ARCH-01",
+      "status": "HOMOLOGATED",
+      "rule": "INDEX is a replaceable entry role, not the identity of a pedagogical component. CHAPTERS & QWS is a specialized surface currently serving as provisional INDEX. Golden Seed Journey is the future welcome INDEX, subject to readiness and separate authorization. K01–K20 and 113 MR units are the integrative knowledge axis, not 20 apps or mandatory sequential steps. VERBS & ACCESSORIES is pedagogical organization; QWS transversal. Preserve existing routes and return context; cross-sector portals remain candidates until tested."
+    },
+    {
+      "id": "KIM-OPS-01",
+      "status": "HOMOLOGATED",
+      "rule": "Prefer small reversible improvements to existing MAIN components; no parallel implementation laboratory by default. Use temporary checkout/test of the exact candidate, not duplicate product. Read current MAIN and dependencies first, test before authorized publication, verify post-deploy, record commit and evidence. High-risk changes may require justified isolation. Never publish unverified code or infer authorization from the policy itself."
+    }
+  ],
+  "surfaces": {
+    "chapters_qws": {
+      "identity": "CHAPTERS & QWS",
+      "current_role": "PROVISIONAL_INDEX",
+      "future_role": "SPECIALIZED_K02_K05_SURFACE",
+      "route_migration": "NOT_AUTHORIZED"
+    },
+    "golden_seed_journey": {
+      "future_role": "WELCOME_INDEX",
+      "status": "PLANNED_NOT_DEPLOYED"
+    },
+    "knowledge": {
+      "sectors": 20,
+      "editorial_units": 113,
+      "aliases": "K01–K20",
+      "source_ids": "preserve ROOT/MR"
+    },
+    "master_vip": "deep study and authorized SHARE/PRINT A4; independent surface",
+    "a5": "revisable summary",
+    "pianinho_frondosa": "optional associative surfaces; no remapping notes",
+    "verb_dna_experience": "preserve engines and free exploration"
+  },
+  "next_increment": {
+    "id": "MR006-I02",
+    "revision": "DIRECT_EVOLUTION",
+    "status": "PREPARED_NOT_AUTHORIZED_FOR_RUNTIME",
+    "scope": "Improve existing CHAPTERS & QWS as portable K02 representation; no INDEX replacement now. Inspect existing UI first; no duplicate navigation or corpus; compact grouping rather than nine repeated labels if supported by actual design. Preserve chapter order and original source order separately; QWS remains transversal.",
+    "candidate_paths": [
+      "index.html",
+      "js/app.js",
+      "css/style.css"
+    ],
+    "candidate_paths_not_mandatory": true,
+    "source_manifest": "data/academy.json",
+    "acceptance": [
+      "read latest MAIN and compare baseline",
+      "inspect real UI before patch",
+      "ten unique classes plus QWS extra",
+      "existing Content Engine and 11 routes preserved",
+      "no NICK or assessment changes",
+      "EN/ES/PT labels and speech verified independently",
+      "mobile/desktop keyboard and accessibility",
+      "DNA 101 and EXPERIENCE S1–S4 regression",
+      "existing Corpus Integrity schema issue distinguished",
+      "exact candidate tested before separately authorized MAIN publication",
+      "post-deploy verification and rollback reference"
+    ],
+    "prior_evidence": {
+      "isolated_renderer": "PASS reported MR006-I01/I02",
+      "full_checkout": "BLOCKED DNS github.com",
+      "real_browser": "BLOCKED RPC DEADLINE_EXCEEDED",
+      "integral_regression": "NOT_RUN"
+    },
+    "execution": "Use CODEX or other environment with complete checkout if current environment remains blocked; no permanent parallel lab required."
+  },
+  "history": {
+    "records": [
+      "J-RIP-03.2-K02-MR-006.md",
+      "J-RIP-03.2-K02-MR-006.json"
+    ],
+    "interpretation": "Historical status, tests and flags describe original audit; append or wrap current authorization without rewriting historical evidence.",
+    "prior_manager": "JAGUAR-KIM-360-v0.2.json"
+  },
+  "evidence_policy": "Actual commit SHAs verified after write; do not predeclare success."
+}
