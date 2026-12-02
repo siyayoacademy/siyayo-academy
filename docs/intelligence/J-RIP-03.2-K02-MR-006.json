@@ -1,0 +1,340 @@
+{
+  "id": "J-RIP-03.2-K02-MR-006-ARCHIVE",
+  "version": "1.0.0",
+  "archived_date": "2026-12-02",
+  "current_authorization": {
+    "scope": "documentary persistence only",
+    "branch": "jaguar/kim360-governance-20261202",
+    "gate": "KIM-ARCHITECTURAL-EVOLUTION-GATE.json",
+    "main_write": false,
+    "runtime_write": false,
+    "merge": false,
+    "production_deployment": false
+  },
+  "historical_interpretation": "All fields in historical_record describe the original audit only, including remote_modified=false, persistence.remote_write=false, runtime_authorized=false and test status. The current authorized archive operation does not change the past or authorize runtime.",
+  "next_increment": {
+    "id": "MR006-I02",
+    "status": "PREPARED_NOT_AUTHORIZED_FOR_RUNTIME",
+    "contract": "KIM-ARCHITECTURAL-EVOLUTION-GATE.json"
+  },
+  "historical_record": {
+    "id": "J-RIP-03.2-K02-MR-006",
+    "date": "2026-12-02",
+    "status": "REVIEWED",
+    "implementation_status": "NOT_IMPLEMENTED",
+    "human_homologation": false,
+    "source": {
+      "file": "STRUCTURE-KIND OF WORDS.docx",
+      "sha256": "99c63e41b4bb3ad74133dbf8a272993494fcef1cd4cd398b8f0ed2256aaf553c",
+      "editorial_page": 9,
+      "paragraph_0based": [
+        177,
+        203
+      ],
+      "next_anchor": 204,
+      "table": "TBL-004",
+      "table_index_0based": 3,
+      "findings": [
+        "Ten classes; VERBS central in method; nine ACCESSORIES studied in relation to verbs",
+        "Completion prompts for class examples; original table divides VERBS and ACCESSORIES",
+        "VERBS table groups Quality & State, Movement, Action, Existence and simple/perfect periods; MR-007 handles five functions in depth"
+      ],
+      "source_order": [
+        "verb",
+        "noun",
+        "article",
+        "pronoun",
+        "adjective",
+        "adverb",
+        "preposition",
+        "conjunction",
+        "numeral",
+        "interjection"
+      ]
+    },
+    "branches": {
+      "main": "e6a2340f11c8f54e185269108423895099da3a32",
+      "upgrade/verbs-dna-101": "e6a2340f11c8f54e185269108423895099da3a32",
+      "jaguar/piano-stage-v0.1": "8ff1949f2cd09fdb076de4ca9d66d2577e0f6199",
+      "journey-v51-network-preview": "cedee034aab79bc5b6fa40708aea8206f3147369",
+      "jaguar/animated-siyayo-journey-v0.1": "6d0b63837264bd12490609fe67ab281eebb15638",
+      "jaguar/master-vip-modular-site-print-20261026": "eb987a744066a78d64756db5e785cc9cd700d3c8",
+      "jaguar/cross-project-registry-xpr03-h14-supervision-20261025": "39b81289f1a05479701343325640b31bc7ded02b"
+    },
+    "chapter_crossmap": [
+      {
+        "kind": "noun",
+        "chapter": 1,
+        "slug": "nouns",
+        "title": "NOUN",
+        "sector": "K11",
+        "toro_links": 4,
+        "blob_sha": "c64d2bc0f537c13dfc323a6cfadb621786e2f519",
+        "path": "chapters/01-nouns/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "pronoun",
+        "chapter": 2,
+        "slug": "pronouns",
+        "title": "PRONOUN",
+        "sector": "K12",
+        "toro_links": 5,
+        "blob_sha": "753f374a85d7250ef199fcdefa72918a8abdc548",
+        "path": "chapters/02-pronouns/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "verb",
+        "chapter": 3,
+        "slug": "verbs",
+        "title": "VERB",
+        "sector": "K03–K10; K20",
+        "toro_links": 7,
+        "blob_sha": "a2c1e30944904cc50a75cc33b3222bb6d9e41d0b",
+        "path": "chapters/03-verbs/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "adjective",
+        "chapter": 4,
+        "slug": "adjectives",
+        "title": "ADJECTIVE",
+        "sector": "K14",
+        "toro_links": 8,
+        "blob_sha": "e0bdfa52c9e2c44e47d43092101117acbe990f36",
+        "path": "chapters/04-adjectives/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "adverb",
+        "chapter": 5,
+        "slug": "adverbs",
+        "title": "ADVERB",
+        "sector": "K15",
+        "toro_links": 8,
+        "blob_sha": "116f48d5962c55e528dae7a152dd157e3b25e404",
+        "path": "chapters/05-adverbs/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "article",
+        "chapter": 6,
+        "slug": "articles",
+        "title": "ARTICLE",
+        "sector": "K13",
+        "toro_links": 7,
+        "blob_sha": "3876108c254caf7b4dfb720c6135f19a6fb74af7",
+        "path": "chapters/06-articles/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "preposition",
+        "chapter": 7,
+        "slug": "prepositions",
+        "title": "PREPOSITION",
+        "sector": "K16",
+        "toro_links": 7,
+        "blob_sha": "b42e61dbbc32b62c2aea573781712fefdafdd224",
+        "path": "chapters/07-prepositions/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "conjunction",
+        "chapter": 8,
+        "slug": "conjunctions",
+        "title": "CONJUNCTION",
+        "sector": "K17",
+        "toro_links": 9,
+        "blob_sha": "a5b099828e428f88a1603be1fdca20cb1c7fc4d6",
+        "path": "chapters/08-conjunctions/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "interjection",
+        "chapter": 9,
+        "slug": "interjections",
+        "title": "INTERJECTION",
+        "sector": "K19",
+        "toro_links": 7,
+        "blob_sha": "e8574df24d8754161023368cc6a1fda99e636c42",
+        "path": "chapters/09-interjections/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "numeral",
+        "chapter": 10,
+        "slug": "numerals",
+        "title": "NUMERAL",
+        "sector": "K18",
+        "toro_links": 4,
+        "blob_sha": "ef9709e9166977395144d39c4d7a1d575e50a45d",
+        "path": "chapters/10-numerals/chapter.json",
+        "sections": 6,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      },
+      {
+        "kind": "qw",
+        "chapter": 11,
+        "slug": "interrogative-words",
+        "title": "QWS",
+        "sector": "K05",
+        "toro_links": 5,
+        "blob_sha": "99b0a76d4c9a4a32494a85f2a60afd5fbbc8e3f1",
+        "path": "chapters/11-interrogative-words/chapter.json",
+        "sections": 10,
+        "grammar_speech_language": "pt",
+        "status": "STRUCTURAL_MATCH_NOT_RUNTIME_TESTED"
+      }
+    ],
+    "components": [
+      {
+        "path": "data/academy.json",
+        "blob_sha": "e9dd3c3bb79377a3fe837f8a79a808598a95b750",
+        "observation": "10 chapters + QW extra; en/es/pt order"
+      },
+      {
+        "path": "data/navigation.json",
+        "blob_sha": "e243dc3708fccdf17a704d29ddabccc809035c64",
+        "observation": "Existing ROOTS/VERBS/WORDS/QUESTIONS ring; concept navigation"
+      },
+      {
+        "path": "js/app.js",
+        "blob_sha": "b3886f6d0336e5a71459a9cd83f940901c12eb9b",
+        "observation": "Existing chapter stack and loadChapter; reuse rather than clone"
+      },
+      {
+        "path": "js/verb-explorer-gear-study.js",
+        "blob_sha": "0ce2ad585e6e11cd99b3fee9e8cf1dbef736d97d",
+        "observation": "Ten-class study adapter; does not submit evidence"
+      },
+      {
+        "path": "data/learning/references/master-vip-verb-functions-v0.1.json",
+        "blob_sha": "f334d4f16a5ef10d87092077c1abd892c8e1c788",
+        "observation": "Five functions source reference; no assessment authority"
+      }
+    ],
+    "gaps": [
+      {
+        "id": "MR006-G01",
+        "status": "OPEN",
+        "detail": "Verify actual chapter navigation and presence of explicit VERBS/ACCESSORIES overview in browser; absence not established by partial app.js inspection."
+      },
+      {
+        "id": "MR006-G02",
+        "status": "OPEN",
+        "detail": "Original completion activities require authored EN/ES/PT examples and independent review; do not assume equivalent exercises absent or present in GEAR."
+      },
+      {
+        "id": "MR006-G03",
+        "status": "OPEN",
+        "detail": "Separate studied language, explanation language, example language and speech locale; grammarSpeech pt is intentional possibility, not automatic bug."
+      },
+      {
+        "id": "MR006-G04",
+        "status": "OPEN",
+        "detail": "Master print/A5 semantic and editorial fidelity, share/print and exact route not verified this turn."
+      },
+      {
+        "id": "MR006-G05",
+        "status": "OPEN",
+        "detail": "Journey/Pianinho receivers and return state untested; no automatic navigation or reassignment of notes."
+      },
+      {
+        "id": "MR006-G06",
+        "status": "OPEN",
+        "detail": "Visual and runtime regression tests not executed; preserve prior Corpus Integrity schema issue."
+      }
+    ],
+    "increment": {
+      "id": "MR006-I01",
+      "status": "READY_FOR_DESIGN_REVIEW",
+      "scope": "MR-006 overview/association map, reuse academy manifest and existing chapter navigation; verify whether presentation already exists before patch",
+      "candidate_files": [
+        "data/academy.json",
+        "js/app.js"
+      ],
+      "no_patch_if_already_satisfied": true,
+      "acceptance": [
+        "Exactly ten unique class IDs from existing manifest; QWS extra not class",
+        "Preserve original chapter order and source order as separate metadata",
+        "Show VERB and nine ACCESSORIES as pedagogical organization, not absolute linguistic rule; preserve language-specific differences",
+        "Reuse existing chapter stack/content engine; no duplicate corpus or routes",
+        "Explicit learner-selected navigation and return to context; no NICK prerequisite",
+        "No attempt, evidence, Green Pass, assessment or PATITA authority change",
+        "EN/ES/PT labels and audio language verified independently; responsive keyboard/mobile tests",
+        "Regression of chapter navigation and EXPERIENCE/DNA; relevant CI plus human review before production"
+      ],
+      "runtime_authorized": false
+    },
+    "portal_candidates": [
+      {
+        "surface": "Golden Seed Journey",
+        "scene": "W4",
+        "destination": "CHAPTERS_QWS",
+        "status": "CANDIDATE",
+        "return_required": true
+      },
+      {
+        "surface": "Pianinho/Frondosa",
+        "destination": "K02 overview",
+        "status": "CANDIDATE",
+        "musical_mapping_changed": false
+      }
+    ],
+    "responsibilities": {
+      "lead": [
+        "07 CORPUS GUARDIAN",
+        "05 LANGUAGE MASTER",
+        "06 GRAMMAR ENGINE"
+      ],
+      "integration": [
+        "21 XCONEXION",
+        "13 UI ARCHITECT",
+        "14 INTERACTION ENGINE"
+      ],
+      "verification": [
+        "04 COHERENCE GUARDIAN",
+        "18 TEST GUARDIAN",
+        "19 REGRESSION GUARDIAN",
+        "24 RECURSIVE AUDITOR"
+      ],
+      "manager": "JAGUAR KIM-360",
+      "learning_authority": "XESPIRITO diagnostic and learner choice; no contract authority change"
+    },
+    "remote_modified": false,
+    "runtime_modified": false,
+    "tests": {
+      "documentary": "PASS",
+      "browser": "NOT_RUN",
+      "CI": "NOT_RUN"
+    },
+    "persistence": {
+      "mode": "prepare only",
+      "proposed_branch": "jaguar/kim360-governance-20261202",
+      "base": "review current governance ancestry before selecting base; do not merge stale branch into main",
+      "directory": "docs/intelligence/",
+      "required_review": "check collisions and source hashes; no private source or full corpus upload",
+      "remote_write": false
+    }
+  }
+}
