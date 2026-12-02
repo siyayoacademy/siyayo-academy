@@ -1,0 +1,9 @@
+# MR006-I02 · DIRECT EVOLUTION — PERAÍ
+Date: 2026-12-02.
+Current author authorization: develop the scoped K02 CHAPTERS & QWS increment for MAIN; commit and publish only after all acceptance criteria pass. Governance evidence recording authorized. This later conditional authorization does not retroactively change the documentary-only Architectural Evolution Gate.
+## Observed
+MAIN e6a2340f11c8f54e185269108423895099da3a32; governance before this record ad7da00c7d9b3575741da7656a518ff7f520e0ad. Gate read from branch. Local command git ls-remote https://github.com/siyayoacademy/siyayo-academy.git refs/heads/main failed exit 128: Could not resolve host: github.com. Full checkout unavailable. No complete runtime tests executed this session. Prior isolated renderer PASS is historical evidence only, not an integration pass.
+## Decision
+PERAÍ / BLOCKED_FULL_CHECKOUT. No runtime modification, MAIN commit, merge or production publication performed. Do not apply prior repetitive-label patch automatically. Preserve provisional INDEX, existing Content Engine, ten classes + transversal QWS, all eleven destinations, ROOTS, REG-01/02/03, XPR, all engines and assessment boundaries.
+## Next execution
+Use an available full checkout (e.g. CODEX) of latest MAIN. Inspect actual CHAPTERS & QWS UI and reuse existing components; choose compact VERBS & ACCESSORIES representation if missing. Avoid parallel implementation labs. Test actual chapter navigation, mobile/desktop keyboard/accessibility, EN/ES/PT labels and speech, DNA 101 and EXPERIENCE S1–S4; isolate existing Corpus Integrity issue. Test exact candidate, verify HEAD unchanged before authorized scoped commit, verify deployment and record rollback reference. Stop if any required criterion fails or is blocked. No INDEX migration. Report evidence to KIM-360 before moving to MR-007.
