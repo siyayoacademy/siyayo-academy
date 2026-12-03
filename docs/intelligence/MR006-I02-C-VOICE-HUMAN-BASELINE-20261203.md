@@ -1,0 +1,9 @@
+# MR006-I02.C · VOICE & SOLFEGE · HUMAN BASELINE CHECK
+2026-12-03 · Author-reported human evidence · documentary only
+## Evidence
+Author explicitly confirmed in current production: EN/ES/PT speakers audible (question and response), correct language switching, and no improper assessment progress change. All five checklist items confirmed. Production reference supplied in prior checklist: https://siyayo-academy.pages.dev/verb-explorer.html?mode=experience (S2 WHAT suggested; exact scene, browser and device not independently established).
+MAIN HEAD queried before record: e6a2340f11c8f54e185269108423895099da3a32. This is a repository reference, not independently attested deployed asset hash.
+## Interpretation
+HUMAN_BASELINE_PASS. CODEX reported native synthesis-failed in both clean baseline and candidate, and no audio motor change; author evidence supports environment-specific impediment hypothesis, not proof of root cause. Exact candidate audible output remains NOT_VERIFIED. No inference of remote CI GREEN or deployment authorization.
+## Candidate gate
+Serve exact combined MR006 A/B + visual + C candidate from local checkout over HTTP; verify its identity/diff and report exact URL. Do not use production as substitute. Author repeats five checks in an operational speech environment, recording browser/device, scene/QW and observed language. Compare before/after assessment state without generating synthetic credit; no NICK required for free study. Verify no cross-language audio mismatch. If failure, preserve diagnostic evidence and distinguish environment from product. Keep NAV increment separate; no changes to voice motor without demonstrated defect and applicable authorization. Remote CI and applicable publication gates remain pending. Preserve INDEX, ROOTS, REG, XPR, PATITA, XESPIRITO, KIM-PED-01.
