@@ -14,7 +14,10 @@ with sync_playwright() as w:
  n=m=0
  for lang in ['en','es','pt']:
   for s in d['sectors']:
-   q='sector='+s['id']+'&lang='+lang;visit(q);assert page.locator('html').get_attribute('lang')==lang;assert page.locator('#heading').inner_text()==s['id']+' · '+s['label'][lang];assert page.locator('#units button').count()==len(s['units']);assert page.locator('#destinations span').count()==len(s['destinations']);n+=1
+   q='sector='+s['id']+'&lang='+lang;visit(q);assert page.locator('html').get_attribute('lang')==lang;assert page.locator('#heading').inner_text()==s['id']+' · '+s['label'][lang];assert page.locator('#units button').count()==len(s['units']);assert page.locator('#destinations span').count()==len(s['destinations'])
+   unit_label={'en':('Editorial unit','Editorial units'),'es':('Unidad editorial','Unidades editoriales'),'pt':('Unidade editorial','Unidades editoriais')}[lang][len(s['units'])!=1]
+   assert page.locator('#meta').inner_text().startswith(s['root']+' · '+str(len(s['units']))+' '+unit_label+' · ')
+   n+=1
    for u in s['units']:
     visit(q+'&unit='+u);selected=page.locator('#units button[aria-current=true]');expected=u+' · '+d['units'][u]['title'];assert selected.text_content().startswith(expected),repr((q,u,selected.text_content(),expected));assert selected.inner_text().startswith(re.sub(r'\s+',' ',expected)),repr((q,u,selected.inner_text(),expected));m+=1
  checks.update(sector_language=n,unit_language=m)

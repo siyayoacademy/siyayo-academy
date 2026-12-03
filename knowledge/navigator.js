@@ -93,7 +93,10 @@ function render() {
   if (invalid) { $('heading').textContent = '—'; $('meta').textContent = ''; return; }
   const sector = data.sectors.find(s => s.id === state.k);
   $('heading').textContent = sector.id + ' · ' + sector.label[lang];
-  $('meta').textContent = sector.root + ' · ' + sector.units.length + ' ' + c.units + ' · ' + c.source;
+  const unitLabel = sector.units.length === 1
+    ? {en:'Editorial unit',es:'Unidad editorial',pt:'Unidade editorial'}[lang]
+    : c.units;
+  $('meta').textContent = sector.root + ' · ' + sector.units.length + ' ' + unitLabel + ' · ' + c.source;
   for (const id of sector.units) {
     const u = data.units[id];
     const b = add($('units'), 'button', id + ' · ' + u.title + ' — ' + (u.review === 'REVIEWED' ? c.ok : c.review));

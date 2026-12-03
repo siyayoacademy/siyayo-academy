@@ -1373,8 +1373,14 @@ transform:
     top: 5px;
     left: 6px;
 
-    width: 72px;
-    height: 72px;
+    width: 52px;
+    height: 52px;
+  }
+
+  /* Keep the logo inside its touch target and above the chapter title. */
+  .lionsgate-logo {
+    width: 48px;
+    height: 48px;
   }
 
   .lionsgate-button .nav-icon {
