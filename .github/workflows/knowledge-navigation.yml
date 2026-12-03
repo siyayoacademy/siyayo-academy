@@ -1,0 +1,44 @@
+name: Knowledge Sector Navigator
+on:
+  push:
+    branches: [main]
+    paths: ['knowledge/**', 'scripts/knowledge/**', 'css/style.css', 'data/academy.json', '.github/workflows/knowledge-navigation.yml']
+  pull_request:
+    paths: ['knowledge/**', 'scripts/knowledge/**', 'css/style.css', 'data/academy.json', '.github/workflows/knowledge-navigation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install validation dependencies
+        run: |
+          python -m pip install jsonschema==4.25.1 playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Verify NAV-01 provenance and projection
+        run: |
+          git fetch --no-tags origin ec9f0ddbf121c488c1e505679291f4a58a4e8e00
+          git show ec9f0ddbf121c488c1e505679291f4a58a4e8e00:docs/intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.json > "$RUNNER_TEMP/NAV-01.json"
+          python scripts/knowledge/generate-projection.py "$RUNNER_TEMP/NAV-01.json" --output "$RUNNER_TEMP/sector-projection.json"
+          cmp knowledge/sector-projection.json "$RUNNER_TEMP/sector-projection.json"
+          python scripts/knowledge/validate.py
+          node --check knowledge/navigator.js
+      - name: Verify actual served checkout
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/knowledge-server.log" 2>&1 &
+          python scripts/knowledge/test-browser.py --url http://127.0.0.1:8765/knowledge/
+          python scripts/knowledge/test-integration.py --url http://127.0.0.1:8765/knowledge/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: knowledge-navigation-evidence
+          path: test-results/knowledge/
