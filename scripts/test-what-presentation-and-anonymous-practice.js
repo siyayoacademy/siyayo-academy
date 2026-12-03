@@ -26,7 +26,9 @@ const linesSource=runtime.slice(runtime.indexOf('function whatCanonicalPracticeL
 for(const language of ['en','es','pt']){
  let scrolls=0,focuses=0;
  const panel={hidden:false,dataset:{canonicalQuestion:'canonical reference'},scrollIntoView(){scrolls++;},querySelector(){return {focus(){focuses++;}};}};
- const ctx={experienceLanguage:language,experienceWordType:'verb',experiencePerspective:null,experienceTense:'present',experienceForm:'affirmative',document:{getElementById(){return panel;}},activeThinkingQuestion(x){return x.thinkingMind.find(q=>q.questionWord==='what');}};
+ // The optional Gear Study adapter is absent in this canonical-dialogue fixture.
+ // Keep the real experienceLines() lookup and provide its browser global.
+ const ctx={window:{},experienceLanguage:language,experienceWordType:'verb',experiencePerspective:null,experienceTense:'present',experienceForm:'affirmative',document:{getElementById(){return panel;}},activeThinkingQuestion(x){return x.thinkingMind.find(q=>q.questionWord==='what');}};
  vm.createContext(ctx);vm.runInContext(linesSource,ctx);
  for(const tense of ['present','past','future'])for(const mode of ['affirmative','negative','interrogative']){
   ctx.experienceTense=tense;ctx.experienceForm=mode;
@@ -54,13 +56,28 @@ for(const language of ['en','es','pt'])for(const word of ['what','which']){
  assert.equal(live.mount({...options,allowAnonymousPractice:false}),false);
  assert.equal(live.mount(options),true);assert.equal(panel.dataset.assessmentState,'anonymous-practice');
  const click=id=>container.click({target:{closest(){return {dataset:{dependencyHeadProbeSelect:id}};}}});
- const correct=word==='what'?'cook':language==='es'?'cheese':'books';click(correct);click(correct);click((meta.alternativeTokenIdsByLanguage?.[language]||meta.alternativeTokenIds).find(id=>id!==correct));
- assert.equal(feedback.dataset.result,'fail');let trace=live.getPracticeTrace();assert.equal(trace.length,3);assert.equal(trace[0].result,'pass');assert.notEqual(trace[0].occurrenceId,trace[1].occurrenceId);assert.ok(Object.isFrozen(trace));
+ // Independently audited Shopping fixtures: WHAT -> cook; WHICH -> cheese
+ // in EN/ES/PT. Do not obtain the expected head from Definition or Result.
+ const correct=word==='what'?'cook':'cheese';
+ const alternatives=meta.alternativeTokenIdsByLanguage?.[language]||meta.alternativeTokenIds;
+ assert.ok(alternatives.includes(correct),word+' '+language+' correct head must be offered');
+ const incorrect=alternatives.filter(id=>id!==correct);
+ assert.ok(incorrect.length>0,'the fixture must exercise incorrect answers');
+ click(correct);assert.equal(feedback.dataset.result,'pass');
+ click(correct);assert.equal(feedback.dataset.result,'pass');
+ for(const id of incorrect){
+  click(id);assert.equal(feedback.dataset.result,'fail',word+' '+language+' '+id);
+  const observed=live.getPracticeTrace().at(-1);
+  assert.equal(observed.selectedAlternativeId,id);assert.equal(observed.result,'fail');
+ }
+ const observationCount=2+incorrect.length;
+ let trace=live.getPracticeTrace();assert.equal(trace.length,observationCount);assert.equal(trace[0].result,'pass');assert.equal(trace[1].result,'pass');assert.notEqual(trace[0].occurrenceId,trace[1].occurrenceId);assert.equal(new Set(trace.map(r=>r.occurrenceId)).size,observationCount);assert.ok(Object.isFrozen(trace));
  assert.ok(trace.every(r=>r.evidenceProduced===false&&r.greenPass===false&&!('learnerId' in r)));
+ click('books');assert.equal(live.getPracticeTrace().length,observationCount,'historical token outside current alternatives is ignored');
  currentWord='where';click(correct);currentWord=word;currentLanguage='xx';click(correct);currentLanguage=language;
- learnerId='new nick';click(correct);assert.equal(live.getPracticeTrace().length,3);assert.equal(adaptiveCalls,0);
- learnerId=null;session={decision:{skill:'what.use.object-question',experienceId:seeds[0].id}};click(correct);assert.equal(live.getPracticeTrace().length,3);session=null;
- const old=container.__siyayoDependencyHeadProbeBinding;live.hide(document);assert.equal(container.__siyayoDependencyHeadProbeBinding,undefined);old.onEvent(trace[0]);assert.equal(live.getPracticeTrace().length,3);
+ learnerId='new nick';click(correct);assert.equal(live.getPracticeTrace().length,observationCount);assert.equal(adaptiveCalls,0);
+ learnerId=null;session={decision:{skill:'what.use.object-question',experienceId:seeds[0].id}};click(correct);assert.equal(live.getPracticeTrace().length,observationCount);session=null;
+ const old=container.__siyayoDependencyHeadProbeBinding;live.hide(document);assert.equal(container.__siyayoDependencyHeadProbeBinding,undefined);old.onEvent(trace[0]);assert.equal(live.getPracticeTrace().length,observationCount);assert.equal(adaptiveCalls,0);
 }
 console.log('PASS: WHAT LINES + Preparing canonical responses EN/ES/PT; anonymous Shopping WHAT/WHICH observations isolated from Evidence/Green and stale identity/context.');
 

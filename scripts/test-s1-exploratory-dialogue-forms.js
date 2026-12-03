@@ -2,6 +2,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
 const corpus = JSON.parse(fs.readFileSync(path.join(root, 'data/learning/experience-seeds.json'), 'utf8'));
@@ -29,5 +30,23 @@ for (const tense of ['present', 'past', 'future']) {
 }
 const runtime = fs.readFileSync(path.join(root, 'js/verb-explorer.js'), 'utf8');
 assert.ok(runtime.includes('question.dialogueForms?.[experienceTense]?.[experienceForm]'), 'Lines must select the declared tense and form');
-assert.ok(runtime.includes('if(!turn)return[]'), 'Missing dialogue turn must remain absent');
+// Execute the real selector: a nested illustrative-status branch must not
+// invalidate the existing fail-closed contract for a missing ordinary turn.
+const start=runtime.indexOf('function dialogueLines('),end=runtime.indexOf('\nfunction ',start);
+assert.ok(start>=0&&end>start,'production dialogueLines must be present');
+for(const language of ['en','es','pt']){
+  const ctx={window:{},experienceLanguage:language,experienceTense:'past',experienceForm:'negative',activeThinkingQuestion:x=>x.thinkingMind[0],whatCanonicalPracticeLine:()=>[]};
+  vm.createContext(ctx);vm.runInContext(runtime.slice(start,end),ctx);
+  const what=structuredClone(shopping.thinkingMind.find(q=>q.questionWord==='what'));
+  const positive=ctx.dialogueLines({thinkingMind:[what]});
+  assert.equal(positive[0].text,what.dialogueForms.past.negative.question[language]);
+  assert.equal(positive[1].text,what.dialogueForms.past.negative.response[language]);
+  delete what.dialogueForms.past.negative;
+  assert.equal(ctx.dialogueLines({thinkingMind:[what]}).length,0,'Missing ordinary turn must remain absent');
+  const illustrative=structuredClone(corpus.items.flatMap(x=>x.thinkingMind).find(q=>q.dialogueStatus));
+  assert.ok(illustrative,'must exercise an authored illustrative question');
+  delete illustrative.dialogueForms.past;
+  const gap=ctx.dialogueLines({thinkingMind:[illustrative]});
+  assert.equal(gap.length,1);assert.equal(gap[0].noSpeech,true);assert.equal(gap[0].role,'CORPUS AUTHORING STATUS');
+}
 console.log('PASS — S1 WHY, WHERE and WHAT provide 81 grounded question/response pairs; WHAT and the WHERE location pilot are explicit targets, while WHY remains exploratory.');
