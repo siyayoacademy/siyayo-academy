@@ -1,0 +1,9 @@
+# HUMAN HOMOLOGATION · MR006-I02 / NAV-02.1 · 2026-12-03
+Author-reported candidate audio evidence and visual feedback. Documentary record only.
+MAIN checked: e6a2340f11c8f54e185269108423895099da3a32; governance prior HEAD 861f12dbfdd39136c351c140baf3a5cfbb9dd1c1.
+## Voice
+Author reports native standard browser EN/ES/PT speech correct at local candidate http://127.0.0.1:8765/verb-explorer.html?mode=experience&experience=preparing-dinner and http://127.0.0.1:8765/. Embedded CODEX browser voices Portuguese only, does not distinguish English/Spanish. Prior production baseline 5/5 remains separate. Candidate audible language checks accepted as human-reported; no independent audio recording or new explicit candidate assessment-progress confirmation. Screenshots support local URLs/UI, not audibility. Environment-specific voice discrepancy supported; root cause and relation to access failures not proved. Do not alter audio engines without demonstrated product defect.
+## Visual
+Attachments 4/5 show candidate CHAPTERS & QWS, VERBOS E ACESSÓRIOS, gold VERB highlight and taller controls; attachment 6 shows production compact list. MR006-I02 visual increment, conceptually related to K02, not proof of active portal. Embedded narrow viewport shows header/logo overlap risk; check in final gate. Attachments 7/8 show local NAV K10/K11, 20-sector grid, candidate connections inert. Author positive visual feedback; not blanket approval of all labels/public metadata or publication. Fix singular/plural (1 unidade editorial) in future small refinement if appropriate. No new runtime edits.
+## Next
+Preserve separate MR006 and NAV patches; verify exact candidate audio assessment state if needed, review visual labels and public metadata, run remote CI on exact candidate with applicable authorization before production. No automatic MR007/NAV03. No merge or deployment authorized by this documentary record.
