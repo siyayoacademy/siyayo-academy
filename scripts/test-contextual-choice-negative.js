@@ -4,6 +4,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { spawnSync } = require('child_process');
+const Ajv2020 = require('ajv/dist/2020');
 
 const ROOT = path.resolve(__dirname, '..');
 const SOURCE_PATH = path.join(ROOT, 'data/learning/experience-seeds.json');
@@ -37,20 +38,17 @@ try {
 
   const forbiddenProperty = clone(source);
   forbiddenProperty.unexpectedMetadata = true;
-  const forbiddenPath = writeFixture('forbidden-property.json', forbiddenProperty);
-  const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx';
-  const schemaResult = spawnSync(npx, [
-    '--yes',
-    'ajv-cli@5',
-    'validate',
-    '--spec=draft2020',
-    '--strict=true',
-    '-s',
-    SCHEMA_PATH,
-    '-d',
-    forbiddenPath
-  ], { cwd: ROOT, encoding: 'utf8' });
-  expectRejected('Schema guard (unexpected property)', schemaResult, 'must NOT have additional properties');
+  // Use the same strict Draft 2020-12 validator as CI without a nested npx
+  // download or platform-dependent .cmd spawning. Compilation must succeed.
+  const validate = new Ajv2020({ strict: true, allErrors: true })
+    .compile(JSON.parse(fs.readFileSync(SCHEMA_PATH, 'utf8')));
+  if (!validate(source)) throw new Error('Unmodified source must validate: '+JSON.stringify(validate.errors));
+  if (validate(forbiddenProperty)) throw new Error('Schema guard accepted unexpectedMetadata');
+  if (!validate.errors.some(error => error.keyword === 'additionalProperties' &&
+    error.instancePath === '' && error.params.additionalProperty === 'unexpectedMetadata')) {
+    throw new Error('Schema guard rejected for an unexpected reason: '+JSON.stringify(validate.errors));
+  }
+  console.log('PASS — Schema guard (unexpected property) rejected as expected.');
 
   const brokenReference = clone(source);
   const shopping = brokenReference.items.find(item => item.id === 'shopping-for-dinner');

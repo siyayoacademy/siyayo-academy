@@ -153,6 +153,7 @@ function initializeInterfaceLanguageSwitcher() {
     button.addEventListener("click", () => {
       if (!setInterfaceLanguage(button.dataset.interfaceLanguage)) return;
       renderLocalizedWelcome();
+      renderAcademyChapterStack(currentAcademyData);
     });
   });
 }
@@ -252,26 +253,57 @@ function renderAcademyChapterStack(academy) {
   const stack = document.getElementById("academyChapterStack");
   if (!stack || !academy) return;
 
+  // One explanation for the existing routes; ACCESSORIES is a pedagogical
+  // relationship, not a second taxonomy or a separate navigation surface.
+  const overview = localizedInterfaceText({
+    en: {
+      title: "VERBS & ACCESSORIES",
+      description: "In this method, explore verbs at the center and the other nine word classes in relation to them. Each language has its own patterns.",
+      qws: "QWS · Questions across the ten word classes"
+    },
+    es: {
+      title: "VERBOS Y ACCESORIOS",
+      description: "En este método, explora los verbos como centro y las otras nueve clases de palabras en relación con ellos. Cada idioma tiene sus propios patrones.",
+      qws: "QWS · Preguntas que atraviesan las diez clases de palabras"
+    },
+    pt: {
+      title: "VERBOS E ACESSÓRIOS",
+      description: "Neste método, explore os verbos como centro e as outras nove classes de palavras em relação a eles. Cada idioma tem seus próprios padrões.",
+      qws: "QWS · Perguntas que atravessam as dez classes de palavras"
+    }
+  });
+  stack.setAttribute("aria-labelledby", "academyChaptersHeading");
+  stack.removeAttribute("aria-label");
+
   const entries = [
     ...(academy.chapters ?? []).map(chapter => ({
       number: String(chapter.number).padStart(2, "0"),
       title: chapter.title,
       status: chapter.status,
-      slug: chapter.slug
+      slug: chapter.slug,
+      isVerb: chapter.slug === "verbs"
     })),
     ...(academy.extraModules ?? []).map(module => ({
       number: "QW",
       title: module.title,
       status: module.status,
-      slug: module.slug
+      slug: module.slug,
+      isQuestion: module.slug === "interrogative-words"
     }))
   ];
 
-  stack.innerHTML = entries.map(entry => {
+  stack.innerHTML = `<header class="academy-kinds-overview">
+    <h2 id="academyChaptersHeading">CHAPTERS &amp; QWS</h2>
+    <h3>${escapeHtml(overview.title)}</h3>
+    <p id="academyKindsDescription">${escapeHtml(overview.description)}</p>
+  </header>` + entries.map(entry => {
     const title = [entry.title?.en, entry.title?.es, entry.title?.pt].filter(Boolean).join(" · ");
     const active = entry.status === "active";
     const available = ["active", "ready"].includes(entry.status);
-    return `<button class="academy-chapter-link${active ? " is-active" : ""}" type="button" data-academy-chapter="${escapeHtml(entry.slug || "")}" data-status="${escapeHtml(entry.status || "")}" aria-disabled="${available ? "false" : "true"}"><span>${escapeHtml(entry.number)}</span><strong>${escapeHtml(title)}</strong></button>`;
+    const groupClass = entry.isVerb ? " academy-chapter-verb" : entry.isQuestion ? " academy-chapter-qws" : "";
+    const description = entry.isQuestion ? "academyQwsDescription" : "academyKindsDescription";
+    const separator = entry.isQuestion ? `<p class="academy-qws-description" id="academyQwsDescription">${escapeHtml(overview.qws)}</p>` : "";
+    return `${separator}<button class="academy-chapter-link${active ? " is-active" : ""}${groupClass}" type="button" data-academy-chapter="${escapeHtml(entry.slug || "")}" data-status="${escapeHtml(entry.status || "")}" aria-describedby="${description}" aria-disabled="${available ? "false" : "true"}"><span>${escapeHtml(entry.number)}</span><strong>${escapeHtml(title)}</strong></button>`;
   }).join("");
 
   stack.querySelectorAll("[data-academy-chapter]").forEach(button => {

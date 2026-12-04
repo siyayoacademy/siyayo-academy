@@ -97,7 +97,30 @@
         },
         "examples": {
           "$ref": "#/$defs/trilingualLists"
+        },
+        "exampleTense": {
+          "enum": [
+            "present",
+            "past",
+            "future"
+          ]
+        },
+        "exampleScope": {
+          "const": "retrospective-scene-narrative"
+        },
+        "assessmentAuthority": {
+          "const": false
         }
+      },
+      "dependentRequired": {
+        "exampleTense": [
+          "exampleScope",
+          "assessmentAuthority"
+        ],
+        "exampleScope": [
+          "exampleTense",
+          "assessmentAuthority"
+        ]
       }
     },
     "dialogueTurn": {
@@ -148,7 +171,10 @@
       "if": {
         "required": [
           "dialogueStatus"
-        ]
+        ],
+        "properties": {
+          "dialogueStatus": true
+        }
       },
       "then": {
         "required": [
@@ -178,8 +204,15 @@
           }
         },
         "not": {
-          "required": [
-            "assessmentTarget"
+          "anyOf": [
+            {
+              "required": ["assessmentTarget"],
+              "properties": {"assessmentTarget": true}
+            },
+            {
+              "required": ["assessmentResumeTarget"],
+              "properties": {"assessmentResumeTarget": true}
+            }
           ]
         }
       },
@@ -343,11 +376,31 @@
           "uniqueItems": true,
           "items": {
             "type": "object",
-            "required": ["originExperienceId", "skill"],
+            "required": [
+              "originExperienceId",
+              "skill"
+            ],
             "additionalProperties": false,
             "properties": {
-              "originExperienceId": {"type": "string", "minLength": 1},
-              "skill": {"type": "string", "minLength": 1}
+              "originExperienceId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "skill": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entryMode": {
+                "const": "explicit-independent-start"
+              },
+              "allowCanonicalMultiHop": {
+                "type": "boolean"
+              }
+            },
+            "dependentRequired": {
+              "allowCanonicalMultiHop": [
+                "entryMode"
+              ]
             }
           }
         },
@@ -372,8 +425,7 @@
         "dependencyFocus": {
           "type": "object",
           "required": [
-            "structureIds",
-            "defaultFocus"
+            "structureIds"
           ],
           "additionalProperties": false,
           "properties": {
@@ -381,7 +433,8 @@
               "$ref": "#/$defs/trilingual"
             },
             "defaultFocus": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "defaultFocusByLanguage": {
               "type": "object",
@@ -399,17 +452,39 @@
                   "type": "string",
                   "minLength": 1
                 }
+              },
+              "required": [
+                "en",
+                "es",
+                "pt"
+              ]
+            }
+          },
+          "anyOf": [
+            {
+              "required": [
+                "defaultFocus"
+              ],
+              "properties": {
+                "defaultFocus": true
+              }
+            },
+            {
+              "required": [
+                "defaultFocusByLanguage"
+              ],
+              "properties": {
+                "defaultFocusByLanguage": true
               }
             }
-          }
+          ]
         },
         "dependencyHeadProbe": {
           "type": "object",
           "required": [
             "structureIds",
             "targetTokenId",
-            "prompt",
-            "alternativeTokenIdsByLanguage"
+            "prompt"
           ],
           "additionalProperties": false,
           "properties": {
@@ -459,8 +534,35 @@
             },
             "targetTokenIdsByLanguage": {
               "$ref": "#/$defs/trilingual"
+            },
+            "alternativeTokenIds": {
+              "type": "array",
+              "minItems": 2,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
             }
-          }
+          },
+          "anyOf": [
+            {
+              "required": [
+                "alternativeTokenIdsByLanguage"
+              ],
+              "properties": {
+                "alternativeTokenIdsByLanguage": true
+              }
+            },
+            {
+              "required": [
+                "alternativeTokenIds"
+              ],
+              "properties": {
+                "alternativeTokenIds": true
+              }
+            }
+          ]
         },
         "pronounComparison": {
           "type": "object",
@@ -515,6 +617,94 @@
               "items": {
                 "type": "string"
               }
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cases": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/pronounComparisonCase"
+              }
+            },
+            "counterparts": {
+              "type": "object",
+              "required": [
+                "pt"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "pt": {
+                  "type": "object",
+                  "required": [
+                    "language",
+                    "grammarRole",
+                    "title",
+                    "intro",
+                    "alternatives",
+                    "cases",
+                    "doesNotClaim"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "language": {
+                      "const": "pt"
+                    },
+                    "grammarRole": {
+                      "const": "pronome-interrogativo"
+                    },
+                    "title": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "intro": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "alternatives": {
+                      "type": "array",
+                      "minItems": 2,
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "id",
+                          "label"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "label": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        }
+                      }
+                    },
+                    "cases": {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "$ref": "#/$defs/pronounComparisonCase"
+                      }
+                    },
+                    "doesNotClaim": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
             }
           }
         },
@@ -534,6 +724,118 @@
               "type": "string",
               "minLength": 1
             }
+          }
+        },
+        "presentationGrounding": {
+          "type": "object",
+          "required": [
+            "version",
+            "kind",
+            "groundedIn",
+            "tense",
+            "form",
+            "assessmentAuthority",
+            "assessmentEvidence",
+            "referenceReasonId",
+            "alternatives"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "exploratory-causal-dialogue"
+            },
+            "groundedIn": {
+              "const": "situation"
+            },
+            "tense": {
+              "const": "present"
+            },
+            "form": {
+              "const": "affirmative"
+            },
+            "assessmentAuthority": {
+              "const": false
+            },
+            "assessmentEvidence": {
+              "const": false
+            },
+            "referenceReasonId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alternatives": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "response"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "response": {
+                    "$ref": "#/$defs/trilingual"
+                  }
+                }
+              }
+            },
+            "referent": {
+              "type": "object",
+              "required": [
+                "vocabularyId",
+                "sourceQuestionWord",
+                "referenceOnly"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "vocabularyId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sourceQuestionWord": {
+                  "const": "which"
+                },
+                "referenceOnly": {
+                  "const": true
+                }
+              }
+            },
+            "questionOverride": {
+              "$ref": "#/$defs/trilingual"
+            }
+          }
+        }
+      },
+      "dependentSchemas": {
+        "presentationGrounding": {
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "assessmentTarget"
+                ],
+                "properties": {
+                  "assessmentTarget": true
+                }
+              },
+              {
+                "required": [
+                  "assessmentResumeTarget"
+                ],
+                "properties": {
+                  "assessmentResumeTarget": true
+                }
+              }
+            ]
           }
         }
       }
@@ -815,6 +1117,59 @@
           "items": {
             "$ref": "#/$defs/choiceCandidate"
           }
+        }
+      }
+    },
+    "pronounComparisonCase": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "context",
+        "gapPrompt",
+        "audioSetup",
+        "expectedAlternativeId",
+        "correctFeedback",
+        "completedQuestion",
+        "retryFeedback"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "context": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gapPrompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audioSetup": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expectedAlternativeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "correctFeedback": {
+          "type": "string",
+          "minLength": 1
+        },
+        "completedQuestion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retryFeedback": {
+          "type": "string",
+          "minLength": 1
         }
       }
     }
