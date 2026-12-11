@@ -5,7 +5,13 @@ const Focus=require('../js/adaptive-dependency-focus-view.js');
 const seeds=JSON.parse(fs.readFileSync('data/learning/experience-seeds.json','utf8')).items;
 const runtime=fs.readFileSync('js/verb-explorer.js','utf8');
 const corpora=new Map();
-for(const path of [...runtime.match(/DEPENDENCY_FOCUS_URLS=\[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map(m=>m[1])){
+// Execute the actual constant declaration, including its computed path arrays.
+const declarations=runtime.slice(0,runtime.indexOf('\nconst NOUNS_URL=')).replace(/\r\n?/g,'\n').trimEnd();
+assert.ok(declarations.includes('DEPENDENCY_FOCUS_URLS=')&&declarations.endsWith(';'),'complete production declaration');
+const paths=vm.runInNewContext(declarations+'\nDEPENDENCY_FOCUS_URLS');
+assert.ok(paths.length>0&&paths.every(p=>/^data\/learning\/dependencies\/[^/]+\.json$/.test(p)));
+assert.equal(new Set(paths).size,paths.length,'no duplicate dependency paths');
+for(const path of paths){
  const d=JSON.parse(fs.readFileSync(path,'utf8'));corpora.set(d.id,d);
 }
 let question,language='en',rendered=null;
@@ -40,8 +46,10 @@ for(const id of ['shopping-for-dinner','preparing-dinner']){
   for(const token of rendered.structure.tokens)assert.ok(Focus.resolve(rendered.structure,token.id));
   assert.ok(rendered.structure.relations.some(r=>r.dependent==='where'&&r.relation==='advmod'));
  }
- const undeclared=x.thinkingMind.find(q=>!q.dependencyFocus&&q.questionWord!=='which');
- assert.ok(undeclared,'fixture must retain at least one QWord without Dependency Focus');
+ // Negative fixture: current corpus may declare every QWord. Remove only the
+ // declaration from an independent copy; never require missing authored coverage.
+ const undeclared=JSON.parse(JSON.stringify(x.thinkingMind.find(q=>q.questionWord==='where')));
+ delete undeclared.dependencyFocus;
  question=undeclared;
  vm.runInContext('renderDependencyFocus(x)',context);
  assert.equal(surface.hidden,true,'undeclared QWord cannot display unrelated dependency fixture');

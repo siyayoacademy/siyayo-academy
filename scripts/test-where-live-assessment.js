@@ -386,8 +386,8 @@ async function verifyIndependentWhereToWhat(mode,language,completed){
   const whatQuestion=destination.thinkingMind.find(q=>q.questionWord==='what');
   const selection=env.box.SIYAYOVerbExplorerThinkingMindAssessmentSelection;
   assert.equal(await env.select(whatQuestion),false,'a hidden WHAT selection cannot replace the visible WHERE circuit');
-  env.move({questionWord:'what',experienceLanguage:language==='en'?'es':'en'});
-  assert.equal(await env.select(whatQuestion),false,'entry authority is owned by the source assessment language');
+  env.move({questionWord:'what',experienceLanguage:'fr'});
+  assert.equal(await env.select(whatQuestion),false,'unsupported language cannot authorize independent entry');
   assert.strictEqual(env.snapshot().session,original.session);
   env.move({experienceLanguage:language});
   assert.equal(await env.select({...whatQuestion,assessmentTarget:{...whatQuestion.assessmentTarget,definitionPath:'untrusted.json'}}),false);
@@ -467,12 +467,65 @@ async function verifyIndependentWhereToWhat(mode,language,completed){
   assert.equal(env.snapshot().context.evidencePackets.length,packetsBeforeRemount,'feedback remount replays no Attempt');
 }
 
+
+// Existing assessmentEntryFrom permits an explicitly selected independent target.
+// A different target language must not import origin Evidence or contract credit.
+async function verifyIndependentLanguageEntry(mode,language,targetLanguage,completed){
+  const env=await environment(mode,language,'entry-language-'+mode+'-'+language+'-'+targetLanguage+'-'+completed);
+  assert.equal(await env.select(question(local)),true);assert.equal(env.mount(),true);
+  env.button('spatial-function','location').click();env.button('location-answer','grounded-location').click();
+  env.move({currentExperienceId:destination.id});assert.equal(env.mount(),true);
+  if(completed===3)env.button('location-answer','grounded-location').click();
+  assertProgress(env,completed);
+  const origin=env.snapshot(),original=JSON.stringify({context:origin.context,trace:origin.session.trace,records:env.records()});
+  const target=destination.thinkingMind.find(q=>q.questionWord==='what');
+  assert.ok(target.assessmentEntryFrom.some(rule=>rule.skill===where.id&&rule.originExperienceId===local.id));
+  env.move({questionWord:'what',experienceLanguage:targetLanguage});
+  assert.equal(await env.select({...target,assessmentTarget:{...target.assessmentTarget,definitionPath:'untrusted.json'}}),false);
+  assert.strictEqual(env.snapshot().session,origin.session);
+  assert.equal(await env.select(target),true);
+  const independent=env.snapshot(),scope=independent.session.decision.assessmentScope;
+  assert.notStrictEqual(independent.session,origin.session);
+  assert.equal(scope.learnerId,origin.session.decision.assessmentScope.learnerId);
+  assert.equal(scope.skill,'what.use.object-question');assert.equal(scope.language,targetLanguage);
+  assert.equal(scope.originExperienceId,destination.id);
+  assert.notEqual(scope.key,origin.session.decision.assessmentScope.key);
+  assert.equal(independent.context.evidencePackets.length,0);
+  assert.equal(JSON.stringify({context:origin.context,trace:origin.session.trace,records:env.records()}),original);
+  const what=env.box.SIYAYOVerbExplorerWhatAssessmentLive;
+  assert.equal(what.mount({document:env.doc,experience:destination,language:targetLanguage}),true);
+  const button=env.doc.getElementById('whatAssessmentPanel').querySelectorAll('.what-probe-option')[0];
+  const count=env.records().length;
+  env.move({experienceLanguage:language});button.click();
+  assert.equal(independent.context.evidencePackets.length,0,'foreign display cannot submit to target scope');
+  assert.equal(env.records().length,count);
+  env.move({experienceLanguage:targetLanguage});button.click();
+  const after=env.snapshot();
+  assert.equal(after.context.evidencePackets.length,1);
+  assert.ok(after.context.evidencePackets.every(p=>env.box.AdaptiveAssessmentScope.ownsPacket(scope,p)));
+  assert.equal(env.box.AdaptivePassContractProgressView.project(after.context.passContract,after.context.evidencePackets,env.box.GreenPassProfile).completed,1);
+  const sourceBeforeReturn=JSON.stringify({context:origin.context,trace:origin.session.trace});
+  const observations=JSON.stringify(env.records());
+  assert.ok(env.records().filter(r=>r.source==='green-pass-contract').every(r=>r.context.skill===where.id),'one target answer creates no WHAT closure');
+  env.move({questionWord:'where',experienceLanguage:language});
+  assert.equal(await env.select(question(destination)),true);
+  assert.strictEqual(env.snapshot().session,origin.session);assertProgress(env,completed);
+  assert.equal(JSON.stringify({context:origin.context,trace:origin.session.trace}),sourceBeforeReturn);
+  assert.equal(JSON.stringify(env.records()),observations,'resume cannot duplicate footprints');
+  env.move({questionWord:'what',experienceLanguage:targetLanguage});
+  assert.equal(await env.select(target),true);assert.strictEqual(env.snapshot().session,independent.session);
+  assert.equal(env.snapshot().context.evidencePackets.length,1);
+  assert.equal(JSON.stringify(env.records()),observations,'target return cannot replay an Attempt');
+}
+
 async function main() {
   for (const mode of ['Node', 'browser VM']) for (const language of ['en', 'es', 'pt']) {
     await verifyReportedLanguageAndQWordSequence(mode, language);
     await verifyWhatToWherePreparing(mode, language);
     await verifyIndependentWhereToWhat(mode,language,2);
     await verifyIndependentWhereToWhat(mode,language,3);
+    for(const other of ['en','es','pt'].filter(l=>l!==language))for(const completed of [2,3])
+      await verifyIndependentLanguageEntry(mode,language,other,completed);
     const learnerId = 'where-live-' + mode + '-' + language;
     const env = await environment(mode, language, learnerId);
     assert.equal(env.mount(), false, 'grounding/identity alone does not create a Session');
@@ -616,6 +669,8 @@ async function main() {
   console.log('PASS — WHAT 2/3 Shopping → Preparing → WHERE/WHICH and other QWords hide WHAT probes, reject stale responses, explain resume-only origin entry and retain independent WHAT/WHERE Green Pass records in six language/runtime circuits; 126 real Trail display/QWord projections follow the current corpus label.');
   console.log('PASS — failed answers, stale buttons, identity/language/location drift and fresh destination startup do not fabricate competence; one footprint per occurrence and one closure per scope, with retained Shopping recovery.');
   console.log('PASS — native speech onstart, not request/error, observes audio; assistance remains WAIT across remount/reclick and cannot cross identity. No automatic NEXT or human learner claim.');
-  console.log('PASS — twelve WHERE 2/3 or 3/3 → independent WHAT Preparing 0/3 → 2/3 → Having 3/3 circuits preserve origin, language and each closure; WHERE resumes without replay. Foreign-language entry and invalid target are rejected; a failed load restores WHERE.');
+  console.log('PASS — twelve WHERE 2/3 or 3/3 → independent WHAT Preparing 0/3 → 2/3 → Having 3/3 circuits preserve origin, language and each closure; WHERE resumes without replay. Unsupported-language entry and invalid target are rejected; a failed load restores WHERE.');
 }
 main().catch(error => {console.error(error); process.exitCode = 1;});
+
+console.log('PASS — 24 independent cross-language entries (Node/browser-VM, EN/ES/PT, WHERE 2/3 and 3/3): new WHAT scope starts empty; display drift cannot credit; explicit returns recover each original Session without replay.');

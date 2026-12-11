@@ -3,12 +3,14 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 
-const source=fs.readFileSync('js/app.js','utf8');
+const rawSource=fs.readFileSync('js/app.js','utf8');
+for(const newline of ['\n','\r\n']){
+const source=rawSource.replace(/\r\n?/g,'\n').replace(/\n/g,newline).replace(/\r\n?/g,'\n');
 
 const start=source.indexOf('function buildSlides(chapterData)');
 const end=source.indexOf('/* ========================================\n   RENDER LANGUAGE LINES',start);
 assert.notEqual(start,-1,'Smart Slides must expose buildSlides()');
-assert.notEqual(end,-1,'test must isolate buildSlides() before render helpers');
+assert.ok(end>start,'test must isolate buildSlides() before render helpers');
 
 const code=source.slice(start,end);
 const sandbox=vm.createContext({console});
@@ -64,3 +66,4 @@ assert.equal(source.includes('SIYAYOLeafAssessmentTargetProvider.select('),false
   'building Smart Slides must not select a Leaf or trigger readiness');
 
 console.log('Story Assessment Leaf Smart Slide propagation: PASS — an explicitly declared assessmentLeaf survives Story item → slide construction; ordinary content gains none and construction has no selection side effect.');
+}
