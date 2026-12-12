@@ -1,0 +1,173 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "0.1.0"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "blob": {
+          "type": "string",
+          "minLength": 1
+        },
+        "projection": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ref",
+        "blob",
+        "projection"
+      ],
+      "additionalProperties": false
+    },
+    "sectors": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^K(0[1-9]|1[0-9]|20)$"
+          },
+          "root": {
+            "type": "string",
+            "pattern": "^ROOT-[0-9]{3}$"
+          },
+          "label": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "es": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pt": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "en",
+              "es",
+              "pt"
+            ],
+            "additionalProperties": false
+          },
+          "units": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^MR-(00[1-9]|0[1-9][0-9]|10[0-9]|11[0-3])$"
+            }
+          },
+          "destinations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "surface": {
+                  "enum": [
+                    "chapters",
+                    "qw",
+                    "dna",
+                    "experience",
+                    "func13",
+                    "piano",
+                    "journey",
+                    "master"
+                  ]
+                },
+                "target": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "launch": {
+                  "const": false
+                }
+              },
+              "required": [
+                "surface",
+                "target",
+                "launch"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "root",
+          "label",
+          "units",
+          "destinations"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "units": {
+      "type": "object",
+      "minProperties": 113,
+      "maxProperties": 113,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^MR-(00[1-9]|0[1-9][0-9]|10[0-9]|11[0-3])$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "sector": {
+            "type": "string",
+            "pattern": "^K(0[1-9]|1[0-9]|20)$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "review": {
+            "enum": [
+              "REVIEWED",
+              "NOT_VERIFIED"
+            ]
+          }
+        },
+        "required": [
+          "sector",
+          "title",
+          "page",
+          "review"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "source",
+    "sectors",
+    "units"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAV-02 read-only sector projection"
+}

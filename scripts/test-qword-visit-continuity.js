@@ -2,8 +2,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const code=fs.readFileSync('js/verb-explorer.js','utf8');
 const navigation=code.slice(code.indexOf('function currentPresentationSnapshot('),code.indexOf('window.SIYAYOVerbExplorerExperienceNavigation='));
-for(const word of ['which','what','why']){
- const s={selected:word,currentExperienceId:'shopping-for-dinner',experienceQuestion:0,experiences:[{id:'shopping-for-dinner',thinkingMind:[{questionWord:word}]},{id:'preparing-dinner',thinkingMind:[{questionWord:'what'},{questionWord:'which'},{questionWord:'why'}]}],window:{SIYAYOVerbExplorerThinkingMindAssessmentSelection:{invalidatePending(){}}},syncExplorerRoute(){},renderExperience(){},activeThinkingQuestion(x){return x.thinkingMind[this.experienceQuestion||0]},activeExperience(){return s.experiences.find(x=>x.id===s.currentExperienceId)}};
+for(const word of ['which','what','why'])for(const language of ['en','es','pt']){
+ const s={experienceLanguage:language,experienceChoiceLanguage:null,selected:word,currentExperienceId:'shopping-for-dinner',experienceQuestion:0,experiences:[{id:'shopping-for-dinner',thinkingMind:[{questionWord:word}]},{id:'preparing-dinner',thinkingMind:[{questionWord:'what'},{questionWord:'which'},{questionWord:'why'}]}],window:{SIYAYOVerbExplorerThinkingMindAssessmentSelection:{invalidatePending(){}}},syncExplorerRoute(){},renderExperience(){},activeThinkingQuestion(x){return x.thinkingMind[this.experienceQuestion||0]},activeExperience(){return s.experiences.find(x=>x.id===s.currentExperienceId)}};
  // Bind the same global lookup semantics as the browser runtime.
  s.activeThinkingQuestion=x=>x.thinkingMind[s.experienceQuestion];vm.createContext(s);vm.runInContext(navigation,s);
  assert.equal(s.goToExperience('preparing-dinner'),true);

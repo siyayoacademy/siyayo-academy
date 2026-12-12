@@ -2,10 +2,9 @@ const fs = require("fs");
 const vm = require("vm");
 const assert = require("assert");
 
-const appCode = fs.readFileSync(
-  "js/app.js",
-  "utf8"
-);
+const rawSource = fs.readFileSync("js/app.js", "utf8");
+for (const newline of ['\n', '\r\n']) {
+const appCode = rawSource.replace(/\r\n?/g,'\n').replace(/\n/g,newline).replace(/\r\n?/g,'\n');
 
 const materializedChoices = [];
 const rendered = [];
@@ -236,6 +235,8 @@ const renderFunctionEnd =
     "/* ========================================\n   SURFACE ACTION CHOICE EVENTS",
     renderFunctionStart
   );
+assert.ok(renderFunctionStart >= 0 && renderFunctionEnd > renderFunctionStart,
+  'extract exactly the render function before event handlers');
 const renderFunctionCode =
   appCode.slice(
     renderFunctionStart,
@@ -253,3 +254,4 @@ assert.strictEqual(
 console.log(
   "Story Surface Action Choice visual DOM rendering: OK"
 );
+}

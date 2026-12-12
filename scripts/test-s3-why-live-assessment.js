@@ -11,7 +11,8 @@ function node(tag){
     set innerHTML(value){this._html=value;this.children=[];},get innerHTML(){return this._html;},
     appendChild(child){this.children.push(child);return child;},
     insertBefore(child){this.children.push(child);return child;},
-    querySelector(){return null;},setAttribute(){},
+    querySelector(){return null;},
+    querySelectorAll(selector){return this.children.flatMap(c=>[...(c.className===selector.slice(1)?[c]:[]),...c.querySelectorAll(selector)]);},setAttribute(){},
     addEventListener(type,handler){this.handlers[type]=handler;},
     click(){if(this.handlers.click)this.handlers.click({target:this});}
   };return item;
@@ -62,8 +63,16 @@ function answer(probe,label){
   assert.ok(button,'canonical response alternative found');
   return button;
 }
-assert.equal(live.mount({document:doc,experience:seeds[1],language:'pt'}),false,
-  'S2 visit cannot mount the adopted S3 WHY probe');
+const originalSession=active.session;
+for(const exp of seeds.slice(0,2)){
+ experienceId=exp.id;
+ assert.equal(live.mount({document:doc,experience:exp,language:'pt'}),true,'S1/S2 free study stays available');
+ const free=byId.whyAssessmentPanel;
+ for(const button of free.querySelectorAll('.why-probe-option'))button.click();
+ assert.equal(attempts.length,0,'free S1/S2 responses cannot submit to S3');
+ assert.strictEqual(active.session,originalSession,'free study cannot adopt a Session');
+}
+experienceId='having-dinner';
 assert.equal(live.mount({document:doc,experience:seeds[2],language:'pt'}),true);
 let panel=byId.whyAssessmentPanel;
 assert.equal(panel.children.filter(el=>el.className==='why-contextual-reason-probe').length,2);
@@ -108,6 +117,7 @@ oldButton.click();assert.equal(attempts.length,3,'remount does not revive a deta
 answer(panel.children.find(el=>el.className==='why-contextual-reason-probe')).click();
 assert.equal(attempts.length,4);assert.equal(badgeRefreshes,1);
 active.session={decision:{skill:'which.use.determiner',experienceId:'having-dinner'}};
-assert.equal(live.mount({document:doc,experience:seeds[3],language:'pt'}),false);
-assert.equal(attempts.length,4);
+assert.equal(live.mount({document:doc,experience:seeds[3],language:'pt'}),true,'foreign skill leaves free WHY study available');
+for(const button of byId.whyAssessmentPanel.querySelectorAll('.why-probe-option'))button.click();
+assert.equal(attempts.length,4,'foreign skill exploration cannot evaluate WHY');
 console.log('PASS 90B — WHY responds only to evaluative buttons, preserving S3/S4 Attempt logic; speech and stale controls never credit.');

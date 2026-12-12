@@ -1373,8 +1373,14 @@ transform:
     top: 5px;
     left: 6px;
 
-    width: 72px;
-    height: 72px;
+    width: 52px;
+    height: 52px;
+  }
+
+  /* Keep the logo inside its touch target and above the chapter title. */
+  .lionsgate-logo {
+    width: 48px;
+    height: 48px;
   }
 
   .lionsgate-button .nav-icon {
@@ -1448,6 +1454,54 @@ transform:
   font-size: clamp(.66rem, 2.2vw, .82rem);
   letter-spacing: .035em;
 }
+.academy-kinds-overview {
+  text-align: left;
+  padding: 8px 4px 12px;
+}
+
+.academy-kinds-overview h2 {
+  margin: 0 0 8px;
+  color: var(--text-soft);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.academy-kinds-overview h3 {
+  margin: 0 0 8px;
+  color: var(--siyayo-gold-light);
+  font: 700 clamp(1rem, 3.8vw, 1.3rem) var(--font-display);
+}
+
+.academy-kinds-overview p,
+.academy-qws-description {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.academy-qws-description {
+  margin-top: 12px;
+  padding: 12px 4px 4px;
+  border-top: 1px solid var(--border-soft);
+  text-align: left;
+}
+
+.academy-home-content .academy-chapter-link {
+  min-height: 44px;
+}
+
+.academy-home-content .academy-chapter-link.academy-chapter-verb {
+  border: 2px solid var(--siyayo-gold-light);
+  background: var(--siyayo-blue);
+  color: var(--siyayo-gold-light);
+}
+
+.academy-home-content .academy-chapter-link:focus-visible {
+  outline: 3px solid var(--text-main);
+  outline-offset: 3px;
+}
+
 .academy-chapter-link.is-active {
   border-color: rgba(242,216,138,.72);
   color: #fff;

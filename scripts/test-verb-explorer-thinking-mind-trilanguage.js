@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const corpus=JSON.parse(fs.readFileSync('data/learning/experience-seeds.json','utf8'));
-const runtime=fs.readFileSync('js/verb-explorer.js','utf8');
+const runtime=fs.readFileSync('js/verb-explorer.js','utf8').replace(/\r\n?/g,'\n');
 for(const experience of corpus.items){
   for(const q of experience.thinkingMind||[]){
     assert.ok(q.questionWord,'technical questionWord identity is required');
@@ -37,6 +37,7 @@ function element(dataset={}) {
     get textContent(){return copy+children.map(child=>child.textContent).join('');},
     set textContent(value){copy=String(value);},
     appendChild(child){children.push(child);child.remove=()=>children.splice(children.indexOf(child),1);},
+    replaceChildren(...items){children.splice(0,children.length,...items);copy='';},
     querySelector(selector){return selector==='.session-target-label'?children.find(child=>child.className==='session-target-label')||null:null;},
     closest(selector){return selector==='[data-question-index]'&&dataset.questionIndex!==undefined?this:null;},
     setAttribute(name,value){attributes[name]=String(value);}, removeAttribute(name){delete attributes[name];}
@@ -103,15 +104,15 @@ async function verifyButtons(){
     vm.runInContext(fs.readFileSync('js/'+name+'.js','utf8'),context);
   }
   state.capabilities=JSON.parse(fs.readFileSync('data/learning/question-word-capabilities.json','utf8'));
-  vm.runInContext('let experiences=corpus.items,currentExperienceId=experiences[0].id,experienceLanguage="en",experienceQuestion=0,experiencePerspective=null,experienceChoiceCandidate=null,lineOffset=0,experienceWordType="verb",experienceTense="present",experienceForm="affirmative"; const thinkingMindDecision=SIYAYOThinkingMindRuntimeDecision.create({capabilities});',context);
+  vm.runInContext('let experiences=corpus.items,currentExperienceId=experiences[0].id,experienceLanguage="en",experienceQuestion=0,experiencePerspective=null,experienceChoiceCandidate=null,experienceChoiceLanguage=null,lineOffset=0,experienceWordType="verb",experienceTense="present",experienceForm="affirmative"; const thinkingMindDecision=SIYAYOThinkingMindRuntimeDecision.create({capabilities});',context);
   for(const name of ['renderPreviousExperience','renderNounGear','renderCompositionGear','setExperienceGrammarLock',
     'renderDependencyFocus','renderDependencyHeadProbe','renderLivingLines','renderChoiceResolver','visitPreviousExperience'])state[name]=()=>{};
   vm.runInContext(runtime.split('\n').find(line=>line.startsWith('function cap(')),context);
-  for(const name of ['activeExperience','activeThinkingQuestion','chooseThinkingQuestion',
+  for(const name of ['activeExperience','activeThinkingQuestion','contextualChoiceIsActive','chooseThinkingQuestion',
     'refreshThinkingMindAssessmentHighlight','renderExperience','renderAssessmentEntryNotice','selectThinkingMindAssessment']){
     vm.runInContext(functionSource(name),context,{filename:'verb-explorer.js:'+name});
   }
-  vm.runInContext(runtime.split('\n').find(line=>line.startsWith('function attachEvents(')),context);
+  vm.runInContext(functionSource('attachEvents'),context,{filename:'verb-explorer.js:attachEvents'});
   // Preserve real bubbling after innerHTML has replaced the clicked button.
   for(const line of runtime.split('\n').filter(line=>line.startsWith('document.addEventListener("click",'))){vm.runInContext(line,context);}
   vm.runInContext('attachEvents()',context);
@@ -136,8 +137,12 @@ async function verifyButtons(){
           if(q.assessmentTarget)assert.equal(button.classList.contains('question-word-practicing'),expected,
             experience.id+' '+language+' '+question.questionWord+' / '+q.questionWord+' / '+session?.decision.skill+
               ': assessment badge must follow the canonical contract rather than the explored label');
-          if(expected)assert.equal(button.querySelector('.session-target-label')?.textContent,'○',
-            'a selected 0/3 assessment must not display a half-filled progress badge');
+          assert.equal(button.querySelector('.session-target-label'),null,'no decorative badge in QWord button');
+          if(expected){
+            assert.equal(button.dataset.learningState,'ready','0/3 cannot display accepted progress');
+            assert.equal(button.attributes.title,{en:'Assessment selected',es:'Evaluación seleccionada',pt:'Avaliação selecionada'}[language]);
+            assert.ok(button.attributes['aria-label'].endsWith(' · '+button.attributes.title));
+          }
         }
         const selected=session, count=selectionCount;
         const selectedButton=buttons[index];
@@ -197,8 +202,11 @@ async function verifyButtons(){
       for(const display of ['en','es','pt']){
         state.targetLanguage=display;vm.runInContext('experienceLanguage=targetLanguage;renderExperience();refreshThinkingMindAssessmentHighlight()',context);
         const button=buttons[index],badge=button.querySelector('.session-target-label');
-        assert.equal(badge?.textContent,display===language?scenario.glyph:undefined,
-          word+' '+language+'/'+display+' '+scenario.name+' badge');
+        assert.equal(badge,null,'progress must not append decorative glyphs');
+        const copy={en:{confirmed:'Green Pass earned',practicing:'Practicing now',ready:'Assessment selected'},es:{confirmed:'Green Pass conseguido',practicing:'Practicando ahora',ready:'Evaluación seleccionada'},pt:{confirmed:'Green Pass conquistado',practicing:'Praticando agora',ready:'Avaliação selecionada'}};
+        const description=display===language?copy[display][scenario.state]:undefined;
+        assert.equal(button.attributes.title,description);
+        assert.equal(button.attributes['aria-label'],button.textContent.trim()+(description?' · '+description:''));
         assert.equal(button.dataset.learningState,display===language?scenario.state:'exploring');
         assert.equal(button.classList.contains('active'),true,'badge refresh cannot change the explored QWord');
         assert.equal(JSON.stringify({session,assessmentContext,evidenceProfile}),before,'badge projection must remain read-only');

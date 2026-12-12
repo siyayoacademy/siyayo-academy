@@ -18,7 +18,11 @@ assert.equal(sandbox.SIYAYOAdaptiveDependencyHeadProbeBrowserWire.install(view,{
 assert.ok(container.innerHTML.includes('<button type="button" class="dependency-probe-question-card" data-dependency-probe-audio'));assert.ok(!container.innerHTML.includes('<div class="dependency-probe-question-card"'));assert.ok(container.innerHTML.includes('class="dependency-probe-reference"'));
 assert.ok(container.innerHTML.includes('class="dependency-probe-target"'));
 assert.ok(container.innerHTML.includes('class="dependency-probe-short-question"'));
-assert.ok(container.innerHTML.includes('What are we going to cook?'));
+const reference=container.innerHTML.match(/<span class="dependency-probe-reference">([\s\S]*?)<\/span><span class="dependency-probe-target">/);
+assert.ok(reference,'separate reference and target fields');
+const referenceText=reference[1].replace(/<[^>]*>/g,'');
+assert.equal(referenceText,'What are we going to cook?');
+assert.match(reference[1],/class="study-target-word"/,'target remains highlighted');
 assert.ok(container.innerHTML.includes('Which verb does it connect to?'));
 assert.ok(!container.innerHTML.includes('In “What are we going to cook?”,'));assert.ok(container.innerHTML.includes('study-target-word'));assert.ok(!container.innerHTML.includes('study-target-word">which'));
 listener({target:{closest(selector){return selector==='[data-dependency-probe-audio]'?{dataset:{dependencyProbeAudio:''}}:null;}}});

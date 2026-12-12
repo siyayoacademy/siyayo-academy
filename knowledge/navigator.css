@@ -1,0 +1,27 @@
+/* Academy tokens and language switcher come from ../css/style.css. */
+/* The shared Home portrait rule locks body scrolling for its internal reader.
+   Knowledge uses normal document scrolling, so override only on this route. */
+body.knowledge-page { display:block; padding:0; color-scheme:dark; line-height:1.5; overflow:auto; }
+.knowledge-page main { max-width:960px; margin:auto; padding:24px 16px; }
+.knowledge-page header { text-align:center; }
+.knowledge-page h1 { font-family:var(--font-display); font-size:clamp(1.5rem,5vw,2.4rem); margin:8px 0 16px; }
+.knowledge-page h2,.knowledge-page h3,.knowledge-page a { color:var(--siyayo-gold-light); }
+.knowledge-page button:not([data-interface-language]),.knowledge-page a { font:inherit; }
+.knowledge-page button:not([data-interface-language]) { min-height:44px; min-width:44px; color:inherit; background:var(--siyayo-blue); border:1px solid var(--siyayo-gold-dark); border-radius:10px; padding:8px; cursor:pointer; }
+.knowledge-page button:focus-visible,.knowledge-page a:focus-visible,.knowledge-page h2:focus-visible { outline:3px solid var(--text-main); outline-offset:3px; }
+.knowledge-page button[aria-current=true] { background:var(--siyayo-gold-light); color:var(--siyayo-blue-deep); }
+.knowledge-page #home { display:inline-flex; align-items:center; min-height:44px; }
+.knowledge-page #langs button { min-height:44px; }
+.knowledge-page #langs button.is-active { color:var(--siyayo-gold-light); }
+.knowledge-page #sectors { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px; margin:18px 0; }
+.knowledge-page #sectors button { font-size:.85rem; overflow-wrap:break-word; }
+.knowledge-page #detail { border:1px solid var(--siyayo-gold-dark); border-radius:16px; background:var(--siyayo-blue); padding:18px; }
+.knowledge-page #units { display:grid; gap:8px; }
+.knowledge-page #units button { text-align:left; overflow-wrap:anywhere; }
+.knowledge-page #destinations { display:flex; flex-wrap:wrap; gap:8px; }
+.knowledge-page #destinations span { border:1px solid var(--border-soft); border-radius:8px; padding:8px; color:var(--text-soft); }
+.knowledge-page footer { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
+.knowledge-page button:disabled { opacity:.5; cursor:default; }
+.knowledge-page #notice { min-height:1.5em; color:var(--siyayo-gold-light); }
+@media(max-width:700px) { .knowledge-page #sectors { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:480px) { .knowledge-page #sectors { grid-template-columns:repeat(2,minmax(0,1fr)); } .knowledge-page main { padding:16px 10px; } .knowledge-page #detail { padding:12px; } }

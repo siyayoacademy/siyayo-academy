@@ -54,19 +54,36 @@ assert.equal(panel.children.filter(el=>el.className==='what-object-question-prob
 let groups=panel.children.filter(el=>el.className==='what-object-question-probe');
 assert.match(groups[0].children[0].textContent,/palavra interrogativa/);
 assert.match(groups[1].children[0].textContent,/preparando/);
-const responseButtons=groups[1].children[2].children;
-const pages=groups[1].children[3];
-assert.equal(responseButtons.filter(button=>!button.hidden).length,2);
-pages.children[2].click();
-assert.equal(attempts.length,0,'presentation paging must not submit an Attempt');
-assert.equal(responseButtons.filter(button=>!button.hidden).length,2);
-assert.equal(responseButtons[0].hidden,true);
-pages.children[0].click();
-assert.equal(responseButtons[0].hidden,false);
-groups[0].children[2].children[0].click();
+function responses(group){
+ const options=group.children.find(el=>(el.className||'').split(' ').includes('what-probe-options'));
+ assert.ok(options,'canonical response options');
+ return options.children.map(row=>{
+  assert.equal(row.className,'what-probe-response-row');
+  const answer=row.children.find(el=>el.className==='what-probe-option');
+  const speaker=row.children.find(el=>el.className==='what-probe-speaker');
+  assert.ok(answer&&speaker,'distinct answer and speaker');
+  assert.equal(row.hidden,false);assert.equal(answer.hidden,false);
+  assert.equal(speaker.hidden,false);
+  return {answer,speaker};
+ });
+}
+const responseParts=responses(groups[1]);
+// Independent authored corpus, not evaluator output, supplies order and text.
+const authored=seeds[1].thinkingMind.find(q=>q.questionWord==='what').answerGrounding.canonicalResponses;
+// Contract: seven accepted vegetables plus the authored salmon distractor.
+// canonicalResponses also contains parsley, which is outside this probe selection.
+const optionIds=['tomatoes','red-onion','leek','carrots','sweet-potatoes','cassava','green-beans','salmon'];
+assert.deepEqual(seeds[1].thinkingMind.find(q=>q.questionWord==='what').answerGrounding.acceptedVocabularyIds,optionIds.slice(0,-1));
+assert.deepEqual(responseParts.map(p=>p.answer.textContent),optionIds.map(id=>{
+ const matches=authored.filter(a=>a.id===id);assert.equal(matches.length,1);return matches[0].response.pt;
+}));
+const responseButtons=responseParts.map(p=>p.answer);
+for(const {speaker} of responseParts)speaker.handlers.click({target:speaker,stopPropagation(){}});
+assert.equal(attempts.length,0,'listening to every response cannot submit an Attempt');
+responses(groups[0])[0].answer.click();
 assert.equal(attempts.length,1);
 assert.equal(attempts[0].dimension,'question-function');
-groups[1].children[2].children.find(el=>el.textContent==='Estamos preparando tomates primeiro.').click();
+responses(groups[1]).find(p=>p.answer.textContent==='Estamos preparando tomates primeiro.').answer.click();
 assert.equal(attempts.length,2);
 assert.equal(attempts[1].dimension,'object-answer');
 assert.equal(attempts[1].result,'pass');
@@ -76,7 +93,7 @@ assert.equal(live.mount({document:doc,experience:seeds[2],language:'pt'}),true);
 groups=panel.children.filter(el=>el.className==='what-object-question-probe');
 assert.equal(groups.length,1);
 assert.match(groups[0].children[0].textContent,/à mesa/);
-groups[0].children[2].children.find(el=>el.textContent==='salmão').click();
+responses(groups[0]).find(p=>p.answer.textContent==='salmão').answer.click();
 assert.equal(attempts.length,3);
 assert.equal(attempts[2].mode,'transfer');
 assert.equal(attempts[2].context.fromExperienceId,'preparing-dinner');

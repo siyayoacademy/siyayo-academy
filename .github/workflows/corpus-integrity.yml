@@ -34,6 +34,13 @@ jobs:
       - name: Validate College experience seeds against JSON Schema
         run: npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/experience-seed.schema.json -d data/learning/college-experience-seeds.json
 
+      - name: Verify strict schema and anonymous study boundaries
+        run: |
+          npm install --no-save --package-lock=false ajv@8.17.1
+          node scripts/test-experience-seed-schema.cjs
+          node scripts/test-experience-schema-authority.cjs
+          node scripts/test-what-presentation-and-anonymous-practice.js
+
       - name: Validate canonical nouns against JSON Schema
         run: npx --yes ajv-cli@5 validate --spec=draft2020 --strict=true -s data/schemas/noun.schema.json -d data/lexicon/nouns/nouns.json
 
