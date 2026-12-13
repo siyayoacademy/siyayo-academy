@@ -1,5 +1,5 @@
 'use strict';
-// NAV-02.1: presentation of NAV-01 only; no engine or assessment routing.
+// NAV-03: one explicitly authorized introductory chapter connection; no assessment routing.
 const $ = id => document.getElementById(id);
 const langs = ['en', 'es', 'pt'];
 const copy = {
@@ -39,6 +39,10 @@ function restoreView() {
   const view = history.state;
   if (!view?.nav02) return;
   requestAnimationFrame(() => {
+    if (!view.focus && location.hash === '#' + SIYAYOKnowledgeConnection.linkId) {
+      const link = $(SIYAYOKnowledgeConnection.linkId);
+      if (link) { link.focus(); link.scrollIntoView({block:'nearest'}); saveView(); return; }
+    }
     $(view.focus)?.focus({preventScroll:true});
     if (Number.isFinite(view.scroll)) scrollTo(0, view.scroll);
   });
@@ -104,8 +108,17 @@ function render() {
     b.setAttribute('aria-current', String(id === state.u));
     b.onclick = () => change({...state,u:id});
   }
-  // NAV-01 connections remain inert labels, including every Journey candidate.
-  for (const d of sector.destinations) add($('destinations'), 'span', names[d.surface] + ' · ' + c.pending);
+  for (const d of sector.destinations) {
+    const request = {sector:state.k, unit:state.u, chapter:d.target, lang};
+    const resolved = d.surface === 'chapters' && SIYAYOKnowledgeConnection.resolve(data, academy, request);
+    if (resolved) {
+      const label = {en:'Open NOUN · introductory study',es:'Abrir SUSTANTIVO · estudio introductorio',pt:'Abrir SUBSTANTIVO · estudo introdutório'}[lang];
+      const link = add($('destinations'), 'a', label);
+      link.id = SIYAYOKnowledgeConnection.linkId;
+      link.href = SIYAYOKnowledgeConnection.chapterURL(new URL('../', location.href), request);
+      link.addEventListener('click', () => { link.focus({preventScroll:true}); saveView(); });
+    } else add($('destinations'), 'span', names[d.surface] + ' · ' + c.pending);
+  }
 }
 Promise.all(['sector-projection.json','../data/academy.json'].map(url => fetch(url).then(r => {
   if (!r.ok) throw Error('registry');

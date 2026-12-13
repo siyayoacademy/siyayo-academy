@@ -3021,3 +3021,24 @@ transform:
     white-space: nowrap;
   }
 }
+
+/* NAV-03: keep chapter controls outside the quick-link touch layer. */
+.knowledge-entry-error { padding:72px 24px; text-align:center; }
+#knowledgeReturn { display:inline-flex; align-items:center; min-height:44px; }
+#knowledgeReturn:focus-visible { outline:3px solid white; outline-offset:3px; }
+@media (max-height:500px) and (orientation:landscape) {
+  body:has(main.story > .chapter-view) { flex-direction:column; justify-content:flex-start; gap:6px; padding:42px 10px 6px; }
+  main.story:has(> .chapter-view) { height:calc(100dvh - 100px); min-height:0; max-height:none; flex:0 0 auto; aspect-ratio:auto; }
+  main.story > .chapter-view { width:96%; height:100%; max-height:100%; padding:6px 18px; gap:6px; }
+  .chapter-view .chapter-header,.chapter-view .chapter-footer { flex:0 0 auto; }
+  .chapter-view .chapter-footer { gap:4px; }
+  .chapter-view .chapter-floor-controls button { min-height:44px; min-width:44px; }
+  body:has(main.story > .chapter-view) > .academy-quick-links { position:static; transform:none; margin:0; flex:0 0 auto; width:100%; }
+  body:has(main.story > .chapter-view) .academy-quick-link { min-height:44px; display:inline-flex; align-items:center; }
+}
+@media (max-width:600px) and (orientation:portrait) {
+  body:has(#knowledgeReturn) main.story:has(> .chapter-view) { align-items:flex-start; }
+  body:has(#knowledgeReturn) .chapter-view { height:calc(100dvh - 200px); margin-top:60px; }
+  body:has(#knowledgeReturn) > .academy-quick-links { position:fixed; left:50%; bottom:8px; transform:translateX(-50%); margin:0; }
+  body:has(#knowledgeReturn) .academy-quick-link { min-height:44px; display:inline-flex; align-items:center; }
+}

@@ -1,5 +1,60 @@
 # SIYAYO CANONICAL DEVELOPMENT MAP
 
+## Evidence Profile lifecycle — NAV-03 consolidation, 2026-12-13
+
+The [delimited MAIN/candidate comparison](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md)
+is associated with KIM-PED-01, KIM-ARCH-03.A and HOW TO RECORD. An in-memory
+Profile projection, PATITA's persistent observation history, canonical scoped
+Evidence, durable storage and reconstruction are distinct responsibilities.
+The same-tab study round trip did not introduce additional loss, but a fresh
+Explorer document does not reconstruct the prior canonical circuit merely from
+the same NICK and language. This is an unresolved baseline capability boundary,
+not a new persistence contract or an authorization to infer Evidence from PATITA.
+[Resume Runtime](resume-runtime-dispatch.md) consumes eligible preserved context;
+it is not a generic persistence service. M XCONEXION owns association and return,
+not assessment reconstruction. No parallel store or evaluator change is included.
+
+## M · XCONEXION 360° — historical cross-check, 2026-12-13
+
+The author recovered the M1–M4 discussion of 2026-11-02: M1 Pianinho Mágico,
+M2 Frondosa, M3 central panel/mode selector, M4 Piano Plano; MX is the associative
+responsibility between modules. M3 remains the musical stage's specialized
+selector, not the whole of MX. The historical discussion is author-supplied;
+the following source capabilities were independently read at Pianinho production
+`8ff1949f2cd09fdb076de4ca9d66d2577e0f6199` (no new musical runtime test):
+
+- `piano/piano.js`: content-group, stage-activity, musical and semantic-cadence
+  events; receives `siyayo:activate-content-collection`.
+- `piano/content-collection-engine.js`: registered collection activation emits
+  `siyayo:content-collection-changed`, explicitly `evaluated:false` and
+  `evidenceProduced:false`; unknown collections are rejected.
+- `piano/piano-mirror.js` and `piano/pianinho-resume03.js`: note interaction and
+  mirroring; `siyayo:mirror-extension-note` carries musical extension scope,
+  `semantic:null`, `evaluation:false`, `evidence:false`.
+- `piano/mirror-hybrid-21.contract.json` and `piano/keyboard-map.json`: preserve
+  the documented note identities, anchor/extension boundaries and musical map.
+  Contract labels are their own historical state, not a fresh deploy certificate.
+
+Thus, no single engine literally named XCONEXION is required for existing
+associative behavior. HOW TO DO covers coordination of events, context,
+navigation and return; HOW TO SHOW makes available associations visible and
+interactive. The NAV-03 chapter adapter implements only its small approved
+portion, reusing Navigator and Content Engine; it is not a new general MX engine.
+
+At the coherent NAV-04 point, cross-check these events and receivers with NAV-03
+identity/locale/origin/return and the future Knowledge Clock, Frondosa, GEAR
+Knowledge Mirror, DNA, Experiences and Golden Seed Journey representations.
+Do not equate musical notes with twenty sectors, borrow assessment authority,
+replace M3 or duplicate engines. PATITA observes; XESPIRITO diagnoses; the
+specific contract evaluates. NAV-04 and NAV-05 remain structural; no execution
+of either is authorized by this record.
+
+NAV-03 also retains two future opportunities in the existing ARCH-03.A/PED-01
+queue: initial DNA presentation before EXPERIENCE resolution, and WHICH S3/S4
+authoring with desired/available/active QW distinction. No fallback, audio or
+corpus change is included. The short-landscape chapter control overlap belongs
+to the current NOUN pilot's FINE ART CREATOR / Responsive & Print correction.
+
 ## JAGUAR — SENTINELA TORO / VISÃO DE ÁGUIA / PATITA / PERAÍ (2026-10-18)
 
 **Status: protocolo de auditoria para os próximos ELOs; não representa correção implementada nem homologação.** Complementa SEEK × TORO, contratos canônicos, NICK, Learning Trail / Word Path e auditorias existentes, sem substituí-los.

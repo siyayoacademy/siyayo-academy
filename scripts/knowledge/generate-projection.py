@@ -8,12 +8,15 @@ from jsonschema import Draft202012Validator
 p=Path(__file__).parent
 ap=argparse.ArgumentParser();ap.add_argument('registry',type=Path);ap.add_argument('--output',type=Path,required=True);args=ap.parse_args()
 raw=args.registry.read_bytes();blob=hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()
-expected='6d35e35c01bff2c7f7b9c22a1c8868eea5af134d'
+pin=json.loads((p/'source-pin.json').read_text(encoding='utf-8'))
+expected=pin['blob']
 if blob!=expected: raise SystemExit(f'PERAI: unexpected NAV-01 blob {blob}; expected {expected}; review source change before projecting.')
 r=json.loads(raw);labels=json.loads((p/'sector-labels.json').read_text(encoding='utf-8'))
 assert r['id']=='NAV-01-KNOWLEDGE-SECTOR-REGISTRY'
 assert set(labels)=={s['id'] for s in r['sectors']}
-proj={'version':'0.1.0','source':{'ref':'ec9f0ddbf121c488c1e505679291f4a58a4e8e00','blob':blob,'projection':'Generated directly from verified NAV-01 Git blob; sector translations are editorial candidates.'},'sectors':[{'id':s['id'],'root':s['root_id'],'label':labels[s['id']],'units':s['unit_ids'],'destinations':[{'surface':d['surface'],'target':d['target'],'launch':d['launch_authorized']} for d in s['destinations']]} for s in r['sectors']],'units':{k:{'sector':u['sector'],'title':u['title'],'page':u['printed_index_page'],'review':u['review_status']} for k,u in r['unit_lookup'].items()}}
+assert r['version']=='1.1.0' and r['history'][0]['blob']==pin['previous_blob']
+assert r['unit_lookup']['MR-104']['review_status']=='NOT_VERIFIED' and r['unit_lookup']['MR-104']['human_homologation'] is False
+proj={'version':'0.2.0','source':{'ref':pin['ref'],'blob':blob,'projection':'Generated directly from verified NAV-01 Git blob; one author-approved introductory connection; no editorial completion or assessment authority.'},'sectors':[{'id':s['id'],'root':s['root_id'],'label':labels[s['id']],'units':s['unit_ids'],'destinations':[{'surface':d['surface'],'target':d['target'],'launch':d['launch_authorized'],**({'unit':d['unit']} if 'unit' in d else {})} for d in s['destinations']]} for s in r['sectors']],'units':{k:{'sector':u['sector'],'title':u['title'],'page':u['printed_index_page'],'review':u['review_status']} for k,u in r['unit_lookup'].items()}}
 Draft202012Validator(json.loads((p/'sector-projection.schema.json').read_text(encoding='utf-8'))).validate(proj)
 ss=proj['sectors'];refs=[u for s in ss for u in s['units']];assert len({s['id'] for s in ss})==len({s['root'] for s in ss})==20
 assert len(refs)==len(set(refs))==113 and set(refs)==set(proj['units'])
