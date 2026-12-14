@@ -20,6 +20,7 @@ body.knowledge-page { display:block; padding:0; color-scheme:dark; line-height:1
 .knowledge-page #units button { text-align:left; overflow-wrap:anywhere; }
 .knowledge-page #destinations { display:flex; flex-wrap:wrap; gap:8px; }
 .knowledge-page #destinations span { border:1px solid var(--border-soft); border-radius:8px; padding:8px; color:var(--text-soft); }
+.knowledge-page #destinations a { display:inline-flex; align-items:center; min-height:44px; border:1px solid var(--siyayo-gold-light); border-radius:8px; padding:8px 12px; }
 .knowledge-page footer { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:18px; }
 .knowledge-page button:disabled { opacity:.5; cursor:default; }
 .knowledge-page #notice { min-height:1.5em; color:var(--siyayo-gold-light); }

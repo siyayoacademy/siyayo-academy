@@ -2,9 +2,9 @@ name: Knowledge Sector Navigator
 on:
   push:
     branches: [main]
-    paths: ['knowledge/**', 'scripts/knowledge/**', 'css/style.css', 'data/academy.json', '.github/workflows/knowledge-navigation.yml']
+    paths: ['knowledge/**', 'scripts/knowledge/**', 'js/knowledge-connection.js', 'js/app.js', 'index.html', 'css/style.css', 'data/academy.json', 'docs/intelligence/NAV-01*', '.github/workflows/knowledge-navigation.yml']
   pull_request:
-    paths: ['knowledge/**', 'scripts/knowledge/**', 'css/style.css', 'data/academy.json', '.github/workflows/knowledge-navigation.yml']
+    paths: ['knowledge/**', 'scripts/knowledge/**', 'js/knowledge-connection.js', 'js/app.js', 'index.html', 'css/style.css', 'data/academy.json', 'docs/intelligence/NAV-01*', '.github/workflows/knowledge-navigation.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,17 +26,21 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Verify NAV-01 provenance and projection
         run: |
-          git fetch --no-tags origin ec9f0ddbf121c488c1e505679291f4a58a4e8e00
-          git show ec9f0ddbf121c488c1e505679291f4a58a4e8e00:docs/intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.json > "$RUNNER_TEMP/NAV-01.json"
-          python scripts/knowledge/generate-projection.py "$RUNNER_TEMP/NAV-01.json" --output "$RUNNER_TEMP/sector-projection.json"
+          python scripts/knowledge/generate-projection.py docs/intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.json --output "$RUNNER_TEMP/sector-projection.json"
           cmp knowledge/sector-projection.json "$RUNNER_TEMP/sector-projection.json"
           python scripts/knowledge/validate.py
           node --check knowledge/navigator.js
+          node --check js/knowledge-connection.js
+          node --check js/app.js
+          node scripts/knowledge/test-connection.cjs
       - name: Verify actual served checkout
         run: |
           python -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/knowledge-server.log" 2>&1 &
           python scripts/knowledge/test-browser.py --url http://127.0.0.1:8765/knowledge/
           python scripts/knowledge/test-integration.py --url http://127.0.0.1:8765/knowledge/
+          python scripts/knowledge/test-noun-pilot.py --url http://127.0.0.1:8765/ --output-dir test-results/knowledge/pilot
+          node scripts/knowledge/create-profile-fixture.cjs . "$RUNNER_TEMP/nav03-profiles.json"
+          python scripts/knowledge/test-profile-isolation.py --url http://127.0.0.1:8765/ --fixtures "$RUNNER_TEMP/nav03-profiles.json" --output test-results/knowledge/profile-isolation.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

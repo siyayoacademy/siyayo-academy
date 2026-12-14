@@ -1,5 +1,33 @@
 # SIYAYO ACADEMY — WORK MAP
 
+## NAV-03 · NOUN pilot — author-approved local consolidation, 2026-12-13
+
+Author-approved local introductory association K11/ROOT-125/MR-104 → NOUN.
+See [NAV-01 v1.1 candidate](intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.md).
+Reuses the Content Engine and Navigator history/locale; adds strict entry and
+contextual return, plus the shared short-landscape control safe zone.
+The remaining 64 associations stay inactive. MR-104 is not editorially verified
+or completed by this link. The author reports 9/9 human acceptance, including
+audio and landscape. Local consolidation commits are authorized; push, merge
+and publication remain in PERAI. No assessment/audio engine changes.
+See the [consolidation and Evidence Profile caveat](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md).
+
+Preserved discoveries for later authorized evolution: (A) initial DNA markup
+before resolving an EXPERIENCE request — HOW TO SHOW / FINE ART CREATOR /
+M · XCONEXION; (B) WHICH absent in S3/S4 EN/ES/PT, preserving desired QW versus
+available/active QW and transparent unavailability — KIM-ARCH-03.A / KIM-PED-01 /
+GEAR Knowledge Mirror. Neither is implemented in this pilot. Landscape repair
+belongs to this NAV-03 increment, with FINE ART CREATOR / Responsive & Print.
+K02→CHAPTERS, K20→DNA and K05→QWS/EXPERIENCE remain architectural directions.
+NAV-04 Pianinho/Frondosa and NAV-05 Golden Seed Journey remain structural;
+MR007–MR113, Clock, DNA Unified Panel and MASTER VIP TO PRINT are preserved.
+
+M · XCONEXION historical cross-check (author communication, 2026-12-13):
+associative capability already exists across Pianinho M1–M4. Absence of a generic
+centralized engine named XCONEXION is not absence of those capabilities.
+The [canonical map](siyayo-canonical-development-map.md) records the source
+events and the future NAV-04 cross-check; this does not expand the NOUN pilot.
+
 ## JAGUAR · Lexical composition agreement — 2026-11-27
 
 Closed authored agreement for 16 nouns × 6 Experience adjectives × EN/ES/PT: 288 pairs, language-specific gender/number, invariant English adjective, inflected target/speech and unavailable-data guard. Base lexicons, prior study corpora and contextual authority unchanged. [Execution and recovery](JAGUAR-LEXICAL-AGREEMENT-20261127.md).

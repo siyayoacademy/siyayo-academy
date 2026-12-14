@@ -2,7 +2,7 @@
   "type": "object",
   "properties": {
     "version": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "source": {
       "type": "object",
@@ -78,36 +78,64 @@
             "type": "array",
             "minItems": 1,
             "items": {
-              "type": "object",
-              "properties": {
-                "surface": {
-                  "enum": [
-                    "chapters",
-                    "qw",
-                    "dna",
-                    "experience",
-                    "func13",
-                    "piano",
-                    "journey",
-                    "master"
-                  ]
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "surface": {
+                      "enum": [
+                        "chapters",
+                        "qw",
+                        "dna",
+                        "experience",
+                        "func13",
+                        "piano",
+                        "journey",
+                        "master"
+                      ]
+                    },
+                    "target": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "launch": {
+                      "const": false
+                    }
+                  },
+                  "required": [
+                    "surface",
+                    "target",
+                    "launch"
+                  ],
+                  "additionalProperties": false
                 },
-                "target": {
-                  "type": [
-                    "string",
-                    "null"
-                  ]
-                },
-                "launch": {
-                  "const": false
+                {
+                  "type": "object",
+                  "properties": {
+                    "surface": {
+                      "const": "chapters"
+                    },
+                    "target": {
+                      "const": "nouns"
+                    },
+                    "launch": {
+                      "const": true
+                    },
+                    "unit": {
+                      "const": "MR-104"
+                    }
+                  },
+                  "required": [
+                    "surface",
+                    "target",
+                    "launch",
+                    "unit"
+                  ],
+                  "additionalProperties": false
                 }
-              },
-              "required": [
-                "surface",
-                "target",
-                "launch"
-              ],
-              "additionalProperties": false
+              ]
             }
           }
         },
@@ -118,7 +146,99 @@
           "units",
           "destinations"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K11"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-125"
+                },
+                "units": {
+                  "const": [
+                    "MR-104"
+                  ]
+                },
+                "destinations": {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "surface": {
+                        "const": "chapters"
+                      },
+                      "target": {
+                        "const": "nouns"
+                      },
+                      "launch": {
+                        "const": true
+                      },
+                      "unit": {
+                        "const": "MR-104"
+                      }
+                    },
+                    "required": [
+                      "surface",
+                      "target",
+                      "launch",
+                      "unit"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "destinations": {
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "surface": {
+                        "enum": [
+                          "chapters",
+                          "qw",
+                          "dna",
+                          "experience",
+                          "func13",
+                          "piano",
+                          "journey",
+                          "master"
+                        ]
+                      },
+                      "target": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "launch": {
+                        "const": false
+                      }
+                    },
+                    "required": [
+                      "surface",
+                      "target",
+                      "launch"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              }
+            }
+          }
+        ]
       }
     },
     "units": {
@@ -169,5 +289,5 @@
   ],
   "additionalProperties": false,
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "NAV-02 read-only sector projection"
+  "title": "NAV-03 projection — one authorized introductory NOUN connection"
 }
