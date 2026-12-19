@@ -1,26 +1,123 @@
 {
   "id": "NAV-01-KNOWLEDGE-SECTOR-REGISTRY",
-  "version": "1.1.0",
-  "date": "2026-12-13",
-  "status": "NAV03_LOCAL_CANDIDATE_ONE_INTRODUCTORY_CONNECTION",
+  "version": "1.2.0",
+  "date": "2026-12-19",
+  "status": "NAV03_LOCAL_EXPANSION_NINE_INTRODUCTORY_CONNECTIONS",
   "authorization": {
-    "scope": "Author-approved local NAV-03 NOUN pilot; no definitive commit, push, merge or publication",
-    "approved_on": "2026-12-12",
-    "recorded_on": "2026-12-13",
-    "association": {
-      "sector": "K11",
-      "root": "ROOT-125",
-      "unit": "MR-104",
-      "surface": "chapters",
-      "target": "nouns",
-      "chapter": 1,
-      "source": "chapters/01-nouns/chapter.json",
-      "nature": "introductory-exploratory-study",
-      "assessment_authority": false,
-      "unit_completion": false
-    },
+    "scope": "Author-approved local implementation and tests of eight additional introductory connections; preserve published NOUN; PERAI for commit, push, PR, merge and publication",
+    "approved_on": "2026-12-19",
+    "associations": [
+      {
+        "sector": "K11",
+        "root": "ROOT-125",
+        "unit": "MR-104",
+        "surface": "chapters",
+        "target": "nouns",
+        "chapter": 1,
+        "source": "chapters/01-nouns/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K12",
+        "root": "ROOT-130",
+        "unit": "MR-105",
+        "surface": "chapters",
+        "target": "pronouns",
+        "chapter": 2,
+        "source": "chapters/02-pronouns/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K13",
+        "root": "ROOT-150",
+        "unit": "MR-106",
+        "surface": "chapters",
+        "target": "articles",
+        "chapter": 6,
+        "source": "chapters/06-articles/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K14",
+        "root": "ROOT-155",
+        "unit": "MR-107",
+        "surface": "chapters",
+        "target": "adjectives",
+        "chapter": 4,
+        "source": "chapters/04-adjectives/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K15",
+        "root": "ROOT-166",
+        "unit": "MR-108",
+        "surface": "chapters",
+        "target": "adverbs",
+        "chapter": 5,
+        "source": "chapters/05-adverbs/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K16",
+        "root": "ROOT-173",
+        "unit": "MR-109",
+        "surface": "chapters",
+        "target": "prepositions",
+        "chapter": 7,
+        "source": "chapters/07-prepositions/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K17",
+        "root": "ROOT-189",
+        "unit": "MR-110",
+        "surface": "chapters",
+        "target": "conjunctions",
+        "chapter": 8,
+        "source": "chapters/08-conjunctions/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K18",
+        "root": "ROOT-198",
+        "unit": "MR-111",
+        "surface": "chapters",
+        "target": "numerals",
+        "chapter": 10,
+        "source": "chapters/10-numerals/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      },
+      {
+        "sector": "K19",
+        "root": "ROOT-202",
+        "unit": "MR-112",
+        "surface": "chapters",
+        "target": "interjections",
+        "chapter": 9,
+        "source": "chapters/09-interjections/chapter.json",
+        "nature": "introductory-exploratory-study",
+        "assessment_authority": false,
+        "unit_completion": false
+      }
+    ],
     "editorial_review_unchanged": true,
-    "prior_audit_sha256": "b7389a40c133a1bc99a951a6f410a5f905883d843e93e3c8d2c75ef11945a29e"
+    "numbers_to_numeral_introductory_scope_approved": true
   },
   "source": {
     "path": "docs/intelligence/KIM-ARCH-02-KNOWLEDGE-SECTOR-NAVIGATOR-360.json",
@@ -454,9 +551,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "pronouns",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-105"
         },
         {
           "surface": "experience",
@@ -490,9 +588,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "articles",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-106"
         },
         {
           "surface": "experience",
@@ -526,9 +625,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "adjectives",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-107"
         },
         {
           "surface": "experience",
@@ -562,9 +662,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "adverbs",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-108"
         },
         {
           "surface": "experience",
@@ -598,9 +699,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "prepositions",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-109"
         },
         {
           "surface": "experience",
@@ -634,9 +736,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "conjunctions",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-110"
         },
         {
           "surface": "experience",
@@ -670,9 +773,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "numerals",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-111"
         },
         {
           "surface": "experience",
@@ -706,9 +810,10 @@
       "destinations": [
         {
           "surface": "chapters",
-          "association_status": "CANDIDATE_NOT_UNIT_VERIFIED",
+          "association_status": "AUTHORIZED_INTRODUCTORY_EXPLORATORY_ONLY",
           "target": "interjections",
-          "launch_authorized": false
+          "launch_authorized": true,
+          "unit": "MR-112"
         },
         {
           "surface": "experience",
@@ -2392,10 +2497,10 @@
     "candidate_portals": 20,
     "all_launch_disabled": false,
     "structural_checks": "PASS",
-    "runtime_tests": "PENDING_LOCAL_CANDIDATE_VALIDATION",
+    "runtime_tests": "PENDING_LOCAL_EXPANSION_VALIDATION",
     "new_unit_reviews": 0,
-    "authorized_connections": 1,
-    "inactive_declared_targets": 8,
+    "authorized_connections": 9,
+    "inactive_declared_targets": 0,
     "inactive_null_targets": 56
   },
   "next": {
@@ -2404,6 +2509,52 @@
     "authorization": "separate runtime authorization and tests required"
   },
   "history": [
+    {
+      "ref": "72d5b102136eee22e07b19584ce19b18947e1d22",
+      "path": "docs/intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.json",
+      "blob": "adcfd6c9a5a59004c9870dcae3724a6e9ac28abc",
+      "snapshot": {
+        "version": "1.1.0",
+        "date": "2026-12-13",
+        "status": "NAV03_LOCAL_CANDIDATE_ONE_INTRODUCTORY_CONNECTION",
+        "authorization": {
+          "scope": "Author-approved local NAV-03 NOUN pilot; no definitive commit, push, merge or publication",
+          "approved_on": "2026-12-12",
+          "recorded_on": "2026-12-13",
+          "association": {
+            "sector": "K11",
+            "root": "ROOT-125",
+            "unit": "MR-104",
+            "surface": "chapters",
+            "target": "nouns",
+            "chapter": 1,
+            "source": "chapters/01-nouns/chapter.json",
+            "nature": "introductory-exploratory-study",
+            "assessment_authority": false,
+            "unit_completion": false
+          },
+          "editorial_review_unchanged": true,
+          "prior_audit_sha256": "b7389a40c133a1bc99a951a6f410a5f905883d843e93e3c8d2c75ef11945a29e"
+        },
+        "validation": {
+          "sector_count": 20,
+          "root_count": 20,
+          "unit_count": 113,
+          "unique_units": 113,
+          "source_exact_match": true,
+          "chapter_slug_check": true,
+          "candidate_destinations": 65,
+          "candidate_portals": 20,
+          "all_launch_disabled": false,
+          "structural_checks": "PASS",
+          "runtime_tests": "PENDING_LOCAL_CANDIDATE_VALIDATION",
+          "new_unit_reviews": 0,
+          "authorized_connections": 1,
+          "inactive_declared_targets": 8,
+          "inactive_null_targets": 56
+        }
+      }
+    },
     {
       "ref": "8558f7d60c1614fae0065119da2b2cb9ca3f6e92",
       "path": "docs/intelligence/NAV-01-KNOWLEDGE-SECTOR-REGISTRY.json",
