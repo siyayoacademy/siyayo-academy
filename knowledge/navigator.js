@@ -1,5 +1,5 @@
 'use strict';
-// NAV-03: one explicitly authorized introductory chapter connection; no assessment routing.
+// NAV-03: individually authorized introductory chapter connections; no assessment routing.
 const $ = id => document.getElementById(id);
 const langs = ['en', 'es', 'pt'];
 const copy = {
@@ -39,8 +39,8 @@ function restoreView() {
   const view = history.state;
   if (!view?.nav02) return;
   requestAnimationFrame(() => {
-    if (!view.focus && location.hash === '#' + SIYAYOKnowledgeConnection.linkId) {
-      const link = $(SIYAYOKnowledgeConnection.linkId);
+    const link = document.querySelector('#destinations a');
+    if (!view.focus && link && location.hash === '#' + link.id) {
       if (link) { link.focus(); link.scrollIntoView({block:'nearest'}); saveView(); return; }
     }
     $(view.focus)?.focus({preventScroll:true});
@@ -112,9 +112,10 @@ function render() {
     const request = {sector:state.k, unit:state.u, chapter:d.target, lang};
     const resolved = d.surface === 'chapters' && SIYAYOKnowledgeConnection.resolve(data, academy, request);
     if (resolved) {
-      const label = {en:'Open NOUN · introductory study',es:'Abrir SUSTANTIVO · estudio introductorio',pt:'Abrir SUBSTANTIVO · estudo introdutório'}[lang];
+      const title = academy.chapters.find(c => c.slug === resolved.chapter).title[lang];
+      const label = {en:`Open ${title} · introductory study`,es:`Abrir ${title} · estudio introductorio`,pt:`Abrir ${title} · estudo introdutório`}[lang];
       const link = add($('destinations'), 'a', label);
-      link.id = SIYAYOKnowledgeConnection.linkId;
+      link.id = SIYAYOKnowledgeConnection.linkIdFor(request);
       link.href = SIYAYOKnowledgeConnection.chapterURL(new URL('../', location.href), request);
       link.addEventListener('click', () => { link.focus({preventScroll:true}); saveView(); });
     } else add($('destinations'), 'span', names[d.surface] + ' · ' + c.pending);

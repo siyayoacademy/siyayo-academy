@@ -1,5 +1,61 @@
 # SIYAYO ACADEMY — WORK MAP
 
+## NAV-03 · HUMAN LOCAL GREEN and local consolidation, 2026-12-21
+
+The author individually homologated all nine local connections K11–K19:
+**HUMAN LOCAL GREEN 9/9**, preserving the technical **81/81 PASS** matrix
+(72 expansion combinations plus nine NOUN regressions). The author authorized
+one local implementation consolidation commit after candidate-integrity checks.
+All 17 tested-file hashes and 188 evidence payload hashes were reconfirmed before
+the documentary update. Runtime and tests remain the homologated candidate.
+
+The source commit `c138ea423e29ebd64f6329c7f7ee37f2aa4f4d0a` and its ancestors
+remain preserved. Evidence Profile's cross-document persistence reservation,
+56 undefined inactive associations and NOT_VERIFIED editorial states remain.
+This human connection approval does not set unit-level human_homologation=true.
+See the [consolidation record and future Cloudflare checklist](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md).
+PERAÍ remains for push, PR, merge, Cloudflare changes and publication.
+NAV-04, NAV-05 and all new conceptual GEAR implementations remain deferred.
+
+## NAV-03 · progressive expansion local implementation, 2026-12-19
+
+The author approved the eight K12–K19 introductory connections, including
+MR-111 Numbers → NUMERAL, preserving NOUN and 56 undefined inactive destinations.
+One exceptional local source-only commit is authorized for NAV-01 v1.2.0;
+all other commits, push, PR, merge and publication remain in PERAÍ.
+Implementation and validation are local; this is not a new published release.
+The official conceptual name is **ADJECTIVE DNA**, per CONCEPTUAL ALIGNMENT 02
+(15/12, reaffirmed 19/12). Historical ADJETIVE DNA records are retained below.
+GOLD TARGET EXPLORER / WORD TYPE FOCUS, CROSS-CLASS TRANSFORMATION and
+PREFIXES / SUFFIXES / ROOTS / WORD FORMATION remain conceptual only; see the
+[canonical alignment](siyayo-canonical-development-map.md).
+
+## NAV-03 · first connection closed; progressive expansion study, 2026-12-14
+
+The author formally closed **only the NOUN pilot**, reporting human production
+acceptance **9/9**. PR #7 is merged; published MAIN is
+`0e7134fbea5dd23b83acea5076eb796d66e2fe7a`, tree
+`6193bdd3e78fd8c65c171dd26d8a9c2d6409f57d`. The two NAV-03 commits,
+candidate CI 6/6, applicable post-merge CI 2/2 and prior evidence packages remain
+preserved. The Evidence Profile lifecycle reservation is still open. MR-104
+remains NOT_VERIFIED; exploratory navigation does not complete an editorial unit.
+
+The [closure and eight-connection study](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md#encerramento-do-piloto-e-estudo-de-expansão--14-de-dezembro-de-2026)
+recommends one shared adapter implementation with individually authorized canonical
+tuples. Current state remains **one active, eight declared inactive, 56 undefined
+inactive** associations. No runtime or test implementation is authorized by this
+study. Groups A–D organize review, not new engines or ELOs. The dated local gate
+below is historical; current PERAÍ applies to expansion implementation and to
+commits, push, PR, merge and publication of this documentary work.
+
+**ADJETIVE DNA** is the author-homologated conceptual brand for a future specialized
+GEAR, associated with SEEDS DNA and the ten word-class DNA architecture. Its
+future EN/ES/PT speakers are included in the study. It does not replace the
+existing K14/ROOT-155/MR-107 → Chapter 04 ADJECTIVE candidate. No route, corpus
+import, assessment authority or launch is added. See the
+[canonical conceptual record](siyayo-canonical-development-map.md#adjetive-dna--foundational-record-01-2026-12-14).
+NAV-03 → NAV-04 → NAV-05 and the existing editorial sequence remain intact.
+
 ## NAV-03 · NOUN pilot — author-approved local consolidation, 2026-12-13
 
 Author-approved local introductory association K11/ROOT-125/MR-104 → NOUN.
