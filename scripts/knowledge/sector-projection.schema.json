@@ -2,7 +2,7 @@
   "type": "object",
   "properties": {
     "version": {
-      "const": "0.2.0"
+      "const": "0.3.0"
     },
     "source": {
       "type": "object",
@@ -80,60 +80,79 @@
             "items": {
               "oneOf": [
                 {
-                  "type": "object",
-                  "properties": {
-                    "surface": {
-                      "enum": [
-                        "chapters",
-                        "qw",
-                        "dna",
-                        "experience",
-                        "func13",
-                        "piano",
-                        "journey",
-                        "master"
-                      ]
-                    },
-                    "target": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
-                    },
-                    "launch": {
-                      "const": false
-                    }
-                  },
-                  "required": [
-                    "surface",
-                    "target",
-                    "launch"
-                  ],
-                  "additionalProperties": false
+                  "$ref": "#/$defs/inactiveDestination"
                 },
                 {
-                  "type": "object",
-                  "properties": {
-                    "surface": {
-                      "const": "chapters"
-                    },
-                    "target": {
-                      "const": "nouns"
-                    },
-                    "launch": {
-                      "const": true
-                    },
-                    "unit": {
-                      "const": "MR-104"
-                    }
-                  },
-                  "required": [
-                    "surface",
-                    "target",
-                    "launch",
-                    "unit"
-                  ],
-                  "additionalProperties": false
+                  "const": {
+                    "surface": "chapters",
+                    "target": "nouns",
+                    "launch": true,
+                    "unit": "MR-104"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "pronouns",
+                    "launch": true,
+                    "unit": "MR-105"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "articles",
+                    "launch": true,
+                    "unit": "MR-106"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "adjectives",
+                    "launch": true,
+                    "unit": "MR-107"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "adverbs",
+                    "launch": true,
+                    "unit": "MR-108"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "prepositions",
+                    "launch": true,
+                    "unit": "MR-109"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "conjunctions",
+                    "launch": true,
+                    "unit": "MR-110"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "numerals",
+                    "launch": true,
+                    "unit": "MR-111"
+                  }
+                },
+                {
+                  "const": {
+                    "surface": "chapters",
+                    "target": "interjections",
+                    "launch": true,
+                    "unit": "MR-112"
+                  }
                 }
               ]
             }
@@ -170,69 +189,471 @@
                   ]
                 },
                 "destinations": {
-                  "contains": {
-                    "type": "object",
-                    "properties": {
-                      "surface": {
-                        "const": "chapters"
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
                       },
-                      "target": {
-                        "const": "nouns"
-                      },
-                      "launch": {
-                        "const": true
-                      },
-                      "unit": {
-                        "const": "MR-104"
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "nouns",
+                          "launch": true,
+                          "unit": "MR-104"
+                        }
                       }
-                    },
-                    "required": [
-                      "surface",
-                      "target",
-                      "launch",
-                      "unit"
-                    ],
-                    "additionalProperties": false
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "nouns",
+                      "launch": true,
+                      "unit": "MR-104"
+                    }
                   },
                   "minContains": 1,
                   "maxContains": 1
                 }
               }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K12"
+                }
+              },
+              "required": [
+                "id"
+              ]
             },
-            "else": {
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-130"
+                },
+                "units": {
+                  "const": [
+                    "MR-105"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "pronouns",
+                          "launch": true,
+                          "unit": "MR-105"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "pronouns",
+                      "launch": true,
+                      "unit": "MR-105"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K13"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-150"
+                },
+                "units": {
+                  "const": [
+                    "MR-106"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "articles",
+                          "launch": true,
+                          "unit": "MR-106"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "articles",
+                      "launch": true,
+                      "unit": "MR-106"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K14"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-155"
+                },
+                "units": {
+                  "const": [
+                    "MR-107"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "adjectives",
+                          "launch": true,
+                          "unit": "MR-107"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "adjectives",
+                      "launch": true,
+                      "unit": "MR-107"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K15"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-166"
+                },
+                "units": {
+                  "const": [
+                    "MR-108"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "adverbs",
+                          "launch": true,
+                          "unit": "MR-108"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "adverbs",
+                      "launch": true,
+                      "unit": "MR-108"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K16"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-173"
+                },
+                "units": {
+                  "const": [
+                    "MR-109"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "prepositions",
+                          "launch": true,
+                          "unit": "MR-109"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "prepositions",
+                      "launch": true,
+                      "unit": "MR-109"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K17"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-189"
+                },
+                "units": {
+                  "const": [
+                    "MR-110"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "conjunctions",
+                          "launch": true,
+                          "unit": "MR-110"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "conjunctions",
+                      "launch": true,
+                      "unit": "MR-110"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K18"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-198"
+                },
+                "units": {
+                  "const": [
+                    "MR-111"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "numerals",
+                          "launch": true,
+                          "unit": "MR-111"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "numerals",
+                      "launch": true,
+                      "unit": "MR-111"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "const": "K19"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "root": {
+                  "const": "ROOT-202"
+                },
+                "units": {
+                  "const": [
+                    "MR-112"
+                  ]
+                },
+                "destinations": {
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/$defs/inactiveDestination"
+                      },
+                      {
+                        "const": {
+                          "surface": "chapters",
+                          "target": "interjections",
+                          "launch": true,
+                          "unit": "MR-112"
+                        }
+                      }
+                    ]
+                  },
+                  "contains": {
+                    "const": {
+                      "surface": "chapters",
+                      "target": "interjections",
+                      "launch": true,
+                      "unit": "MR-112"
+                    }
+                  },
+                  "minContains": 1,
+                  "maxContains": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "id": {
+                  "not": {
+                    "enum": [
+                      "K11",
+                      "K12",
+                      "K13",
+                      "K14",
+                      "K15",
+                      "K16",
+                      "K17",
+                      "K18",
+                      "K19"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "id"
+              ]
+            },
+            "then": {
               "properties": {
                 "destinations": {
                   "items": {
-                    "type": "object",
-                    "properties": {
-                      "surface": {
-                        "enum": [
-                          "chapters",
-                          "qw",
-                          "dna",
-                          "experience",
-                          "func13",
-                          "piano",
-                          "journey",
-                          "master"
-                        ]
-                      },
-                      "target": {
-                        "type": [
-                          "string",
-                          "null"
-                        ]
-                      },
-                      "launch": {
-                        "const": false
-                      }
-                    },
-                    "required": [
-                      "surface",
-                      "target",
-                      "launch"
-                    ],
-                    "additionalProperties": false
+                    "$ref": "#/$defs/inactiveDestination"
                   }
                 }
               }
@@ -289,5 +710,39 @@
   ],
   "additionalProperties": false,
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "NAV-03 projection — one authorized introductory NOUN connection"
+  "title": "NAV-03 projection — nine individually authorized introductory connections",
+  "$defs": {
+    "inactiveDestination": {
+      "type": "object",
+      "properties": {
+        "surface": {
+          "enum": [
+            "chapters",
+            "qw",
+            "dna",
+            "experience",
+            "func13",
+            "piano",
+            "journey",
+            "master"
+          ]
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "launch": {
+          "const": false
+        }
+      },
+      "required": [
+        "surface",
+        "target",
+        "launch"
+      ],
+      "additionalProperties": false
+    }
+  }
 }

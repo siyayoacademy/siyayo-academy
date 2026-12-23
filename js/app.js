@@ -30,17 +30,16 @@ function knowledgeReturnControl(request, backToOrigin = false) {
     link = document.createElement('a'); link.id = 'knowledgeReturn'; link.className = 'academy-quick-link';
     document.querySelector('.academy-quick-links').prepend(link);
   }
-  link.textContent = {en:'Return to K11 · MR-104',es:'Volver a K11 · MR-104',pt:'Retornar a K11 · MR-104'}[request.lang];
+  link.textContent = {en:`Return to ${request.sector} · ${request.unit}`,es:`Volver a ${request.sector} · ${request.unit}`,pt:`Retornar a ${request.sector} · ${request.unit}`}[request.lang];
   link.href = SIYAYOKnowledgeConnection.originURL(new URL('./', location.href), request, true);
   link.onclick = event => {
     if (!backToOrigin || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return;
     event.preventDefault(); saveKnowledgeView(); history.back();
   };
 }
-function knowledgeUnavailable(language) {
+function knowledgeUnavailable(language, verifiedOrigin = null) {
   knowledgeEntry = null;
   const lang = ['en','es','pt'].includes(language) ? language : currentInterfaceLanguage;
-  const request = {sector:'K11',unit:'MR-104',chapter:'nouns',lang};
   const section = document.createElement('section'); section.className = 'knowledge-entry-error';
   const heading = document.createElement('h1'); heading.tabIndex = -1;
   heading.textContent = {en:'Connection unavailable',es:'Conexión no disponible',pt:'Conexão indisponível'}[lang];
@@ -50,16 +49,28 @@ function knowledgeUnavailable(language) {
     pt:'Não foi possível verificar o endereço ou os dados do capítulo. Retorne ao Navegador do conhecimento.'
   }[lang];
   section.append(heading,message); document.querySelector('main').replaceChildren(section);
-  knowledgeReturnControl(request); heading.focus();
+  if (verifiedOrigin) knowledgeReturnControl(verifiedOrigin);
+  else {
+    let link = document.getElementById('knowledgeReturn');
+    if (!link) {
+      link = document.createElement('a'); link.id = 'knowledgeReturn'; link.className = 'academy-quick-link';
+      document.querySelector('.academy-quick-links').prepend(link);
+    }
+    link.textContent = {en:'Return to Knowledge Navigator',es:'Volver al Navegador del conocimiento',pt:'Retornar ao Navegador do conhecimento'}[lang];
+    link.href = new URL('knowledge/?lang=' + lang, new URL('./', location.href)).href;
+    link.onclick = null;
+  }
+  heading.focus();
 }
 async function initializeKnowledgeEntry() {
   const request = SIYAYOKnowledgeConnection.parse(location.search);
   if (request === null) return false;
   if (!request) { knowledgeUnavailable(currentInterfaceLanguage); return true; }
+  let connection = null;
   try {
     const response = await fetch('knowledge/sector-projection.json');
     if (!response.ok) throw Error('projection');
-    const connection = SIYAYOKnowledgeConnection.resolve(await response.json(), currentAcademyData, request);
+    connection = SIYAYOKnowledgeConnection.resolve(await response.json(), currentAcademyData, request);
     if (!connection) throw Error('unauthorized connection');
     const key = new URLSearchParams(request).toString();
     const saved = history.state?.nav03?.entry === key ? history.state.nav03 : null;
@@ -86,7 +97,7 @@ async function initializeKnowledgeEntry() {
       else { const title = document.querySelector('.chapter-title'); title.tabIndex = -1; title.focus({preventScroll:true}); }
       saveKnowledgeView();
     });
-  } catch (_) { knowledgeUnavailable(request.lang); }
+  } catch (_) { knowledgeUnavailable(request.lang, connection ? request : null); }
   return true;
 }
 window.addEventListener('pagehide', saveKnowledgeView);

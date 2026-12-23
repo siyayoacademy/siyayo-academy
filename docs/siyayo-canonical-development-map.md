@@ -1,5 +1,76 @@
 # SIYAYO CANONICAL DEVELOPMENT MAP
 
+## CONCEPTUAL ALIGNMENT 02 — 15/12/2026, confirmado pelo autor em 19/12/2026
+
+A nomenclatura oficial vigente é **ADJECTIVE DNA**. O registro de 14/12 abaixo
+permanece histórico com sua grafia original ADJETIVE DNA; não se trata de dois
+GEARs diferentes. MR-107 continua NOT_VERIFIED. A conexão introdutória autorizada
+K14 → Chapter 04 ADJECTIVE não implementa o futuro ADJECTIVE DNA.
+
+Homologações exclusivamente conceituais: **GOLD TARGET EXPLORER — GEAR · WORD TYPE
+FOCUS**, **CROSS-CLASS TRANSFORMATION**, **PREFIXES, SUFFIXES, ROOTS e WORD FORMATION**.
+Preservar a possibilidade de reutilização por VERBS DNA, XESPIRITO, EXPERIENCE,
+PIANINHO MÁGICO, XGEAR, CHAPTERS + QW e MASTER VIP, incluindo futuros speakers
+EN/ES/PT. Não criar rotas, motores ou conexões desses GEARs nesta implementação.
+
+Distinguir conteúdo, motor, associação autorizada, observação e avaliação
+contratual: associação não valida corpus, concede Evidence ou substitui contrato.
+PATITA observa; M XCONEXION conecta; XESPIRITO diagnostica dentro de sua cobertura;
+o contrato específico avalia. Mantidas as homologações anteriores e a ressalva
+Evidence Profile. PERAÍ para implementação dos novos GEARs conceituais.
+
+## ADJETIVE DNA · Foundational Record 01, 2026-12-14
+
+**ESTUDO FINO / HOMOLOGAÇÃO CONCEITUAL / PERAÍ PARA IMPLEMENTAÇÃO.**
+Preserve the author's brand spelling **ADJETIVE DNA**. This future specialized
+GEAR is conceptually associated with SEEDS DNA and DNA for the ten grammatical
+classes of THE TEN KINDS OF WORDS. K14 / ROOT-155 / MR-107 remains NOT_VERIFIED,
+with no launch authorization. Its existing introductory Chapter 04 ADJECTIVE
+candidate is a distinct destination; no future DNA route may substitute for it.
+
+Author-reported corpus scope: 96 positive adjectives, six semantic families,
+14 Question Words, sequence EN → ES → PT; 78 developed adjectives and 1,092
+trilingual question/answer pairs received, with partial JSON import. These are
+conceptual/editorial figures supplied by the author, not an independently
+validated imported dataset. This record neither imports nor completes the corpus.
+
+Future connection criteria, subject to specific approval:
+
+- Preserve lexical identity, senses, position, inflections and grammatical
+  dependencies. Distinguish an adjective's identity from its contextual function.
+- Study TENSES and AFFIRMATIVE / NEGATIVE / INTERROGATIVE in valid constructions;
+  do not treat adjectives as verbs or manufacture every adjective × QW combination.
+- Prepare a transversal ten-class glossary and EN/ES/PT class transformations,
+  with explicit derivation/context rather than automatic equivalence. Candidate
+  GOLD BOLD/ITALIC targets require homologation.
+- Study associations with VERBS DNA, XESPIRITO, EXPERIENCE, PIANINHO MÁGICO,
+  XGEAR, CHAPTERS + QW and MASTER VIP. These are conceptual references, not
+  activated links or declarations of existing coverage.
+- **HOW TO SPEAK:** future speakers/speech in EN/ES/PT must preserve the selected
+  lexical sense, exact text and spoken language. Distinguish the language of an
+  explanation from that of a target sentence. Reuse existing speech mechanisms
+  after coverage verification; native-browser human pronunciation review remains
+  necessary. Listening must not create Attempts, Evidence, credits or Green Pass.
+
+M XCONEXION coordinates association and return; PATITA observes; XESPIRITO
+diagnoses within its coverage; the specific contract evaluates. Preserve the
+musical map, canonical authorities and existing engines. No implementation,
+route creation, duplicate engine, contract change, commit, push, merge or
+deployment follows from this conceptual record.
+
+## NAV-03 closure and progressive expansion study, 2026-12-14
+
+The author closed the NOUN pilot with human production 9/9; this does not close
+all of NAV-03 or resolve Evidence Profile persistence. MAIN
+`0e7134fbea5dd23b83acea5076eb796d66e2fe7a` and PR #7 merge were reconfirmed.
+The [existing consolidation record](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md#encerramento-do-piloto-e-estudo-de-expansão--14-de-dezembro-de-2026)
+contains the eight-connection matrix, individual authorization proposal, actual
+language/audio coverage and planned acceptance tests. One connection remains
+active; eight declared and 56 undefined associations remain inactive. The
+adapter is a reusable manifestation of MX, not its entirety. Preserve M1–M4,
+M3's specialized role, the NAV-04 cross-check, NAV-05 and all deferred architectural
+and editorial priorities below. No runtime or test changes in this study.
+
 ## Evidence Profile lifecycle — NAV-03 consolidation, 2026-12-13
 
 The [delimited MAIN/candidate comparison](intelligence/NAV03-NOUN-PILOT-CONSOLIDATION-20261213.md)
